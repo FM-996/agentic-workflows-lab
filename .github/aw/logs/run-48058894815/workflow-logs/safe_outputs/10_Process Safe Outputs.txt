@@ -1,0 +1,114 @@
+﻿2026-12-08T12:28:02.9386952Z ##[group]Run actions/github-script@3a2844b7e9c422d3c10d287c895573f7108da1b3
+2026-12-08T12:28:02.9387397Z with:
+2026-12-08T12:28:02.9390012Z   github-token: ***
+2026-12-08T12:28:02.9391355Z   script: const path = require('path');
+const actionsDir = path.join(process.env.RUNNER_TEMP, 'gh-aw', 'actions');
+const { setupGlobals } = require(path.join(actionsDir, 'setup_globals.cjs'));
+setupGlobals(core, github, context, exec, io, getOctokit, process.env.GH_AW_GITHUB_TOKEN_SOURCE);
+const { main } = require(path.join(actionsDir, 'process_safe_outputs.cjs'));
+await main();
+
+2026-12-08T12:28:02.9392728Z   debug: false
+2026-12-08T12:28:02.9392968Z   user-agent: actions/github-script
+2026-12-08T12:28:02.9393254Z   result-encoding: json
+2026-12-08T12:28:02.9393778Z   retries: 0
+2026-12-08T12:28:02.9394032Z   retry-exempt-status-codes: 400,401,403,404,422
+2026-12-08T12:28:02.9394344Z env:
+2026-12-08T12:28:02.9394557Z   OTEL_EXPORTER_OTLP_ENDPOINT: 
+2026-12-08T12:28:02.9394847Z   OTEL_EXPORTER_OTLP_PROTOCOL: 
+2026-12-08T12:28:02.9395157Z   OTEL_SERVICE_NAME: gh-aw.update-github-info
+2026-12-08T12:28:02.9395976Z   OTEL_RESOURCE_ATTRIBUTES: gh-aw.workflow.name=update-github-info,gh-aw.repository=FM-996/agentic-workflows-lab,gh-aw.run.id=48058894815,github.run_id=48058894815,gh-aw.engine.id=copilot
+2026-12-08T12:28:02.9396776Z   OTEL_EXPORTER_OTLP_HEADERS: 
+2026-12-08T12:28:02.9397037Z   GH_AW_OTLP_LOGS_ENABLED: 
+2026-12-08T12:28:02.9397285Z   GH_AW_OTLP_LOGS_MAX_BYTES: 
+2026-12-08T12:28:02.9397570Z   GH_AW_OTLP_ENDPOINTS: [{"url":"","headers":""}]
+2026-12-08T12:28:02.9397879Z   GH_AW_OTLP_IF_MISSING: ignore
+2026-12-08T12:28:02.9398129Z   GH_AW_AGENT_AIC: 
+2026-12-08T12:28:02.9398342Z   GH_AW_AIC: 
+2026-12-08T12:28:02.9398548Z   GH_AW_AMBIENT_CONTEXT: 
+2026-12-08T12:28:02.9398904Z   GH_AW_CALLER_WORKFLOW_ID: FM-996/agentic-workflows-lab/update-github-info
+2026-12-08T12:28:02.9399312Z   GH_AW_DETECTION_CONCLUSION: warning
+2026-12-08T12:28:02.9399606Z   GH_AW_DETECTION_REASON: agent_failure
+2026-12-08T12:28:02.9399896Z   GH_AW_DETECTION_THREAT_KINDS: 
+2026-12-08T12:28:02.9400168Z   GH_AW_ENGINE_ID: copilot
+2026-12-08T12:28:02.9400411Z   GH_AW_ENGINE_MODEL: auto
+2026-12-08T12:28:02.9400666Z   GH_AW_OBJECT_PACK_FETCH_DEPTHS: 
+2026-12-08T12:28:02.9400939Z   GH_AW_OBJECT_PACK_MAX_BYTES: 
+2026-12-08T12:28:02.9401206Z   GH_AW_OBJECT_PACK_MAX_OBJECTS: 
+2026-12-08T12:28:02.9401475Z   GH_AW_OBJECT_PACK_TIMEOUT_MS: 
+2026-12-08T12:28:02.9401733Z   GH_AW_RUNTIME_FEATURES: 
+2026-12-08T12:28:02.9401988Z   GH_AW_RUN_DETECTION: true
+2026-12-08T12:28:02.9402233Z   GH_AW_THREAT_DETECTION_AIC: 
+2026-12-08T12:28:02.9402524Z   GH_AW_WORKFLOW_ID: update-github-info
+2026-12-08T12:28:02.9402824Z   GH_AW_WORKFLOW_NAME: update-github-info
+2026-12-08T12:28:02.9403598Z   GH_AW_WORKFLOW_SOURCE_URL: https://github.com/FM-996/agentic-workflows-lab/blob/main/.github/workflows/update-github-info.md
+2026-12-08T12:28:02.9404234Z   GITHUB_AW_OTEL_TRACE_ID: a1c5996c34d1d0fa7294e9f91ba585fe
+2026-12-08T12:28:02.9404608Z   GITHUB_AW_OTEL_PARENT_SPAN_ID: aace8640879ad43a
+2026-12-08T12:28:02.9405124Z   GITHUB_AW_OTEL_JOB_START_MS: 1796732879320
+2026-12-08T12:28:02.9405414Z   GH_HOST: github.com
+2026-12-08T12:28:02.9405656Z   GH_AW_JOB_CHECK_RUN_ID: 147454877117
+2026-12-08T12:28:02.9405970Z   GH_AW_AGENT_OUTPUT: /tmp/gh-aw/agent_output.json
+2026-12-08T12:28:02.9406276Z   GH_AW_COMMENT_ID: 
+2026-12-08T12:28:02.9408704Z   GH_AW_MENTIONS_GITHUB_TOKEN: ***
+2026-12-08T12:28:02.9413436Z   GH_AW_ALLOWED_DOMAINS: archive.ubuntu.com,awesome-copilot.github.com,azure.archive.ubuntu.com,crl.geotrust.com,crl.globalsign.com,crl.identrust.com,crl.sectigo.com,crl.thawte.com,crl.usertrust.com,crl.verisign.com,crl3.digicert.com,crl4.digicert.com,crls.ssl.com,github.blog,github.com,json-schema.org,json.schemastore.org,keyserver.ubuntu.com,ocsp.digicert.com,ocsp.geotrust.com,ocsp.globalsign.com,ocsp.identrust.com,ocsp.sectigo.com,ocsp.ssl.com,ocsp.thawte.com,ocsp.usertrust.com,ocsp.verisign.com,s.symcb.com,s.symcd.com,security.ubuntu.com,ts-crl.ws.symantec.com,ts-ocsp.ws.symantec.com
+2026-12-08T12:28:02.9418262Z   GITHUB_SERVER_URL: https://github.com
+2026-12-08T12:28:02.9418579Z   GITHUB_API_URL: https://api.github.com
+2026-12-08T12:28:02.9422215Z   GH_AW_SAFE_OUTPUTS_HANDLER_CONFIG: {"create_pull_request":{"allowed_files":["site/content/github-info.md"],"if_no_changes":"ignore","labels":["automation"],"max":1,"max_patch_files":100,"max_patch_size":4096,"protect_top_level_dot_folders":true,"protected_files":["package.json","bun.lockb","bunfig.toml","deno.json","deno.jsonc","deno.lock","global.json","NuGet.Config","Directory.Packages.props","mix.exs","mix.lock","go.mod","go.sum","stack.yaml","stack.yaml.lock","pom.xml","build.gradle","build.gradle.kts","settings.gradle","settings.gradle.kts","gradle.properties","package-lock.json","yarn.lock","pnpm-lock.yaml","npm-shrinkwrap.json","requirements.txt","Pipfile","Pipfile.lock","pyproject.toml","setup.py","setup.cfg","Gemfile","Gemfile.lock","uv.lock","CODEOWNERS","DESIGN.md","README.md","CONTRIBUTING.md","SECURITY.md","CODE_OF_CONDUCT.md","AGENTS.md"],"protected_files_policy":"request-review","reviewers":["mona"],"title_prefix":"[update-github-info] "},"create_report_incomplete_issue":{},"noop":{"max":2,"report-as-issue":"true"},"report_incomplete":{},"report_missing_data":{},"report_missing_tool":{}}
+2026-12-08T12:28:02.9426295Z   GH_AW_CI_TRIGGER_TOKEN: 
+2026-12-08T12:28:02.9426568Z   GH_AW_GITHUB_TOKEN_SOURCE: github_actions
+2026-12-08T12:28:02.9426857Z ##[endgroup]
+2026-12-08T12:28:03.1081057Z Safe Output Handler Manager starting...
+2026-12-08T12:28:03.1094157Z Loaded config from GH_AW_SAFE_OUTPUTS_HANDLER_CONFIG: {"create_pull_request":{"allowed_files":["site/content/github-info.md"],"if_no_changes":"ignore","labels":["automation"],"max":1,"max_patch_files":100,"max_patch_size":4096,"protect_top_level_dot_folders":true,"protected_files":["package.json","bun.lockb","bunfig.toml","deno.json","deno.jsonc","deno.lock","global.json","NuGet.Config","Directory.Packages.props","mix.exs","mix.lock","go.mod","go.sum","stack.yaml","stack.yaml.lock","pom.xml","build.gradle","build.gradle.kts","settings.gradle","settings.gradle.kts","gradle.properties","package-lock.json","yarn.lock","pnpm-lock.yaml","npm-shrinkwrap.json","requirements.txt","Pipfile","Pipfile.lock","pyproject.toml","setup.py","setup.cfg","Gemfile","Gemfile.lock","uv.lock","CODEOWNERS","DESIGN.md","README.md","CONTRIBUTING.md","SECURITY.md","CODE_OF_CONDUCT.md","AGENTS.md"],"protected_files_policy":"request-review","reviewers":["mona"],"title_prefix":"[update-github-info] "},"create_report_incomplete_issue":{},"noop":{"max":2,"report-as-issue":"true"},"report_incomplete":{},"report_missing_data":{},"report_missing_tool":{}}
+2026-12-08T12:28:03.1102005Z Agent output content length: 1297
+2026-12-08T12:28:03.1102582Z Found 1 message(s) in agent output
+2026-12-08T12:28:03.1103749Z Loading and initializing safe output handlers based on configuration...
+2026-12-08T12:28:03.1290051Z Found 1 unique mentions in text
+2026-12-08T12:28:03.4804265Z Cached 1 recent collaborators for optimistic resolution
+2026-12-08T12:28:03.4805106Z Resolved 0 mentions via individual API calls
+2026-12-08T12:28:03.4805483Z Total allowed mentions: 1
+2026-12-08T12:28:03.4805844Z [OUTPUT COLLECTOR] Allowed mentions: FM-996
+2026-12-08T12:28:03.4814793Z Base branch: (dynamic - resolved per target repo)
+2026-12-08T12:28:03.4815431Z Default target repo: FM-996/agentic-workflows-lab
+2026-12-08T12:28:03.4815845Z Default labels: automation
+2026-12-08T12:28:03.4816155Z Configured reviewers: mona
+2026-12-08T12:28:03.4816474Z Title prefix: [update-github-info] 
+2026-12-08T12:28:03.4816863Z Draft default: true
+2026-12-08T12:28:03.4817283Z If no changes: ignore
+2026-12-08T12:28:03.4817622Z Allow empty: false
+2026-12-08T12:28:03.4817884Z Auto-merge: false
+2026-12-08T12:28:03.4818140Z Signed commits: true
+2026-12-08T12:28:03.4818400Z Max count: 1
+2026-12-08T12:28:03.4818649Z Max patch size: 4096 KB
+2026-12-08T12:28:03.4818929Z Max patch files: 100
+2026-12-08T12:28:03.4819875Z ✓ Loaded and initialized handler for: create_pull_request
+2026-12-08T12:28:03.4830430Z Max count: unlimited
+2026-12-08T12:28:03.4831086Z ✓ Loaded and initialized handler for: report_missing_tool
+2026-12-08T12:28:03.4831930Z Max count: unlimited
+2026-12-08T12:28:03.4832307Z ✓ Loaded and initialized handler for: report_missing_data
+2026-12-08T12:28:03.4853989Z Max count: 2
+2026-12-08T12:28:03.4854593Z ✓ Loaded and initialized handler for: noop
+2026-12-08T12:28:03.4855103Z Max count: unlimited
+2026-12-08T12:28:03.4855641Z ✓ Loaded and initialized handler for: report_incomplete
+2026-12-08T12:28:03.4856017Z Title prefix: [incomplete]
+2026-12-08T12:28:03.4856301Z Default labels: agentic-workflows
+2026-12-08T12:28:03.4856633Z Max count: 1
+2026-12-08T12:28:03.4857088Z ✓ Loaded and initialized handler for: create_report_incomplete_issue
+2026-12-08T12:28:03.4860056Z Loaded 6 handler(s)
+2026-12-08T12:28:03.8244192Z ℹ️ Rate-limit headroom: 4986/5000 requests remaining (99%) [safe_outputs_pre_check]
+2026-12-08T12:28:03.8258808Z Collected 0 missing tool(s), 0 missing data item(s), 0 noop message(s), and 1 incomplete signal(s)
+2026-12-08T12:28:03.8260095Z Processing 1 message(s) in order of appearance...
+2026-12-08T12:28:03.8272876Z Processing message 1/1: report_incomplete
+2026-12-08T12:28:03.8295684Z ##[warning]report_incomplete: task completion unconfirmed
+2026-12-08T12:28:03.8304363Z ✓ Message 1 (report_incomplete) completed successfully
+2026-12-08T12:28:03.8305137Z Stored 0 missing tool(s), 0 missing data item(s), 0 noop message(s), and 1 incomplete signal(s) for footer generation
+2026-12-08T12:28:03.8318304Z 📝 Safe output summaries written to step summary
+2026-12-08T12:28:03.8319363Z 
+2026-12-08T12:28:03.8319650Z === Processing Summary ===
+2026-12-08T12:28:03.8332914Z Total messages: 1
+2026-12-08T12:28:03.8333513Z Status: success
+2026-12-08T12:28:03.8333884Z Successful: 1
+2026-12-08T12:28:03.8334135Z Failed: 0
+2026-12-08T12:28:03.8334357Z Temporary IDs registered: 0
+2026-12-08T12:28:03.8334625Z Synthetic updates: 0
+2026-12-08T12:28:03.8335075Z Wrote temporary ID map to file for artifact upload
+2026-12-08T12:28:03.8335604Z Safe Output Handler Manager completed

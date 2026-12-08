@@ -1,0 +1,253 @@
+﻿2026-12-08T12:25:49.3915885Z ##[group]Run actions/github-script@3a2844b7e9c422d3c10d287c895573f7108da1b3
+2026-12-08T12:25:49.3916293Z with:
+2026-12-08T12:25:49.3917380Z   script: const path = require('path');
+const actionsDir = path.join(process.env.RUNNER_TEMP, 'gh-aw', 'actions');
+const { setupGlobals } = require(path.join(actionsDir, 'setup_globals.cjs'));
+setupGlobals(core, github, context, exec, io, getOctokit);
+const { main } = require(path.join(actionsDir, 'parse_copilot_log.cjs'));
+await main();
+
+2026-12-08T12:25:49.3920225Z   github-token: ***
+2026-12-08T12:25:49.3920424Z   debug: false
+2026-12-08T12:25:49.3920618Z   user-agent: actions/github-script
+2026-12-08T12:25:49.3920855Z   result-encoding: json
+2026-12-08T12:25:49.3921055Z   retries: 0
+2026-12-08T12:25:49.3921264Z   retry-exempt-status-codes: 400,401,403,404,422
+2026-12-08T12:25:49.3921521Z env:
+2026-12-08T12:25:49.3921705Z   OTEL_EXPORTER_OTLP_ENDPOINT: 
+2026-12-08T12:25:49.3921932Z   OTEL_EXPORTER_OTLP_PROTOCOL: 
+2026-12-08T12:25:49.3922159Z   OTEL_SERVICE_NAME: gh-aw.update-github-info
+2026-12-08T12:25:49.3922875Z   OTEL_RESOURCE_ATTRIBUTES: gh-aw.workflow.name=update-github-info,gh-aw.repository=FM-996/agentic-workflows-lab,gh-aw.run.id=48058894815,github.run_id=48058894815,gh-aw.engine.id=copilot
+2026-12-08T12:25:49.3923502Z   OTEL_EXPORTER_OTLP_HEADERS: 
+2026-12-08T12:25:49.3923723Z   GH_AW_OTLP_LOGS_ENABLED: 
+2026-12-08T12:25:49.3923933Z   GH_AW_OTLP_LOGS_MAX_BYTES: 
+2026-12-08T12:25:49.3924168Z   GH_AW_OTLP_ENDPOINTS: [{"url":"","headers":""}]
+2026-12-08T12:25:49.3924417Z   GH_AW_OTLP_IF_MISSING: ignore
+2026-12-08T12:25:49.3924632Z   DEFAULT_BRANCH: main
+2026-12-08T12:25:49.3924823Z   GH_AW_ASSETS_ALLOWED_EXTS: 
+2026-12-08T12:25:49.3925032Z   GH_AW_ASSETS_BRANCH: 
+2026-12-08T12:25:49.3925231Z   GH_AW_ASSETS_MAX_SIZE_KB: 0
+2026-12-08T12:25:49.3925467Z   GH_AW_MCP_LOG_DIR: /tmp/gh-aw/mcp-logs/safeoutputs
+2026-12-08T12:25:49.3925731Z   GH_AW_OBJECT_PACK_FETCH_DEPTHS: 
+2026-12-08T12:25:49.3925950Z   GH_AW_OBJECT_PACK_MAX_BYTES: 
+2026-12-08T12:25:49.3926171Z   GH_AW_OBJECT_PACK_MAX_OBJECTS: 
+2026-12-08T12:25:49.3926392Z   GH_AW_OBJECT_PACK_TIMEOUT_MS: 
+2026-12-08T12:25:49.3926610Z   GH_AW_PR_HEAD_BASE_BRANCH: 
+2026-12-08T12:25:49.3926819Z   GH_AW_PR_HEAD_BASE_PR_NUMBER: 
+2026-12-08T12:25:49.3927031Z   GH_AW_PR_HEAD_BASE_REF: 
+2026-12-08T12:25:49.3927418Z   GH_AW_PR_HEAD_BASE_REPO: 
+2026-12-08T12:25:49.3927637Z   GH_AW_PR_HEAD_BASE_SHA: 
+2026-12-08T12:25:49.3927836Z   GH_AW_PR_HEAD_REPO: 
+2026-12-08T12:25:49.3928029Z   GH_AW_RUNTIME_FEATURES: 
+2026-12-08T12:25:49.3928227Z   GH_AW_TARGET_REPO_SLUG: 
+2026-12-08T12:25:49.3928448Z   GH_AW_WORKFLOW_ID_SANITIZED: updategithubinfo
+2026-12-08T12:25:49.3928751Z   GITHUB_AW_OTEL_TRACE_ID: a1c5996c34d1d0fa7294e9f91ba585fe
+2026-12-08T12:25:49.3929050Z   GITHUB_AW_OTEL_PARENT_SPAN_ID: e4b27568d3f860e8
+2026-12-08T12:25:49.3929311Z   GITHUB_AW_OTEL_JOB_START_MS: 1796732565824
+2026-12-08T12:25:49.3929581Z   GH_AW_RUNTIME_TMP_DIR: /tmp/gh-aw-runtime-Ua2IEr
+2026-12-08T12:25:49.3929840Z   GH_AW_RUNTIME_TMP_ID: 66305:8283072:1001
+2026-12-08T12:25:49.3930090Z   TMPDIR: /tmp/gh-aw-runtime-Ua2IEr
+2026-12-08T12:25:49.3930473Z   GH_AW_COPILOT_SDK_MCP_CONFIG_SHA256: 8b702a02aa35de63a5038ba57dd59ca66b5aba57f18b93e65899ddd95469d88b
+2026-12-08T12:25:49.3930985Z   AWF_TOKEN_USAGE_LOG: /tmp/gh-aw/sandbox/firewall/logs/api-proxy-logs/token-usage.jsonl
+2026-12-08T12:25:49.3931356Z   GH_AW_AGENT_OUTPUT: /tmp/gh-aw/sandbox/agent/logs/
+2026-12-08T12:25:49.3931699Z   GH_AW_SAFE_OUTPUTS: /home/runner/work/_temp/gh-aw/safeoutputs/outputs.jsonl
+2026-12-08T12:25:49.3932215Z ##[endgroup]
+2026-12-08T12:25:49.5271160Z Using Copilot session log from: copilot-session-state/be3257ae-84ec-4e0d-baa1-aefdab94e098/events.jsonl
+2026-12-08T12:25:49.5330003Z [log-parser] Wrote Copilot result entry to agent-stdio.log: num_turns=1
+2026-12-08T12:25:49.5439366Z [log-parser] Persisted 45 canonical session events
+2026-12-08T12:25:49.5652270Z === Unified session ===
+2026-12-08T12:25:49.5652717Z Records: 44 (agent=44)
+2026-12-08T12:25:49.5652915Z 
+2026-12-08T12:25:49.5653306Z Agent source: agent/copilot-session-state/8edd72f5-d571-449f-9ef9-4103efa2e188/events.jsonl
+2026-12-08T12:25:49.5654520Z Model: copilot-completions/claude-sonnet-5.5
+2026-12-08T12:25:49.5654897Z Initialization:
+2026-12-08T12:25:49.5655179Z   Engine: copilot
+2026-12-08T12:25:49.5655511Z   Session ID: 8edd72f5-d571-449f-9ef9-4103efa2e188
+2026-12-08T12:25:49.5656087Z   Working Directory: /home/runner/work/agentic-workflows-lab/agentic-workflows-lab
+2026-12-08T12:25:49.5656378Z 
+2026-12-08T12:25:49.5656462Z Statistics:
+2026-12-08T12:25:49.5656646Z   Turns: 1
+2026-12-08T12:25:49.5656830Z   Duration: 16s
+2026-12-08T12:25:49.5657008Z   Errors:
+2026-12-08T12:25:49.5657383Z     {
+2026-12-08T12:25:49.5657574Z   "errorType": "query",
+2026-12-08T12:25:49.5658137Z   "message": "Failed to get response from the AI model; retried 5 times (total retry wait time: 14.00 seconds) Last error: 502 Upstream request failed and no fallback model could be dispatched",
+2026-12-08T12:25:49.5658722Z   "statusCode": 502,
+2026-12-08T12:25:49.5658985Z   "originatingMessageId": "40baa9ff-5603-47b9-85fd-6890e99de18e"
+2026-12-08T12:25:49.5659292Z }
+2026-12-08T12:25:49.5659378Z 
+2026-12-08T12:25:49.5659606Z Agent source: agent/copilot-session-state/d2741cef-1caf-4d09-a2dc-faa4d5898b4f/events.jsonl
+2026-12-08T12:25:49.5660013Z Model: copilot-completions/claude-sonnet-5.5
+2026-12-08T12:25:49.5660258Z Initialization:
+2026-12-08T12:25:49.5660431Z   Engine: copilot
+2026-12-08T12:25:49.5660653Z   Session ID: d2741cef-1caf-4d09-a2dc-faa4d5898b4f
+2026-12-08T12:25:49.5661021Z   Working Directory: /home/runner/work/agentic-workflows-lab/agentic-workflows-lab
+2026-12-08T12:25:49.5661295Z 
+2026-12-08T12:25:49.5661375Z Statistics:
+2026-12-08T12:25:49.5661542Z   Turns: 1
+2026-12-08T12:25:49.5661711Z   Duration: 17s
+2026-12-08T12:25:49.5661880Z   Errors:
+2026-12-08T12:25:49.5662031Z     {
+2026-12-08T12:25:49.5662362Z   "errorType": "query",
+2026-12-08T12:25:49.5662948Z   "message": "Failed to get response from the AI model; retried 5 times (total retry wait time: 15.24 seconds) Last error: 502 Upstream request failed and no fallback model could be dispatched",
+2026-12-08T12:25:49.5663543Z   "statusCode": 502,
+2026-12-08T12:25:49.5663793Z   "originatingMessageId": "9532ef96-ab74-4b38-927b-6f9abf0f7d75"
+2026-12-08T12:25:49.5664076Z }
+2026-12-08T12:25:49.5664159Z 
+2026-12-08T12:25:49.5664378Z Agent source: agent/copilot-session-state/9a81ae18-2053-4d8f-840f-90abb6a159ce/events.jsonl
+2026-12-08T12:25:49.5664778Z Model: copilot-completions/claude-sonnet-5.5
+2026-12-08T12:25:49.5665069Z Initialization:
+2026-12-08T12:25:49.5665257Z   Engine: copilot
+2026-12-08T12:25:49.5665471Z   Session ID: 9a81ae18-2053-4d8f-840f-90abb6a159ce
+2026-12-08T12:25:49.5665859Z   Working Directory: /home/runner/work/agentic-workflows-lab/agentic-workflows-lab
+2026-12-08T12:25:49.5666156Z 
+2026-12-08T12:25:49.5666348Z Statistics:
+2026-12-08T12:25:49.5666519Z   Turns: 1
+2026-12-08T12:25:49.5666693Z   Duration: 17s
+2026-12-08T12:25:49.5666864Z   Errors:
+2026-12-08T12:25:49.5667070Z     {
+2026-12-08T12:25:49.5667407Z   "errorType": "query",
+2026-12-08T12:25:49.5667996Z   "message": "Failed to get response from the AI model; retried 5 times (total retry wait time: 14.84 seconds) Last error: 502 Upstream request failed and no fallback model could be dispatched",
+2026-12-08T12:25:49.5668604Z   "statusCode": 502,
+2026-12-08T12:25:49.5668862Z   "originatingMessageId": "875beb82-42e9-46cc-83c6-86df18506842"
+2026-12-08T12:25:49.5669589Z }
+2026-12-08T12:25:49.5669765Z 
+2026-12-08T12:25:49.5670080Z Agent source: agent/copilot-session-state/be3257ae-84ec-4e0d-baa1-aefdab94e098/events.jsonl
+2026-12-08T12:25:49.5670624Z Model: copilot-completions/claude-sonnet-5.5
+2026-12-08T12:25:49.5670998Z Initialization:
+2026-12-08T12:25:49.5671237Z   Engine: copilot
+2026-12-08T12:25:49.5671526Z   Session ID: be3257ae-84ec-4e0d-baa1-aefdab94e098
+2026-12-08T12:25:49.5672023Z   Working Directory: /home/runner/work/agentic-workflows-lab/agentic-workflows-lab
+2026-12-08T12:25:49.5672404Z 
+2026-12-08T12:25:49.5672497Z Statistics:
+2026-12-08T12:25:49.5672999Z   Turns: 1
+2026-12-08T12:25:49.5673222Z   Duration: 17s
+2026-12-08T12:25:49.5673471Z   Errors:
+2026-12-08T12:25:49.5673686Z     {
+2026-12-08T12:25:49.5673940Z   "errorType": "query",
+2026-12-08T12:25:49.5674744Z   "message": "Failed to get response from the AI model; retried 5 times (total retry wait time: 15.32 seconds) Last error: 502 Upstream request failed and no fallback model could be dispatched",
+2026-12-08T12:25:49.5675577Z   "statusCode": 502,
+2026-12-08T12:25:49.5675966Z   "originatingMessageId": "3abb6290-64b4-4e4a-9b87-d9f2afe6bae2"
+2026-12-08T12:25:49.5676409Z }
+2026-12-08T12:25:49.5676541Z 
+2026-12-08T12:25:49.5676811Z Chronological trace (user prompts omitted; untimed observations follow):
+2026-12-08T12:25:49.5677331Z 
+2026-12-08T12:25:49.5678118Z [1] agent/agent session.start model=copilot-completions/claude-sonnet-5.5 sessionId=8edd72f5-d571-449f-9ef9-4103efa2e188 cwd=/home/runner/work/agentic-workflows-lab/agentic-workflows-lab +0s
+2026-12-08T12:25:49.5679512Z   path=copilot-session-state/8edd72f5-d571-449f-9ef9-4103efa2e188/events.jsonl sessionId=8edd72f5-d571-449f-9ef9-4103efa2e188
+2026-12-08T12:25:49.5680145Z 
+2026-12-08T12:25:49.5680998Z [2] agent/agent session.init sourceEngine=copilot model=copilot-completions/claude-sonnet-5.5 sessionId=8edd72f5-d571-449f-9ef9-4103efa2e188 cwd=/home/runner/work/agentic-workflows-lab/agentic-workflows-lab +0s
+2026-12-08T12:25:49.5682263Z   path=copilot-session-state/8edd72f5-d571-449f-9ef9-4103efa2e188/events.jsonl sessionId=8edd72f5-d571-449f-9ef9-4103efa2e188
+2026-12-08T12:25:49.5682641Z 
+2026-12-08T12:25:49.5682792Z [4] agent/agent system.message [system instructions omitted] +0.335s
+2026-12-08T12:25:49.5683186Z   path=copilot-session-state/8edd72f5-d571-449f-9ef9-4103efa2e188/events.jsonl
+2026-12-08T12:25:49.5683431Z 
+2026-12-08T12:25:49.5683660Z [5] agent/agent assistant.turn_start turnId=0 interactionId=0954a491-8d4d-4a08-91e7-5303a3c871a8 +0.006s
+2026-12-08T12:25:49.5684129Z   path=copilot-session-state/8edd72f5-d571-449f-9ef9-4103efa2e188/events.jsonl
+2026-12-08T12:25:49.5684373Z 
+2026-12-08T12:25:49.5684485Z [6] agent/agent assistant.turn_end turnId=0 +15.662s
+2026-12-08T12:25:49.5684832Z   path=copilot-session-state/8edd72f5-d571-449f-9ef9-4103efa2e188/events.jsonl
+2026-12-08T12:25:49.5685079Z 
+2026-12-08T12:25:49.5685660Z [7] agent/agent session.error errorType=query statusCode=502 message=Failed to get response from the AI model; retried 5 times (total retry wait time: 14.00 seconds) Last error: 502 Upstream request failed and no fallback model could be dispatched +0.002s
+2026-12-08T12:25:49.5686501Z   path=copilot-session-state/8edd72f5-d571-449f-9ef9-4103efa2e188/events.jsonl
+2026-12-08T12:25:49.5686744Z 
+2026-12-08T12:25:49.5686834Z [8] agent/agent session.result  +0s
+2026-12-08T12:25:49.5687561Z   path=copilot-session-state/8edd72f5-d571-449f-9ef9-4103efa2e188/events.jsonl sessionId=8edd72f5-d571-449f-9ef9-4103efa2e188
+2026-12-08T12:25:49.5688189Z 
+2026-12-08T12:25:49.5688635Z [9] agent/agent session.shutdown shutdownType=routine premiumRequests=0 totalApiDurationMs=0 totalNanoAiu=0 +0.061s
+2026-12-08T12:25:49.5689478Z   path=copilot-session-state/8edd72f5-d571-449f-9ef9-4103efa2e188/events.jsonl
+2026-12-08T12:25:49.5689878Z 
+2026-12-08T12:25:49.5690057Z [10] agent/agent session.result durationMs=16076 +0s
+2026-12-08T12:25:49.5690816Z   path=copilot-session-state/8edd72f5-d571-449f-9ef9-4103efa2e188/events.jsonl sessionId=8edd72f5-d571-449f-9ef9-4103efa2e188
+2026-12-08T12:25:49.5691642Z 
+2026-12-08T12:25:49.5691788Z [11] agent/agent session.result numTurns=1 +0s
+2026-12-08T12:25:49.5692535Z   path=copilot-session-state/8edd72f5-d571-449f-9ef9-4103efa2e188/events.jsonl sessionId=8edd72f5-d571-449f-9ef9-4103efa2e188
+2026-12-08T12:25:49.5692995Z 
+2026-12-08T12:25:49.5693481Z [12] agent/agent session.start model=copilot-completions/claude-sonnet-5.5 sessionId=d2741cef-1caf-4d09-a2dc-faa4d5898b4f cwd=/home/runner/work/agentic-workflows-lab/agentic-workflows-lab +5.284s
+2026-12-08T12:25:49.5694323Z   path=copilot-session-state/d2741cef-1caf-4d09-a2dc-faa4d5898b4f/events.jsonl sessionId=d2741cef-1caf-4d09-a2dc-faa4d5898b4f
+2026-12-08T12:25:49.5694809Z 
+2026-12-08T12:25:49.5695322Z [13] agent/agent session.init sourceEngine=copilot model=copilot-completions/claude-sonnet-5.5 sessionId=d2741cef-1caf-4d09-a2dc-faa4d5898b4f cwd=/home/runner/work/agentic-workflows-lab/agentic-workflows-lab +0s
+2026-12-08T12:25:49.5696195Z   path=copilot-session-state/d2741cef-1caf-4d09-a2dc-faa4d5898b4f/events.jsonl sessionId=d2741cef-1caf-4d09-a2dc-faa4d5898b4f
+2026-12-08T12:25:49.5696567Z 
+2026-12-08T12:25:49.5696721Z [15] agent/agent system.message [system instructions omitted] +0.203s
+2026-12-08T12:25:49.5697116Z   path=copilot-session-state/d2741cef-1caf-4d09-a2dc-faa4d5898b4f/events.jsonl
+2026-12-08T12:25:49.5697539Z 
+2026-12-08T12:25:49.5697778Z [16] agent/agent assistant.turn_start turnId=0 interactionId=b7837a6b-1942-4e9b-a28d-7f21f573b192 +0.009s
+2026-12-08T12:25:49.5698283Z   path=copilot-session-state/d2741cef-1caf-4d09-a2dc-faa4d5898b4f/events.jsonl
+2026-12-08T12:25:49.5698542Z 
+2026-12-08T12:25:49.5698662Z [17] agent/agent assistant.turn_end turnId=0 +16.783s
+2026-12-08T12:25:49.5699013Z   path=copilot-session-state/d2741cef-1caf-4d09-a2dc-faa4d5898b4f/events.jsonl
+2026-12-08T12:25:49.5699253Z 
+2026-12-08T12:25:49.5699831Z [18] agent/agent session.error errorType=query statusCode=502 message=Failed to get response from the AI model; retried 5 times (total retry wait time: 15.24 seconds) Last error: 502 Upstream request failed and no fallback model could be dispatched +0.002s
+2026-12-08T12:25:49.5700644Z   path=copilot-session-state/d2741cef-1caf-4d09-a2dc-faa4d5898b4f/events.jsonl
+2026-12-08T12:25:49.5700881Z 
+2026-12-08T12:25:49.5700976Z [19] agent/agent session.result  +0s
+2026-12-08T12:25:49.5701424Z   path=copilot-session-state/d2741cef-1caf-4d09-a2dc-faa4d5898b4f/events.jsonl sessionId=d2741cef-1caf-4d09-a2dc-faa4d5898b4f
+2026-12-08T12:25:49.5701794Z 
+2026-12-08T12:25:49.5702067Z [20] agent/agent session.shutdown shutdownType=routine premiumRequests=0 totalApiDurationMs=0 totalNanoAiu=0 +0.056s
+2026-12-08T12:25:49.5702585Z   path=copilot-session-state/d2741cef-1caf-4d09-a2dc-faa4d5898b4f/events.jsonl
+2026-12-08T12:25:49.5702822Z 
+2026-12-08T12:25:49.5702929Z [21] agent/agent session.result durationMs=17064 +0s
+2026-12-08T12:25:49.5703393Z   path=copilot-session-state/d2741cef-1caf-4d09-a2dc-faa4d5898b4f/events.jsonl sessionId=d2741cef-1caf-4d09-a2dc-faa4d5898b4f
+2026-12-08T12:25:49.5703756Z 
+2026-12-08T12:25:49.5703854Z [22] agent/agent session.result numTurns=1 +0s
+2026-12-08T12:25:49.5704299Z   path=copilot-session-state/d2741cef-1caf-4d09-a2dc-faa4d5898b4f/events.jsonl sessionId=d2741cef-1caf-4d09-a2dc-faa4d5898b4f
+2026-12-08T12:25:49.5704653Z 
+2026-12-08T12:25:49.5705134Z [23] agent/agent session.start model=copilot-completions/claude-sonnet-5.5 sessionId=9a81ae18-2053-4d8f-840f-90abb6a159ce cwd=/home/runner/work/agentic-workflows-lab/agentic-workflows-lab +10.277s
+2026-12-08T12:25:49.5705953Z   path=copilot-session-state/9a81ae18-2053-4d8f-840f-90abb6a159ce/events.jsonl sessionId=9a81ae18-2053-4d8f-840f-90abb6a159ce
+2026-12-08T12:25:49.5706342Z 
+2026-12-08T12:25:49.5706894Z [24] agent/agent session.init sourceEngine=copilot model=copilot-completions/claude-sonnet-5.5 sessionId=9a81ae18-2053-4d8f-840f-90abb6a159ce cwd=/home/runner/work/agentic-workflows-lab/agentic-workflows-lab +0s
+2026-12-08T12:25:49.5709127Z   path=copilot-session-state/9a81ae18-2053-4d8f-840f-90abb6a159ce/events.jsonl sessionId=9a81ae18-2053-4d8f-840f-90abb6a159ce
+2026-12-08T12:25:49.5709973Z 
+2026-12-08T12:25:49.5710214Z [26] agent/agent system.message [system instructions omitted] +0.204s
+2026-12-08T12:25:49.5710813Z   path=copilot-session-state/9a81ae18-2053-4d8f-840f-90abb6a159ce/events.jsonl
+2026-12-08T12:25:49.5711207Z 
+2026-12-08T12:25:49.5711581Z [27] agent/agent assistant.turn_start turnId=0 interactionId=de6ba2ca-f25f-4329-90e4-fe385e3d9050 +0.005s
+2026-12-08T12:25:49.5712320Z   path=copilot-session-state/9a81ae18-2053-4d8f-840f-90abb6a159ce/events.jsonl
+2026-12-08T12:25:49.5712854Z 
+2026-12-08T12:25:49.5713024Z [28] agent/agent assistant.turn_end turnId=0 +16.549s
+2026-12-08T12:25:49.5713579Z   path=copilot-session-state/9a81ae18-2053-4d8f-840f-90abb6a159ce/events.jsonl
+2026-12-08T12:25:49.5713825Z 
+2026-12-08T12:25:49.5714404Z [29] agent/agent session.error errorType=query statusCode=502 message=Failed to get response from the AI model; retried 5 times (total retry wait time: 14.84 seconds) Last error: 502 Upstream request failed and no fallback model could be dispatched +0.002s
+2026-12-08T12:25:49.5715225Z   path=copilot-session-state/9a81ae18-2053-4d8f-840f-90abb6a159ce/events.jsonl
+2026-12-08T12:25:49.5715469Z 
+2026-12-08T12:25:49.5715559Z [30] agent/agent session.result  +0s
+2026-12-08T12:25:49.5716007Z   path=copilot-session-state/9a81ae18-2053-4d8f-840f-90abb6a159ce/events.jsonl sessionId=9a81ae18-2053-4d8f-840f-90abb6a159ce
+2026-12-08T12:25:49.5716370Z 
+2026-12-08T12:25:49.5716640Z [31] agent/agent session.shutdown shutdownType=routine premiumRequests=0 totalApiDurationMs=0 totalNanoAiu=0 +0.058s
+2026-12-08T12:25:49.5717346Z   path=copilot-session-state/9a81ae18-2053-4d8f-840f-90abb6a159ce/events.jsonl
+2026-12-08T12:25:49.5717598Z 
+2026-12-08T12:25:49.5717715Z [32] agent/agent session.result durationMs=16824 +0s
+2026-12-08T12:25:49.5718187Z   path=copilot-session-state/9a81ae18-2053-4d8f-840f-90abb6a159ce/events.jsonl sessionId=9a81ae18-2053-4d8f-840f-90abb6a159ce
+2026-12-08T12:25:49.5718550Z 
+2026-12-08T12:25:49.5718648Z [33] agent/agent session.result numTurns=1 +0s
+2026-12-08T12:25:49.5719091Z   path=copilot-session-state/9a81ae18-2053-4d8f-840f-90abb6a159ce/events.jsonl sessionId=9a81ae18-2053-4d8f-840f-90abb6a159ce
+2026-12-08T12:25:49.5719443Z 
+2026-12-08T12:25:49.5719929Z [34] agent/agent session.start model=copilot-completions/claude-sonnet-5.5 sessionId=be3257ae-84ec-4e0d-baa1-aefdab94e098 cwd=/home/runner/work/agentic-workflows-lab/agentic-workflows-lab +20.28s
+2026-12-08T12:25:49.5720769Z   path=copilot-session-state/be3257ae-84ec-4e0d-baa1-aefdab94e098/events.jsonl sessionId=be3257ae-84ec-4e0d-baa1-aefdab94e098
+2026-12-08T12:25:49.5721130Z 
+2026-12-08T12:25:49.5721636Z [35] agent/agent session.init sourceEngine=copilot model=copilot-completions/claude-sonnet-5.5 sessionId=be3257ae-84ec-4e0d-baa1-aefdab94e098 cwd=/home/runner/work/agentic-workflows-lab/agentic-workflows-lab +0s
+2026-12-08T12:25:49.5722497Z   path=copilot-session-state/be3257ae-84ec-4e0d-baa1-aefdab94e098/events.jsonl sessionId=be3257ae-84ec-4e0d-baa1-aefdab94e098
+2026-12-08T12:25:49.5722857Z 
+2026-12-08T12:25:49.5723003Z [37] agent/agent system.message [system instructions omitted] +0.204s
+2026-12-08T12:25:49.5723402Z   path=copilot-session-state/be3257ae-84ec-4e0d-baa1-aefdab94e098/events.jsonl
+2026-12-08T12:25:49.5723648Z 
+2026-12-08T12:25:49.5723883Z [38] agent/agent assistant.turn_start turnId=0 interactionId=75eccbfa-302a-44ab-a3ff-94cb44b8feda +0.004s
+2026-12-08T12:25:49.5724359Z   path=copilot-session-state/be3257ae-84ec-4e0d-baa1-aefdab94e098/events.jsonl
+2026-12-08T12:25:49.5724602Z 
+2026-12-08T12:25:49.5724719Z [39] agent/agent assistant.turn_end turnId=0 +16.826s
+2026-12-08T12:25:49.5725070Z   path=copilot-session-state/be3257ae-84ec-4e0d-baa1-aefdab94e098/events.jsonl
+2026-12-08T12:25:49.5725311Z 
+2026-12-08T12:25:49.5725888Z [40] agent/agent session.error errorType=query statusCode=502 message=Failed to get response from the AI model; retried 5 times (total retry wait time: 15.32 seconds) Last error: 502 Upstream request failed and no fallback model could be dispatched +0.002s
+2026-12-08T12:25:49.5726817Z   path=copilot-session-state/be3257ae-84ec-4e0d-baa1-aefdab94e098/events.jsonl
+2026-12-08T12:25:49.5727059Z 
+2026-12-08T12:25:49.5727276Z [41] agent/agent session.result  +0s
+2026-12-08T12:25:49.5727750Z   path=copilot-session-state/be3257ae-84ec-4e0d-baa1-aefdab94e098/events.jsonl sessionId=be3257ae-84ec-4e0d-baa1-aefdab94e098
+2026-12-08T12:25:49.5728122Z 
+2026-12-08T12:25:49.5728391Z [42] agent/agent session.shutdown shutdownType=routine premiumRequests=0 totalApiDurationMs=0 totalNanoAiu=0 +0.058s
+2026-12-08T12:25:49.5729008Z   path=copilot-session-state/be3257ae-84ec-4e0d-baa1-aefdab94e098/events.jsonl
+2026-12-08T12:25:49.5729250Z 
+2026-12-08T12:25:49.5729360Z [43] agent/agent session.result durationMs=17103 +0s
+2026-12-08T12:25:49.5729831Z   path=copilot-session-state/be3257ae-84ec-4e0d-baa1-aefdab94e098/events.jsonl sessionId=be3257ae-84ec-4e0d-baa1-aefdab94e098
+2026-12-08T12:25:49.5730192Z 
+2026-12-08T12:25:49.5730295Z [44] agent/agent session.result numTurns=1 +0s
+2026-12-08T12:25:49.5730741Z   path=copilot-session-state/be3257ae-84ec-4e0d-baa1-aefdab94e098/events.jsonl sessionId=be3257ae-84ec-4e0d-baa1-aefdab94e098

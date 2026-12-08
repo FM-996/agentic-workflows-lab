@@ -1,0 +1,48 @@
+﻿2026-12-08T12:28:28.5144908Z ##[group]Run actions/github-script@3a2844b7e9c422d3c10d287c895573f7108da1b3
+2026-12-08T12:28:28.5145386Z with:
+2026-12-08T12:28:28.5148287Z   github-token: ***
+2026-12-08T12:28:28.5149524Z   script: const path = require('path');
+const actionsDir = path.join(process.env.RUNNER_TEMP, 'gh-aw', 'actions');
+const { setupGlobals } = require(path.join(actionsDir, 'setup_globals.cjs'));
+setupGlobals(core, github, context, exec, io, getOctokit);
+const { main } = require(path.join(actionsDir, 'handle_detection_runs.cjs'));
+await main();
+
+2026-12-08T12:28:28.5150801Z   debug: false
+2026-12-08T12:28:28.5151075Z   user-agent: actions/github-script
+2026-12-08T12:28:28.5151396Z   result-encoding: json
+2026-12-08T12:28:28.5151669Z   retries: 0
+2026-12-08T12:28:28.5151958Z   retry-exempt-status-codes: 400,401,403,404,422
+2026-12-08T12:28:28.5152305Z env:
+2026-12-08T12:28:28.5152552Z   OTEL_EXPORTER_OTLP_ENDPOINT: 
+2026-12-08T12:28:28.5152857Z   OTEL_EXPORTER_OTLP_PROTOCOL: 
+2026-12-08T12:28:28.5153178Z   OTEL_SERVICE_NAME: gh-aw.update-github-info
+2026-12-08T12:28:28.5154084Z   OTEL_RESOURCE_ATTRIBUTES: gh-aw.workflow.name=update-github-info,gh-aw.repository=FM-996/agentic-workflows-lab,gh-aw.run.id=48058894815,github.run_id=48058894815,gh-aw.engine.id=copilot
+2026-12-08T12:28:28.5154895Z   OTEL_EXPORTER_OTLP_HEADERS: 
+2026-12-08T12:28:28.5155365Z   GH_AW_OTLP_LOGS_ENABLED: 
+2026-12-08T12:28:28.5155661Z   GH_AW_OTLP_LOGS_MAX_BYTES: 
+2026-12-08T12:28:28.5155993Z   GH_AW_OTLP_ENDPOINTS: [{"url":"","headers":""}]
+2026-12-08T12:28:28.5156636Z   GH_AW_OTLP_IF_MISSING: ignore
+2026-12-08T12:28:28.5157270Z   GH_AW_JOB_DISPLAY_NAMES: {"activation":"activation","agent":"agent","conclusion":"conclusion","detection":"detection","safe_outputs":"safe_outputs"}
+2026-12-08T12:28:28.5158234Z   GH_AW_JOB_RESULTS: {"activation":{"result":"success"},"agent":{"result":"failure"},"detection":{"result":"success"},"safe_outputs":{"result":"success"}}
+2026-12-08T12:28:28.5159101Z   GH_AW_JOB_TIMING_ELIGIBLE: {"activation":true,"agent":true,"conclusion":true,"detection":true,"safe_outputs":true}
+2026-12-08T12:28:28.5159655Z   GH_AW_RUNTIME_FEATURES: 
+2026-12-08T12:28:28.5160007Z   GITHUB_AW_OTEL_TRACE_ID: a1c5996c34d1d0fa7294e9f91ba585fe
+2026-12-08T12:28:28.5160418Z   GITHUB_AW_OTEL_PARENT_SPAN_ID: f97ad565fe6c306d
+2026-12-08T12:28:28.5160812Z   GITHUB_AW_OTEL_JOB_START_MS: 1796732900197
+2026-12-08T12:28:28.5161216Z   GH_AW_AGENT_OUTPUT: /tmp/gh-aw/agent_output.json
+2026-12-08T12:28:28.5161592Z   GH_AW_WORKFLOW_NAME: update-github-info
+2026-12-08T12:28:28.5162242Z   GH_AW_WORKFLOW_SOURCE_URL: https://github.com/FM-996/agentic-workflows-lab/blob/main/.github/workflows/update-github-info.md
+2026-12-08T12:28:28.5163006Z   GH_AW_RUN_URL: https://github.com/FM-996/agentic-workflows-lab/actions/runs/48058894815
+2026-12-08T12:28:28.5163488Z   GH_AW_DETECTION_CONCLUSION: warning
+2026-12-08T12:28:28.5163816Z   GH_AW_DETECTION_REASON: agent_failure
+2026-12-08T12:28:28.5164147Z   GH_AW_DETECTION_THREAT_KINDS: 
+2026-12-08T12:28:28.5164444Z ##[endgroup]
+2026-12-08T12:28:28.6930624Z Detection conclusion: warning
+2026-12-08T12:28:28.6940246Z Detection category: detector_execution_failure
+2026-12-08T12:28:28.6944429Z Workflow name: update-github-info
+2026-12-08T12:28:28.6951956Z Run URL: https://github.com/FM-996/agentic-workflows-lab/actions/runs/48058894815
+2026-12-08T12:28:28.6958788Z Detection problem detected (warning), posting to tracking issue
+2026-12-08T12:28:28.6967445Z Searching for detection runs issue: "[aw] Detection Runs"
+2026-12-08T12:28:29.4312612Z Found existing detection runs issue #4: https://github.com/FM-996/agentic-workflows-lab/issues/4
+2026-12-08T12:28:30.0979271Z ✓ Posted detection run comment to issue #4

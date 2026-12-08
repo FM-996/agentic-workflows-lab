@@ -1,0 +1,51 @@
+﻿2026-12-08T12:27:41.3647498Z ##[group]Run actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
+2026-12-08T12:27:41.3647856Z with:
+2026-12-08T12:27:41.3648024Z   name: detection
+2026-12-08T12:27:41.3648995Z   path: /tmp/gh-aw/threat-detection/detection_result.json
+/tmp/gh-aw/threat-detection/execution.json
+/tmp/gh-aw/threat-detection/detection_usage.json
+/tmp/gh-aw/threat-detection/detection_usage.jsonl
+/tmp/gh-aw/threat-detection/detection_harness_retry.json
+/tmp/gh-aw/threat-detection/sandbox/firewall/logs/
+/tmp/gh-aw/threat-detection/sandbox/firewall/audit/
+
+2026-12-08T12:27:41.3650131Z   if-no-files-found: ignore
+2026-12-08T12:27:41.3650338Z   retention-days: 0
+2026-12-08T12:27:41.3650721Z   compression-level: 6
+2026-12-08T12:27:41.3650921Z   overwrite: false
+2026-12-08T12:27:41.3651104Z   include-hidden-files: false
+2026-12-08T12:27:41.3651318Z   archive: true
+2026-12-08T12:27:41.3651494Z env:
+2026-12-08T12:27:41.3651665Z   OTEL_EXPORTER_OTLP_ENDPOINT: 
+2026-12-08T12:27:41.3651887Z   OTEL_EXPORTER_OTLP_PROTOCOL: 
+2026-12-08T12:27:41.3652141Z   OTEL_SERVICE_NAME: gh-aw.update-github-info
+2026-12-08T12:27:41.3652759Z   OTEL_RESOURCE_ATTRIBUTES: gh-aw.workflow.name=update-github-info,gh-aw.repository=FM-996/agentic-workflows-lab,gh-aw.run.id=48058894815,github.run_id=48058894815,gh-aw.engine.id=copilot
+2026-12-08T12:27:41.3653379Z   OTEL_EXPORTER_OTLP_HEADERS: 
+2026-12-08T12:27:41.3653585Z   GH_AW_OTLP_LOGS_ENABLED: 
+2026-12-08T12:27:41.3653792Z   GH_AW_OTLP_LOGS_MAX_BYTES: 
+2026-12-08T12:27:41.3654032Z   GH_AW_OTLP_ENDPOINTS: [{"url":"","headers":""}]
+2026-12-08T12:27:41.3654385Z   GH_AW_OTLP_IF_MISSING: ignore
+2026-12-08T12:27:41.3654688Z   GH_AW_RUNTIME_FEATURES: 
+2026-12-08T12:27:41.3655045Z   GITHUB_AW_OTEL_TRACE_ID: a1c5996c34d1d0fa7294e9f91ba585fe
+2026-12-08T12:27:41.3655489Z   GITHUB_AW_OTEL_PARENT_SPAN_ID: 4e8d4b8a1c97aded
+2026-12-08T12:27:41.3655900Z   GITHUB_AW_OTEL_JOB_START_MS: 1796732770054
+2026-12-08T12:27:41.3656299Z   GH_AW_PROMPT: /tmp/gh-aw/aw-prompts/prompt.txt
+2026-12-08T12:27:41.3656722Z   GH_AW_RUNTIME_TMP_DIR: /tmp/gh-aw-runtime-veQrBS
+2026-12-08T12:27:41.3657116Z   GH_AW_RUNTIME_TMP_ID: 64512:8305603:1001
+2026-12-08T12:27:41.3657419Z   TMPDIR: /tmp/gh-aw-runtime-veQrBS
+2026-12-08T12:27:41.3658014Z   AWF_TOKEN_USAGE_LOG: /tmp/gh-aw/sandbox/firewall/logs/api-proxy-logs/token-usage.jsonl
+2026-12-08T12:27:41.3658528Z ##[endgroup]
+2026-12-08T12:27:41.4816809Z Multiple search paths detected. Calculating the least common ancestor of all paths
+2026-12-08T12:27:41.4821311Z The least common ancestor is /tmp/gh-aw/threat-detection. This will be the root directory of the artifact
+2026-12-08T12:27:41.4822330Z With the provided path, there will be 18 files uploaded
+2026-12-08T12:27:41.4823347Z Artifact name is valid!
+2026-12-08T12:27:41.4825841Z Root directory input is valid!
+2026-12-08T12:27:41.8793742Z Uploading artifact: detection.zip
+2026-12-08T12:27:41.8821231Z Beginning upload of artifact content to blob storage
+2026-12-08T12:27:42.3582053Z Uploaded bytes 19340
+2026-12-08T12:27:42.4508375Z Finished uploading artifact content to blob storage!
+2026-12-08T12:27:42.4509541Z SHA256 digest of uploaded artifact is a7ee855521a0b5f03fc9ab600a0001f1ff78bf4a5f7c649dd3c551948bbde349
+2026-12-08T12:27:42.4510254Z Finalizing artifact upload
+2026-12-08T12:27:43.0197488Z Artifact detection successfully finalized. Artifact ID 16167771950
+2026-12-08T12:27:43.0198208Z Artifact detection has been successfully uploaded! Final size is 19340 bytes. Artifact ID is 16167771950
+2026-12-08T12:27:43.0200904Z Artifact download URL: https://github.com/FM-996/agentic-workflows-lab/actions/runs/48058894815/artifacts/16167771950

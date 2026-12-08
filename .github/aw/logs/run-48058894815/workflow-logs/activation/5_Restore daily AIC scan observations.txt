@@ -1,0 +1,33 @@
+﻿2026-12-08T12:22:25.8526535Z ##[group]Run actions/github-script@3a2844b7e9c422d3c10d287c895573f7108da1b3
+2026-12-08T12:22:25.8528253Z with:
+2026-12-08T12:22:25.8536208Z   github-token: ***
+2026-12-08T12:22:25.8539018Z   script: const path = require('path');
+const actionsDir = path.join(process.env.RUNNER_TEMP, 'gh-aw', 'actions');
+const { setupGlobals } = require(path.join(actionsDir, 'setup_globals.cjs'));
+setupGlobals(core, github, context, exec, io, getOctokit);
+const { main } = require(path.join(actionsDir, 'restore_aic_scan_cache.cjs'));
+await main();
+
+2026-12-08T12:22:25.8542405Z   debug: false
+2026-12-08T12:22:25.8542932Z   user-agent: actions/github-script
+2026-12-08T12:22:25.8545145Z   result-encoding: json
+2026-12-08T12:22:25.8545718Z   retries: 0
+2026-12-08T12:22:25.8546256Z   retry-exempt-status-codes: 400,401,403,404,422
+2026-12-08T12:22:25.8546904Z env:
+2026-12-08T12:22:25.8547374Z   OTEL_EXPORTER_OTLP_ENDPOINT: 
+2026-12-08T12:22:25.8551959Z   OTEL_EXPORTER_OTLP_PROTOCOL: 
+2026-12-08T12:22:25.8552698Z   OTEL_SERVICE_NAME: gh-aw.update-github-info
+2026-12-08T12:22:25.8554352Z   OTEL_RESOURCE_ATTRIBUTES: gh-aw.workflow.name=update-github-info,gh-aw.repository=FM-996/agentic-workflows-lab,gh-aw.run.id=48058894815,github.run_id=48058894815,gh-aw.engine.id=copilot
+2026-12-08T12:22:25.8555879Z   OTEL_EXPORTER_OTLP_HEADERS: 
+2026-12-08T12:22:25.8556439Z   GH_AW_OTLP_LOGS_ENABLED: 
+2026-12-08T12:22:25.8556984Z   GH_AW_OTLP_LOGS_MAX_BYTES: 
+2026-12-08T12:22:25.8557572Z   GH_AW_OTLP_ENDPOINTS: [{"url":"","headers":""}]
+2026-12-08T12:22:25.8558247Z   GH_AW_OTLP_IF_MISSING: ignore
+2026-12-08T12:22:25.8558811Z   GH_AW_MAX_DAILY_AI_CREDITS: 5000
+2026-12-08T12:22:25.8559376Z   GH_AW_RUNTIME_FEATURES: 
+2026-12-08T12:22:25.8559999Z   GITHUB_AW_OTEL_TRACE_ID: a1c5996c34d1d0fa7294e9f91ba585fe
+2026-12-08T12:22:25.8560925Z   GITHUB_AW_OTEL_PARENT_SPAN_ID: 47beb2ac7747fe68
+2026-12-08T12:22:25.8561596Z   GITHUB_AW_OTEL_JOB_START_MS: 1796732544515
+2026-12-08T12:22:25.8562223Z   GH_AW_HAS_SLASH_COMMAND: false
+2026-12-08T12:22:25.8562776Z   GH_AW_HAS_LABEL_COMMAND: false
+2026-12-08T12:22:25.8563318Z ##[endgroup]

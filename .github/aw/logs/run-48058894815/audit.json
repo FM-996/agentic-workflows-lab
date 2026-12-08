@@ -1,0 +1,1696 @@
+{
+  "schema_version": 13,
+  "cache_source": "full",
+  "overview": {
+    "run_id": 48058894815,
+    "workflow_name": "update-github-info",
+    "status": "completed",
+    "conclusion": "failure",
+    "created_at": "2026-12-08T12:22:01Z",
+    "started_at": "2026-12-08T12:22:01Z",
+    "updated_at": "2026-12-08T12:28:44Z",
+    "duration": "6.7m",
+    "event": "workflow_dispatch",
+    "branch": "main",
+    "url": "https://github.com/FM-996/agentic-workflows-lab/actions/runs/48058894815",
+    "logs_path": "/home/fmouad/Dev_WSL/personal_github_repos/agentic-workflows-lab/.github/aw/logs/run-48058894815"
+  },
+  "comparison": {
+    "baseline_found": false
+  },
+  "task_domain": {
+    "name": "code_fix",
+    "label": "Code Fix",
+    "reason": "The workflow appears oriented toward code changes or pull request review."
+  },
+  "behavior_fingerprint": {
+    "execution_style": "directed",
+    "tool_breadth": "narrow",
+    "actuation_style": "read_only",
+    "resource_profile": "moderate",
+    "dispatch_mode": "standalone",
+    "agentic_fraction": 1
+  },
+  "metrics": {
+    "working_set": {
+      "measurement_state": "unavailable",
+      "cumulative_input_tokens": 0,
+      "peak_input_tokens": 0,
+      "rebuild_excess_tokens": 0,
+      "invocations": 0
+    },
+    "action_minutes": 7,
+    "turns": 1,
+    "error_count": 5,
+    "warning_count": 0
+  },
+  "key_findings": [
+    {
+      "code": "workflow_failed",
+      "category": "error",
+      "severity": "critical",
+      "title": "Workflow Failed",
+      "description": "Workflow 'update-github-info' failed with 5 error(s): ##[error]Process completed with exit code 2.",
+      "impact": "Workflow did not complete successfully and may need intervention",
+      "playbook_url": "https://github.com/github/gh-aw/blob/main/.github/aw/debug-playbook.md#audit-findings"
+    }
+  ],
+  "recommendations": [
+    {
+      "priority": "high",
+      "action": "Review error logs to identify root cause of failure",
+      "reason": "Understanding failure causes helps prevent recurrence",
+      "example": "Check the errors field for specific error messages, or inspect the log files in logs_path"
+    }
+  ],
+  "observability_insights": [
+    {
+      "category": "execution",
+      "severity": "info",
+      "title": "Directed execution path",
+      "summary": "The run remained relatively linear with 1 turns and 0 tool types.",
+      "evidence": "turns=1 tool_types=0"
+    },
+    {
+      "category": "actuation",
+      "severity": "info",
+      "title": "Read-only posture observed",
+      "summary": "The workflow stayed in an analysis posture and did not emit any GitHub write actions.",
+      "evidence": "created_items=0 safe_items=0"
+    },
+    {
+      "category": "network",
+      "severity": "info",
+      "title": "Network policy aligned",
+      "summary": "The firewall observed 33 request(s) with 0 blocked, for a 0% block rate.",
+      "evidence": "blocked=0 total=33"
+    },
+    {
+      "category": "execution",
+      "severity": "info",
+      "title": "Log template patterns mined",
+      "summary": "Analysis identified 2 distinct event templates across 6 pipeline stages from 2 events.",
+      "evidence": "finish=1 plan=1"
+    },
+    {
+      "category": "execution",
+      "severity": "info",
+      "title": "Agent stage sequence",
+      "summary": "The observed pipeline stage sequence for this run.",
+      "evidence": "plan finish"
+    }
+  ],
+  "performance_metrics": {
+    "network_requests": 33
+  },
+  "engine_config": {
+    "engine_id": "copilot",
+    "engine_name": "GitHub Copilot CLI",
+    "model": "claude-sonnet-5.5",
+    "requested_model": "auto",
+    "version": "1.0.103",
+    "cli_version": "v1.2.2",
+    "firewall_version": "v0.29.11",
+    "trigger_event": "workflow_dispatch",
+    "repository": "FM-996/agentic-workflows-lab",
+    "dry_run": false
+  },
+  "prompt_analysis": {
+    "prompt_size": 15783,
+    "prompt_file": "aw-prompts/prompt.txt"
+  },
+  "session_analysis": {
+    "wall_time": "6.7m",
+    "turn_count": 1,
+    "avg_turn_duration": "6.7m",
+    "timeout_detected": false
+  },
+  "safe_output_summary": {
+    "total_items": 0,
+    "items_by_type": {},
+    "summary": "No items",
+    "temporary_id_map_status": "loaded"
+  },
+  "downloaded_files": [
+    {
+      "path": "/home/fmouad/Dev_WSL/personal_github_repos/agentic-workflows-lab/.github/aw/logs/run-48058894815/.downloaded-artifacts/all",
+      "size": 0,
+      "description": ""
+    },
+    {
+      "path": "/home/fmouad/Dev_WSL/personal_github_repos/agentic-workflows-lab/.github/aw/logs/run-48058894815/agent/harness_retry.json",
+      "size": 1221,
+      "description": "JSON data file"
+    },
+    {
+      "path": "/home/fmouad/Dev_WSL/personal_github_repos/agentic-workflows-lab/.github/aw/logs/run-48058894815/agent/model-resolution.json",
+      "size": 203,
+      "description": "JSON data file"
+    },
+    {
+      "path": "/home/fmouad/Dev_WSL/personal_github_repos/agentic-workflows-lab/.github/aw/logs/run-48058894815/agent-errors.jsonl",
+      "size": 139,
+      "description": "JSON Lines data file"
+    },
+    {
+      "path": "/home/fmouad/Dev_WSL/personal_github_repos/agentic-workflows-lab/.github/aw/logs/run-48058894815/agent-session.jsonl",
+      "size": 243550,
+      "description": "JSON Lines data file"
+    },
+    {
+      "path": "/home/fmouad/Dev_WSL/personal_github_repos/agentic-workflows-lab/.github/aw/logs/run-48058894815/agent-stdio.log",
+      "size": 368435,
+      "description": "Agent standard output/error logs"
+    },
+    {
+      "path": "/home/fmouad/Dev_WSL/personal_github_repos/agentic-workflows-lab/.github/aw/logs/run-48058894815/agent_execution.json",
+      "size": 89,
+      "description": "JSON data file"
+    },
+    {
+      "path": "/home/fmouad/Dev_WSL/personal_github_repos/agentic-workflows-lab/.github/aw/logs/run-48058894815/agent_execution_exit_code.txt",
+      "size": 1,
+      "description": "Text file"
+    },
+    {
+      "path": "/home/fmouad/Dev_WSL/personal_github_repos/agentic-workflows-lab/.github/aw/logs/run-48058894815/agent_output.json",
+      "size": 1297,
+      "description": "Validated safe outputs"
+    },
+    {
+      "path": "/home/fmouad/Dev_WSL/personal_github_repos/agentic-workflows-lab/.github/aw/logs/run-48058894815/aw-prompts/prompt-import-tree.json",
+      "size": 16453,
+      "description": "JSON data file"
+    },
+    {
+      "path": "/home/fmouad/Dev_WSL/personal_github_repos/agentic-workflows-lab/.github/aw/logs/run-48058894815/aw-prompts/prompt-literal-values.json",
+      "size": 64412,
+      "description": "JSON data file"
+    },
+    {
+      "path": "/home/fmouad/Dev_WSL/personal_github_repos/agentic-workflows-lab/.github/aw/logs/run-48058894815/aw-prompts/prompt-template.txt",
+      "size": 16203,
+      "description": "Text file"
+    },
+    {
+      "path": "/home/fmouad/Dev_WSL/personal_github_repos/agentic-workflows-lab/.github/aw/logs/run-48058894815/aw-prompts/prompt.txt",
+      "size": 15783,
+      "description": "Input prompt for AI agent"
+    },
+    {
+      "path": "/home/fmouad/Dev_WSL/personal_github_repos/agentic-workflows-lab/.github/aw/logs/run-48058894815/aw-prompts/system.txt",
+      "size": 14768,
+      "description": "Text file"
+    },
+    {
+      "path": "/home/fmouad/Dev_WSL/personal_github_repos/agentic-workflows-lab/.github/aw/logs/run-48058894815/aw-prompts/user.txt",
+      "size": 1015,
+      "description": "Text file"
+    },
+    {
+      "path": "/home/fmouad/Dev_WSL/personal_github_repos/agentic-workflows-lab/.github/aw/logs/run-48058894815/aw_info.json",
+      "size": 1754,
+      "description": "Engine configuration and workflow metadata"
+    },
+    {
+      "path": "/home/fmouad/Dev_WSL/personal_github_repos/agentic-workflows-lab/.github/aw/logs/run-48058894815/awf-config.json",
+      "size": 5815,
+      "description": "JSON data file"
+    },
+    {
+      "path": "/home/fmouad/Dev_WSL/personal_github_repos/agentic-workflows-lab/.github/aw/logs/run-48058894815/detection/detection_harness_retry.json",
+      "size": 253,
+      "description": "JSON data file"
+    },
+    {
+      "path": "/home/fmouad/Dev_WSL/personal_github_repos/agentic-workflows-lab/.github/aw/logs/run-48058894815/detection/detection_usage.json",
+      "size": 3,
+      "description": "JSON data file"
+    },
+    {
+      "path": "/home/fmouad/Dev_WSL/personal_github_repos/agentic-workflows-lab/.github/aw/logs/run-48058894815/detection/detection_usage.jsonl",
+      "size": 23,
+      "description": "JSON Lines data file"
+    },
+    {
+      "path": "/home/fmouad/Dev_WSL/personal_github_repos/agentic-workflows-lab/.github/aw/logs/run-48058894815/detection/execution.json",
+      "size": 93,
+      "description": "JSON data file"
+    },
+    {
+      "path": "/home/fmouad/Dev_WSL/personal_github_repos/agentic-workflows-lab/.github/aw/logs/run-48058894815/detection/sandbox/firewall/audit/awf-resolved-config.json",
+      "size": 9087,
+      "description": "JSON data file"
+    },
+    {
+      "path": "/home/fmouad/Dev_WSL/personal_github_repos/agentic-workflows-lab/.github/aw/logs/run-48058894815/detection/sandbox/firewall/audit/docker-compose.redacted.yml",
+      "size": 17925,
+      "description": ""
+    },
+    {
+      "path": "/home/fmouad/Dev_WSL/personal_github_repos/agentic-workflows-lab/.github/aw/logs/run-48058894815/detection/sandbox/firewall/audit/image-manifest.json",
+      "size": 531,
+      "description": "JSON data file"
+    },
+    {
+      "path": "/home/fmouad/Dev_WSL/personal_github_repos/agentic-workflows-lab/.github/aw/logs/run-48058894815/detection/sandbox/firewall/audit/policy-manifest.json",
+      "size": 2515,
+      "description": "JSON data file"
+    },
+    {
+      "path": "/home/fmouad/Dev_WSL/personal_github_repos/agentic-workflows-lab/.github/aw/logs/run-48058894815/detection/sandbox/firewall/audit/sensitive-paths.json",
+      "size": 1441,
+      "description": "JSON data file"
+    },
+    {
+      "path": "/home/fmouad/Dev_WSL/personal_github_repos/agentic-workflows-lab/.github/aw/logs/run-48058894815/detection/sandbox/firewall/audit/squid.conf",
+      "size": 7812,
+      "description": ""
+    },
+    {
+      "path": "/home/fmouad/Dev_WSL/personal_github_repos/agentic-workflows-lab/.github/aw/logs/run-48058894815/detection/sandbox/firewall/logs/access.log",
+      "size": 3199,
+      "description": "Log file"
+    },
+    {
+      "path": "/home/fmouad/Dev_WSL/personal_github_repos/agentic-workflows-lab/.github/aw/logs/run-48058894815/detection/sandbox/firewall/logs/api-proxy-logs/agent-runtime/started-at-ms",
+      "size": 14,
+      "description": ""
+    },
+    {
+      "path": "/home/fmouad/Dev_WSL/personal_github_repos/agentic-workflows-lab/.github/aw/logs/run-48058894815/detection/sandbox/firewall/logs/api-proxy-logs/harness-observation.json",
+      "size": 118,
+      "description": "JSON data file"
+    },
+    {
+      "path": "/home/fmouad/Dev_WSL/personal_github_repos/agentic-workflows-lab/.github/aw/logs/run-48058894815/detection/sandbox/firewall/logs/api-proxy-logs/models.json",
+      "size": 22283,
+      "description": "JSON data file"
+    },
+    {
+      "path": "/home/fmouad/Dev_WSL/personal_github_repos/agentic-workflows-lab/.github/aw/logs/run-48058894815/detection/sandbox/firewall/logs/api-proxy-logs/otel.jsonl",
+      "size": 3636,
+      "description": "JSON Lines data file"
+    },
+    {
+      "path": "/home/fmouad/Dev_WSL/personal_github_repos/agentic-workflows-lab/.github/aw/logs/run-48058894815/detection/sandbox/firewall/logs/api-proxy-logs/token-usage.jsonl",
+      "size": 0,
+      "description": "JSON Lines data file"
+    },
+    {
+      "path": "/home/fmouad/Dev_WSL/personal_github_repos/agentic-workflows-lab/.github/aw/logs/run-48058894815/detection/sandbox/firewall/logs/audit.jsonl",
+      "size": 6569,
+      "description": "JSON Lines data file"
+    },
+    {
+      "path": "/home/fmouad/Dev_WSL/personal_github_repos/agentic-workflows-lab/.github/aw/logs/run-48058894815/detection/sandbox/firewall/logs/cache.log",
+      "size": 2777,
+      "description": "Log file"
+    },
+    {
+      "path": "/home/fmouad/Dev_WSL/personal_github_repos/agentic-workflows-lab/.github/aw/logs/run-48058894815/github_rate_limits.jsonl",
+      "size": 663,
+      "description": "JSON Lines data file"
+    },
+    {
+      "path": "/home/fmouad/Dev_WSL/personal_github_repos/agentic-workflows-lab/.github/aw/logs/run-48058894815/mcp-logs/configuration.jsonl",
+      "size": 182,
+      "description": "JSON Lines data file"
+    },
+    {
+      "path": "/home/fmouad/Dev_WSL/personal_github_repos/agentic-workflows-lab/.github/aw/logs/run-48058894815/mcp-logs/gateway.md",
+      "size": 2832,
+      "description": "Markdown documentation"
+    },
+    {
+      "path": "/home/fmouad/Dev_WSL/personal_github_repos/agentic-workflows-lab/.github/aw/logs/run-48058894815/mcp-logs/github.log",
+      "size": 1877,
+      "description": "Log file"
+    },
+    {
+      "path": "/home/fmouad/Dev_WSL/personal_github_repos/agentic-workflows-lab/.github/aw/logs/run-48058894815/mcp-logs/mcp-gateway.log",
+      "size": 86269,
+      "description": "Log file"
+    },
+    {
+      "path": "/home/fmouad/Dev_WSL/personal_github_repos/agentic-workflows-lab/.github/aw/logs/run-48058894815/mcp-logs/observed-url-domains.json",
+      "size": 2,
+      "description": "JSON data file"
+    },
+    {
+      "path": "/home/fmouad/Dev_WSL/personal_github_repos/agentic-workflows-lab/.github/aw/logs/run-48058894815/mcp-logs/rpc-messages.jsonl",
+      "size": 148723,
+      "description": "JSON Lines data file"
+    },
+    {
+      "path": "/home/fmouad/Dev_WSL/personal_github_repos/agentic-workflows-lab/.github/aw/logs/run-48058894815/mcp-logs/safeoutputs.log",
+      "size": 2427,
+      "description": "Log file"
+    },
+    {
+      "path": "/home/fmouad/Dev_WSL/personal_github_repos/agentic-workflows-lab/.github/aw/logs/run-48058894815/mcp-logs/tools.json",
+      "size": 7916,
+      "description": "JSON data file"
+    },
+    {
+      "path": "/home/fmouad/Dev_WSL/personal_github_repos/agentic-workflows-lab/.github/aw/logs/run-48058894815/models.json",
+      "size": 19139,
+      "description": "JSON data file"
+    },
+    {
+      "path": "/home/fmouad/Dev_WSL/personal_github_repos/agentic-workflows-lab/.github/aw/logs/run-48058894815/otel.jsonl",
+      "size": 3417,
+      "description": "JSON Lines data file"
+    },
+    {
+      "path": "/home/fmouad/Dev_WSL/personal_github_repos/agentic-workflows-lab/.github/aw/logs/run-48058894815/pre-agent-audit.txt",
+      "size": 80351,
+      "description": "Text file"
+    },
+    {
+      "path": "/home/fmouad/Dev_WSL/personal_github_repos/agentic-workflows-lab/.github/aw/logs/run-48058894815/runtime/aw_info.json",
+      "size": 2011,
+      "description": "Engine configuration and workflow metadata"
+    },
+    {
+      "path": "/home/fmouad/Dev_WSL/personal_github_repos/agentic-workflows-lab/.github/aw/logs/run-48058894815/safe-output-items.jsonl",
+      "size": 0,
+      "description": "Created items manifest (audit trail)"
+    },
+    {
+      "path": "/home/fmouad/Dev_WSL/personal_github_repos/agentic-workflows-lab/.github/aw/logs/run-48058894815/safe-output-outcomes.jsonl",
+      "size": 119,
+      "description": "JSON Lines data file"
+    },
+    {
+      "path": "/home/fmouad/Dev_WSL/personal_github_repos/agentic-workflows-lab/.github/aw/logs/run-48058894815/sandbox/agent/logs/copilot-model-selection.json",
+      "size": 122,
+      "description": "JSON data file"
+    },
+    {
+      "path": "/home/fmouad/Dev_WSL/personal_github_repos/agentic-workflows-lab/.github/aw/logs/run-48058894815/sandbox/agent/logs/copilot-session-state/8edd72f5-d571-449f-9ef9-4103efa2e188/checkpoints/index.md",
+      "size": 172,
+      "description": "Markdown documentation"
+    },
+    {
+      "path": "/home/fmouad/Dev_WSL/personal_github_repos/agentic-workflows-lab/.github/aw/logs/run-48058894815/sandbox/agent/logs/copilot-session-state/8edd72f5-d571-449f-9ef9-4103efa2e188/events.jsonl",
+      "size": 56141,
+      "description": "JSON Lines data file"
+    },
+    {
+      "path": "/home/fmouad/Dev_WSL/personal_github_repos/agentic-workflows-lab/.github/aw/logs/run-48058894815/sandbox/agent/logs/copilot-session-state/9a81ae18-2053-4d8f-840f-90abb6a159ce/checkpoints/index.md",
+      "size": 172,
+      "description": "Markdown documentation"
+    },
+    {
+      "path": "/home/fmouad/Dev_WSL/personal_github_repos/agentic-workflows-lab/.github/aw/logs/run-48058894815/sandbox/agent/logs/copilot-session-state/9a81ae18-2053-4d8f-840f-90abb6a159ce/events.jsonl",
+      "size": 56141,
+      "description": "JSON Lines data file"
+    },
+    {
+      "path": "/home/fmouad/Dev_WSL/personal_github_repos/agentic-workflows-lab/.github/aw/logs/run-48058894815/sandbox/agent/logs/copilot-session-state/be3257ae-84ec-4e0d-baa1-aefdab94e098/checkpoints/index.md",
+      "size": 172,
+      "description": "Markdown documentation"
+    },
+    {
+      "path": "/home/fmouad/Dev_WSL/personal_github_repos/agentic-workflows-lab/.github/aw/logs/run-48058894815/sandbox/agent/logs/copilot-session-state/be3257ae-84ec-4e0d-baa1-aefdab94e098/events.jsonl",
+      "size": 56141,
+      "description": "JSON Lines data file"
+    },
+    {
+      "path": "/home/fmouad/Dev_WSL/personal_github_repos/agentic-workflows-lab/.github/aw/logs/run-48058894815/sandbox/agent/logs/copilot-session-state/d2741cef-1caf-4d09-a2dc-faa4d5898b4f/checkpoints/index.md",
+      "size": 172,
+      "description": "Markdown documentation"
+    },
+    {
+      "path": "/home/fmouad/Dev_WSL/personal_github_repos/agentic-workflows-lab/.github/aw/logs/run-48058894815/sandbox/agent/logs/copilot-session-state/d2741cef-1caf-4d09-a2dc-faa4d5898b4f/events.jsonl",
+      "size": 56141,
+      "description": "JSON Lines data file"
+    },
+    {
+      "path": "/home/fmouad/Dev_WSL/personal_github_repos/agentic-workflows-lab/.github/aw/logs/run-48058894815/sandbox/agent/logs/process-1796732640956-1826.log",
+      "size": 1450318,
+      "description": "Log file"
+    },
+    {
+      "path": "/home/fmouad/Dev_WSL/personal_github_repos/agentic-workflows-lab/.github/aw/logs/run-48058894815/sandbox/firewall/audit/awf-resolved-config.json",
+      "size": 10697,
+      "description": "JSON data file"
+    },
+    {
+      "path": "/home/fmouad/Dev_WSL/personal_github_repos/agentic-workflows-lab/.github/aw/logs/run-48058894815/sandbox/firewall/audit/docker-compose.redacted.yml",
+      "size": 19772,
+      "description": ""
+    },
+    {
+      "path": "/home/fmouad/Dev_WSL/personal_github_repos/agentic-workflows-lab/.github/aw/logs/run-48058894815/sandbox/firewall/audit/image-manifest.json",
+      "size": 531,
+      "description": "JSON data file"
+    },
+    {
+      "path": "/home/fmouad/Dev_WSL/personal_github_repos/agentic-workflows-lab/.github/aw/logs/run-48058894815/sandbox/firewall/audit/policy-manifest.json",
+      "size": 4054,
+      "description": "JSON data file"
+    },
+    {
+      "path": "/home/fmouad/Dev_WSL/personal_github_repos/agentic-workflows-lab/.github/aw/logs/run-48058894815/sandbox/firewall/audit/sensitive-paths.json",
+      "size": 1441,
+      "description": "JSON data file"
+    },
+    {
+      "path": "/home/fmouad/Dev_WSL/personal_github_repos/agentic-workflows-lab/.github/aw/logs/run-48058894815/sandbox/firewall/audit/squid.conf",
+      "size": 12269,
+      "description": ""
+    },
+    {
+      "path": "/home/fmouad/Dev_WSL/personal_github_repos/agentic-workflows-lab/.github/aw/logs/run-48058894815/sandbox/firewall/awf-reflect.json",
+      "size": 75307,
+      "description": "JSON data file"
+    },
+    {
+      "path": "/home/fmouad/Dev_WSL/personal_github_repos/agentic-workflows-lab/.github/aw/logs/run-48058894815/sandbox/firewall/logs/access.log",
+      "size": 10713,
+      "description": "Log file"
+    },
+    {
+      "path": "/home/fmouad/Dev_WSL/personal_github_repos/agentic-workflows-lab/.github/aw/logs/run-48058894815/sandbox/firewall/logs/api-proxy-logs/agent-runtime/started-at-ms",
+      "size": 14,
+      "description": ""
+    },
+    {
+      "path": "/home/fmouad/Dev_WSL/personal_github_repos/agentic-workflows-lab/.github/aw/logs/run-48058894815/sandbox/firewall/logs/api-proxy-logs/harness-observation.json",
+      "size": 118,
+      "description": "JSON data file"
+    },
+    {
+      "path": "/home/fmouad/Dev_WSL/personal_github_repos/agentic-workflows-lab/.github/aw/logs/run-48058894815/sandbox/firewall/logs/api-proxy-logs/models.json",
+      "size": 22283,
+      "description": "JSON data file"
+    },
+    {
+      "path": "/home/fmouad/Dev_WSL/personal_github_repos/agentic-workflows-lab/.github/aw/logs/run-48058894815/sandbox/firewall/logs/api-proxy-logs/otel.jsonl",
+      "size": 14544,
+      "description": "JSON Lines data file"
+    },
+    {
+      "path": "/home/fmouad/Dev_WSL/personal_github_repos/agentic-workflows-lab/.github/aw/logs/run-48058894815/sandbox/firewall/logs/api-proxy-logs/token-usage.jsonl",
+      "size": 0,
+      "description": "JSON Lines data file"
+    },
+    {
+      "path": "/home/fmouad/Dev_WSL/personal_github_repos/agentic-workflows-lab/.github/aw/logs/run-48058894815/sandbox/firewall/logs/audit.jsonl",
+      "size": 21900,
+      "description": "JSON Lines data file"
+    },
+    {
+      "path": "/home/fmouad/Dev_WSL/personal_github_repos/agentic-workflows-lab/.github/aw/logs/run-48058894815/sandbox/firewall/logs/cache.log",
+      "size": 6330,
+      "description": "Log file"
+    },
+    {
+      "path": "/home/fmouad/Dev_WSL/personal_github_repos/agentic-workflows-lab/.github/aw/logs/run-48058894815/skill_inventory.json",
+      "size": 205,
+      "description": "JSON data file"
+    },
+    {
+      "path": "/home/fmouad/Dev_WSL/personal_github_repos/agentic-workflows-lab/.github/aw/logs/run-48058894815/temporary-id-map.json",
+      "size": 3,
+      "description": "JSON data file"
+    },
+    {
+      "path": "/home/fmouad/Dev_WSL/personal_github_repos/agentic-workflows-lab/.github/aw/logs/run-48058894815/usage/activity/summary.json",
+      "size": 4042,
+      "description": "JSON data file"
+    },
+    {
+      "path": "/home/fmouad/Dev_WSL/personal_github_repos/agentic-workflows-lab/.github/aw/logs/run-48058894815/usage/agent/execution.json",
+      "size": 89,
+      "description": "JSON data file"
+    },
+    {
+      "path": "/home/fmouad/Dev_WSL/personal_github_repos/agentic-workflows-lab/.github/aw/logs/run-48058894815/usage/agent/harness_retry.json",
+      "size": 1221,
+      "description": "JSON data file"
+    },
+    {
+      "path": "/home/fmouad/Dev_WSL/personal_github_repos/agentic-workflows-lab/.github/aw/logs/run-48058894815/usage/agent/token_usage.jsonl",
+      "size": 0,
+      "description": "JSON Lines data file"
+    },
+    {
+      "path": "/home/fmouad/Dev_WSL/personal_github_repos/agentic-workflows-lab/.github/aw/logs/run-48058894815/usage/aw_info.json",
+      "size": 2011,
+      "description": "Engine configuration and workflow metadata"
+    },
+    {
+      "path": "/home/fmouad/Dev_WSL/personal_github_repos/agentic-workflows-lab/.github/aw/logs/run-48058894815/usage/aw_session.jsonl",
+      "size": 304699,
+      "description": "JSON Lines data file"
+    },
+    {
+      "path": "/home/fmouad/Dev_WSL/personal_github_repos/agentic-workflows-lab/.github/aw/logs/run-48058894815/usage/detection/execution.json",
+      "size": 93,
+      "description": "JSON data file"
+    },
+    {
+      "path": "/home/fmouad/Dev_WSL/personal_github_repos/agentic-workflows-lab/.github/aw/logs/run-48058894815/usage/detection/harness_retry.json",
+      "size": 253,
+      "description": "JSON data file"
+    },
+    {
+      "path": "/home/fmouad/Dev_WSL/personal_github_repos/agentic-workflows-lab/.github/aw/logs/run-48058894815/usage/detection/token_usage.jsonl",
+      "size": 0,
+      "description": "JSON Lines data file"
+    },
+    {
+      "path": "/home/fmouad/Dev_WSL/personal_github_repos/agentic-workflows-lab/.github/aw/logs/run-48058894815/usage/detection_usage.jsonl",
+      "size": 23,
+      "description": "JSON Lines data file"
+    },
+    {
+      "path": "/home/fmouad/Dev_WSL/personal_github_repos/agentic-workflows-lab/.github/aw/logs/run-48058894815/usage/github_rate_limits.jsonl",
+      "size": 14770,
+      "description": "JSON Lines data file"
+    },
+    {
+      "path": "/home/fmouad/Dev_WSL/personal_github_repos/agentic-workflows-lab/.github/aw/logs/run-48058894815/usage/graders/grader_manifest.json",
+      "size": 2813,
+      "description": "Grader manifest (configured graders and thresholds)"
+    },
+    {
+      "path": "/home/fmouad/Dev_WSL/personal_github_repos/agentic-workflows-lab/.github/aw/logs/run-48058894815/usage/graders/grader_results.json",
+      "size": 3728,
+      "description": "Deterministic grader results for the run"
+    },
+    {
+      "path": "/home/fmouad/Dev_WSL/personal_github_repos/agentic-workflows-lab/.github/aw/logs/run-48058894815/workflow-logs/.complete",
+      "size": 25,
+      "description": ""
+    },
+    {
+      "path": "/home/fmouad/Dev_WSL/personal_github_repos/agentic-workflows-lab/.github/aw/logs/run-48058894815/workflow-logs/0_conclusion.txt",
+      "size": 164222,
+      "description": "Text file"
+    },
+    {
+      "path": "/home/fmouad/Dev_WSL/personal_github_repos/agentic-workflows-lab/.github/aw/logs/run-48058894815/workflow-logs/1_safe_outputs.txt",
+      "size": 45774,
+      "description": "Text file"
+    },
+    {
+      "path": "/home/fmouad/Dev_WSL/personal_github_repos/agentic-workflows-lab/.github/aw/logs/run-48058894815/workflow-logs/2_detection.txt",
+      "size": 145732,
+      "description": "Text file"
+    },
+    {
+      "path": "/home/fmouad/Dev_WSL/personal_github_repos/agentic-workflows-lab/.github/aw/logs/run-48058894815/workflow-logs/3_agent.txt",
+      "size": 792231,
+      "description": "Text file"
+    },
+    {
+      "path": "/home/fmouad/Dev_WSL/personal_github_repos/agentic-workflows-lab/.github/aw/logs/run-48058894815/workflow-logs/4_activation.txt",
+      "size": 96310,
+      "description": "Text file"
+    },
+    {
+      "path": "/home/fmouad/Dev_WSL/personal_github_repos/agentic-workflows-lab/.github/aw/logs/run-48058894815/workflow-logs/activation/10_Checkout .github and .agents folders.txt",
+      "size": 12656,
+      "description": "Text file"
+    },
+    {
+      "path": "/home/fmouad/Dev_WSL/personal_github_repos/agentic-workflows-lab/.github/aw/logs/run-48058894815/workflow-logs/activation/11_Save agent config folders for base branch restoration.txt",
+      "size": 1776,
+      "description": "Text file"
+    },
+    {
+      "path": "/home/fmouad/Dev_WSL/personal_github_repos/agentic-workflows-lab/.github/aw/logs/run-48058894815/workflow-logs/activation/12_Check workflow lock file.txt",
+      "size": 3822,
+      "description": "Text file"
+    },
+    {
+      "path": "/home/fmouad/Dev_WSL/personal_github_repos/agentic-workflows-lab/.github/aw/logs/run-48058894815/workflow-logs/activation/13_Check compile-agentic version.txt",
+      "size": 2564,
+      "description": "Text file"
+    },
+    {
+      "path": "/home/fmouad/Dev_WSL/personal_github_repos/agentic-workflows-lab/.github/aw/logs/run-48058894815/workflow-logs/activation/15_Create prompt with built-in context.txt",
+      "size": 5343,
+      "description": "Text file"
+    },
+    {
+      "path": "/home/fmouad/Dev_WSL/personal_github_repos/agentic-workflows-lab/.github/aw/logs/run-48058894815/workflow-logs/activation/16_Interpolate variables and render templates.txt",
+      "size": 8821,
+      "description": "Text file"
+    },
+    {
+      "path": "/home/fmouad/Dev_WSL/personal_github_repos/agentic-workflows-lab/.github/aw/logs/run-48058894815/workflow-logs/activation/17_Substitute placeholders.txt",
+      "size": 4069,
+      "description": "Text file"
+    },
+    {
+      "path": "/home/fmouad/Dev_WSL/personal_github_repos/agentic-workflows-lab/.github/aw/logs/run-48058894815/workflow-logs/activation/18_Validate prompt placeholders.txt",
+      "size": 1752,
+      "description": "Text file"
+    },
+    {
+      "path": "/home/fmouad/Dev_WSL/personal_github_repos/agentic-workflows-lab/.github/aw/logs/run-48058894815/workflow-logs/activation/19_Print prompt.txt",
+      "size": 20478,
+      "description": "Text file"
+    },
+    {
+      "path": "/home/fmouad/Dev_WSL/personal_github_repos/agentic-workflows-lab/.github/aw/logs/run-48058894815/workflow-logs/activation/1_Set up job.txt",
+      "size": 2148,
+      "description": "Text file"
+    },
+    {
+      "path": "/home/fmouad/Dev_WSL/personal_github_repos/agentic-workflows-lab/.github/aw/logs/run-48058894815/workflow-logs/activation/20_Inventory installed skills.txt",
+      "size": 2138,
+      "description": "Text file"
+    },
+    {
+      "path": "/home/fmouad/Dev_WSL/personal_github_repos/agentic-workflows-lab/.github/aw/logs/run-48058894815/workflow-logs/activation/21_Upload info artifact.txt",
+      "size": 2745,
+      "description": "Text file"
+    },
+    {
+      "path": "/home/fmouad/Dev_WSL/personal_github_repos/agentic-workflows-lab/.github/aw/logs/run-48058894815/workflow-logs/activation/22_Stage prompt files for artifact upload.txt",
+      "size": 1477,
+      "description": "Text file"
+    },
+    {
+      "path": "/home/fmouad/Dev_WSL/personal_github_repos/agentic-workflows-lab/.github/aw/logs/run-48058894815/workflow-logs/activation/23_Upload activation artifact.txt",
+      "size": 3400,
+      "description": "Text file"
+    },
+    {
+      "path": "/home/fmouad/Dev_WSL/personal_github_repos/agentic-workflows-lab/.github/aw/logs/run-48058894815/workflow-logs/activation/2_Setup Scripts.txt",
+      "size": 3744,
+      "description": "Text file"
+    },
+    {
+      "path": "/home/fmouad/Dev_WSL/personal_github_repos/agentic-workflows-lab/.github/aw/logs/run-48058894815/workflow-logs/activation/3_Mask OTLP telemetry headers.txt",
+      "size": 1424,
+      "description": "Text file"
+    },
+    {
+      "path": "/home/fmouad/Dev_WSL/personal_github_repos/agentic-workflows-lab/.github/aw/logs/run-48058894815/workflow-logs/activation/45_Post Checkout .github and .agents folders.txt",
+      "size": 1769,
+      "description": "Text file"
+    },
+    {
+      "path": "/home/fmouad/Dev_WSL/personal_github_repos/agentic-workflows-lab/.github/aw/logs/run-48058894815/workflow-logs/activation/46_Post Setup Scripts.txt",
+      "size": 370,
+      "description": "Text file"
+    },
+    {
+      "path": "/home/fmouad/Dev_WSL/personal_github_repos/agentic-workflows-lab/.github/aw/logs/run-48058894815/workflow-logs/activation/47_Complete job.txt",
+      "size": 857,
+      "description": "Text file"
+    },
+    {
+      "path": "/home/fmouad/Dev_WSL/personal_github_repos/agentic-workflows-lab/.github/aw/logs/run-48058894815/workflow-logs/activation/4_Generate agentic run info.txt",
+      "size": 4502,
+      "description": "Text file"
+    },
+    {
+      "path": "/home/fmouad/Dev_WSL/personal_github_repos/agentic-workflows-lab/.github/aw/logs/run-48058894815/workflow-logs/activation/5_Restore daily AIC scan observations.txt",
+      "size": 2141,
+      "description": "Text file"
+    },
+    {
+      "path": "/home/fmouad/Dev_WSL/personal_github_repos/agentic-workflows-lab/.github/aw/logs/run-48058894815/workflow-logs/activation/6_Check daily workflow token guardrail.txt",
+      "size": 2873,
+      "description": "Text file"
+    },
+    {
+      "path": "/home/fmouad/Dev_WSL/personal_github_repos/agentic-workflows-lab/.github/aw/logs/run-48058894815/workflow-logs/activation/7_Publish daily AIC scan observations.txt",
+      "size": 1915,
+      "description": "Text file"
+    },
+    {
+      "path": "/home/fmouad/Dev_WSL/personal_github_repos/agentic-workflows-lab/.github/aw/logs/run-48058894815/workflow-logs/activation/8_Validate COPILOT_GITHUB_TOKEN secret.txt",
+      "size": 2000,
+      "description": "Text file"
+    },
+    {
+      "path": "/home/fmouad/Dev_WSL/personal_github_repos/agentic-workflows-lab/.github/aw/logs/run-48058894815/workflow-logs/activation/9_Check for OAuth tokens.txt",
+      "size": 1598,
+      "description": "Text file"
+    },
+    {
+      "path": "/home/fmouad/Dev_WSL/personal_github_repos/agentic-workflows-lab/.github/aw/logs/run-48058894815/workflow-logs/activation/system.txt",
+      "size": 601,
+      "description": "Text file"
+    },
+    {
+      "path": "/home/fmouad/Dev_WSL/personal_github_repos/agentic-workflows-lab/.github/aw/logs/run-48058894815/workflow-logs/agent/10_Download activation artifact.txt",
+      "size": 3996,
+      "description": "Text file"
+    },
+    {
+      "path": "/home/fmouad/Dev_WSL/personal_github_repos/agentic-workflows-lab/.github/aw/logs/run-48058894815/workflow-logs/agent/11_Configure Git credentials.txt",
+      "size": 2871,
+      "description": "Text file"
+    },
+    {
+      "path": "/home/fmouad/Dev_WSL/personal_github_repos/agentic-workflows-lab/.github/aw/logs/run-48058894815/workflow-logs/agent/12_Checkout PR branch.txt",
+      "size": 3106,
+      "description": "Text file"
+    },
+    {
+      "path": "/home/fmouad/Dev_WSL/personal_github_repos/agentic-workflows-lab/.github/aw/logs/run-48058894815/workflow-logs/agent/13_Install GitHub Copilot CLI.txt",
+      "size": 4759,
+      "description": "Text file"
+    },
+    {
+      "path": "/home/fmouad/Dev_WSL/personal_github_repos/agentic-workflows-lab/.github/aw/logs/run-48058894815/workflow-logs/agent/14_Install AWF binary.txt",
+      "size": 3370,
+      "description": "Text file"
+    },
+    {
+      "path": "/home/fmouad/Dev_WSL/personal_github_repos/agentic-workflows-lab/.github/aw/logs/run-48058894815/workflow-logs/agent/15_Install GitHub Copilot SDK (Node.js).txt",
+      "size": 3483,
+      "description": "Text file"
+    },
+    {
+      "path": "/home/fmouad/Dev_WSL/personal_github_repos/agentic-workflows-lab/.github/aw/logs/run-48058894815/workflow-logs/agent/16_Determine automatic lockdown mode for GitHub MCP Server.txt",
+      "size": 4119,
+      "description": "Text file"
+    },
+    {
+      "path": "/home/fmouad/Dev_WSL/personal_github_repos/agentic-workflows-lab/.github/aw/logs/run-48058894815/workflow-logs/agent/18_Restore inline sub-agents from activation artifact.txt",
+      "size": 2949,
+      "description": "Text file"
+    },
+    {
+      "path": "/home/fmouad/Dev_WSL/personal_github_repos/agentic-workflows-lab/.github/aw/logs/run-48058894815/workflow-logs/agent/19_Restore inline skills from activation artifact.txt",
+      "size": 2877,
+      "description": "Text file"
+    },
+    {
+      "path": "/home/fmouad/Dev_WSL/personal_github_repos/agentic-workflows-lab/.github/aw/logs/run-48058894815/workflow-logs/agent/1_Set up job.txt",
+      "size": 2603,
+      "description": "Text file"
+    },
+    {
+      "path": "/home/fmouad/Dev_WSL/personal_github_repos/agentic-workflows-lab/.github/aw/logs/run-48058894815/workflow-logs/agent/20_Download container images.txt",
+      "size": 8017,
+      "description": "Text file"
+    },
+    {
+      "path": "/home/fmouad/Dev_WSL/personal_github_repos/agentic-workflows-lab/.github/aw/logs/run-48058894815/workflow-logs/agent/21_Prepare Safe Outputs Directories.txt",
+      "size": 2734,
+      "description": "Text file"
+    },
+    {
+      "path": "/home/fmouad/Dev_WSL/personal_github_repos/agentic-workflows-lab/.github/aw/logs/run-48058894815/workflow-logs/agent/22_Generate Safe Outputs Config.txt",
+      "size": 4643,
+      "description": "Text file"
+    },
+    {
+      "path": "/home/fmouad/Dev_WSL/personal_github_repos/agentic-workflows-lab/.github/aw/logs/run-48058894815/workflow-logs/agent/23_Generate Safe Outputs Tools.txt",
+      "size": 6320,
+      "description": "Text file"
+    },
+    {
+      "path": "/home/fmouad/Dev_WSL/personal_github_repos/agentic-workflows-lab/.github/aw/logs/run-48058894815/workflow-logs/agent/24_Start MCP Gateway.txt",
+      "size": 21925,
+      "description": "Text file"
+    },
+    {
+      "path": "/home/fmouad/Dev_WSL/personal_github_repos/agentic-workflows-lab/.github/aw/logs/run-48058894815/workflow-logs/agent/25_Mount MCP servers as CLIs.txt",
+      "size": 4760,
+      "description": "Text file"
+    },
+    {
+      "path": "/home/fmouad/Dev_WSL/personal_github_repos/agentic-workflows-lab/.github/aw/logs/run-48058894815/workflow-logs/agent/26_Clean credentials.txt",
+      "size": 3269,
+      "description": "Text file"
+    },
+    {
+      "path": "/home/fmouad/Dev_WSL/personal_github_repos/agentic-workflows-lab/.github/aw/logs/run-48058894815/workflow-logs/agent/27_Audit pre-agent workspace.txt",
+      "size": 2856,
+      "description": "Text file"
+    },
+    {
+      "path": "/home/fmouad/Dev_WSL/personal_github_repos/agentic-workflows-lab/.github/aw/logs/run-48058894815/workflow-logs/agent/28_Log GitHub rate limits at agent start.txt",
+      "size": 3707,
+      "description": "Text file"
+    },
+    {
+      "path": "/home/fmouad/Dev_WSL/personal_github_repos/agentic-workflows-lab/.github/aw/logs/run-48058894815/workflow-logs/agent/29_Execute GitHub Copilot CLI.txt",
+      "size": 400240,
+      "description": "Text file"
+    },
+    {
+      "path": "/home/fmouad/Dev_WSL/personal_github_repos/agentic-workflows-lab/.github/aw/logs/run-48058894815/workflow-logs/agent/2_Setup Scripts.txt",
+      "size": 5138,
+      "description": "Text file"
+    },
+    {
+      "path": "/home/fmouad/Dev_WSL/personal_github_repos/agentic-workflows-lab/.github/aw/logs/run-48058894815/workflow-logs/agent/30_Log GitHub rate limits at agent end.txt",
+      "size": 3817,
+      "description": "Text file"
+    },
+    {
+      "path": "/home/fmouad/Dev_WSL/personal_github_repos/agentic-workflows-lab/.github/aw/logs/run-48058894815/workflow-logs/agent/31_Detect agent errors.txt",
+      "size": 3765,
+      "description": "Text file"
+    },
+    {
+      "path": "/home/fmouad/Dev_WSL/personal_github_repos/agentic-workflows-lab/.github/aw/logs/run-48058894815/workflow-logs/agent/33_Copy Copilot session state files to logs.txt",
+      "size": 3107,
+      "description": "Text file"
+    },
+    {
+      "path": "/home/fmouad/Dev_WSL/personal_github_repos/agentic-workflows-lab/.github/aw/logs/run-48058894815/workflow-logs/agent/34_Stop MCP Gateway.txt",
+      "size": 3512,
+      "description": "Text file"
+    },
+    {
+      "path": "/home/fmouad/Dev_WSL/personal_github_repos/agentic-workflows-lab/.github/aw/logs/run-48058894815/workflow-logs/agent/35_Redact secrets in logs.txt",
+      "size": 3826,
+      "description": "Text file"
+    },
+    {
+      "path": "/home/fmouad/Dev_WSL/personal_github_repos/agentic-workflows-lab/.github/aw/logs/run-48058894815/workflow-logs/agent/36_Validate recovery envelopes before upload.txt",
+      "size": 3549,
+      "description": "Text file"
+    },
+    {
+      "path": "/home/fmouad/Dev_WSL/personal_github_repos/agentic-workflows-lab/.github/aw/logs/run-48058894815/workflow-logs/agent/37_Append agent step summary.txt",
+      "size": 2874,
+      "description": "Text file"
+    },
+    {
+      "path": "/home/fmouad/Dev_WSL/personal_github_repos/agentic-workflows-lab/.github/aw/logs/run-48058894815/workflow-logs/agent/38_Copy Safe Outputs.txt",
+      "size": 3005,
+      "description": "Text file"
+    },
+    {
+      "path": "/home/fmouad/Dev_WSL/personal_github_repos/agentic-workflows-lab/.github/aw/logs/run-48058894815/workflow-logs/agent/39_Ingest agent output.txt",
+      "size": 8044,
+      "description": "Text file"
+    },
+    {
+      "path": "/home/fmouad/Dev_WSL/personal_github_repos/agentic-workflows-lab/.github/aw/logs/run-48058894815/workflow-logs/agent/3_Set runtime paths.txt",
+      "size": 3056,
+      "description": "Text file"
+    },
+    {
+      "path": "/home/fmouad/Dev_WSL/personal_github_repos/agentic-workflows-lab/.github/aw/logs/run-48058894815/workflow-logs/agent/40_Parse agent logs for step summary.txt",
+      "size": 21155,
+      "description": "Text file"
+    },
+    {
+      "path": "/home/fmouad/Dev_WSL/personal_github_repos/agentic-workflows-lab/.github/aw/logs/run-48058894815/workflow-logs/agent/41_Parse MCP Gateway logs for step summary.txt",
+      "size": 163543,
+      "description": "Text file"
+    },
+    {
+      "path": "/home/fmouad/Dev_WSL/personal_github_repos/agentic-workflows-lab/.github/aw/logs/run-48058894815/workflow-logs/agent/42_Print firewall logs.txt",
+      "size": 5427,
+      "description": "Text file"
+    },
+    {
+      "path": "/home/fmouad/Dev_WSL/personal_github_repos/agentic-workflows-lab/.github/aw/logs/run-48058894815/workflow-logs/agent/43_Parse token usage for step summary.txt",
+      "size": 3599,
+      "description": "Text file"
+    },
+    {
+      "path": "/home/fmouad/Dev_WSL/personal_github_repos/agentic-workflows-lab/.github/aw/logs/run-48058894815/workflow-logs/agent/44_Print AWF reflect summary.txt",
+      "size": 10611,
+      "description": "Text file"
+    },
+    {
+      "path": "/home/fmouad/Dev_WSL/personal_github_repos/agentic-workflows-lab/.github/aw/logs/run-48058894815/workflow-logs/agent/45_Generate observability summary.txt",
+      "size": 3620,
+      "description": "Text file"
+    },
+    {
+      "path": "/home/fmouad/Dev_WSL/personal_github_repos/agentic-workflows-lab/.github/aw/logs/run-48058894815/workflow-logs/agent/46_Write agent output placeholder if missing.txt",
+      "size": 3054,
+      "description": "Text file"
+    },
+    {
+      "path": "/home/fmouad/Dev_WSL/personal_github_repos/agentic-workflows-lab/.github/aw/logs/run-48058894815/workflow-logs/agent/47_Validate recovery envelopes before upload.txt",
+      "size": 4653,
+      "description": "Text file"
+    },
+    {
+      "path": "/home/fmouad/Dev_WSL/personal_github_repos/agentic-workflows-lab/.github/aw/logs/run-48058894815/workflow-logs/agent/48_Upload agent output fallback artifact.txt",
+      "size": 5259,
+      "description": "Text file"
+    },
+    {
+      "path": "/home/fmouad/Dev_WSL/personal_github_repos/agentic-workflows-lab/.github/aw/logs/run-48058894815/workflow-logs/agent/49_Upload agent artifacts.txt",
+      "size": 5234,
+      "description": "Text file"
+    },
+    {
+      "path": "/home/fmouad/Dev_WSL/personal_github_repos/agentic-workflows-lab/.github/aw/logs/run-48058894815/workflow-logs/agent/4_Mask OTLP telemetry headers.txt",
+      "size": 2390,
+      "description": "Text file"
+    },
+    {
+      "path": "/home/fmouad/Dev_WSL/personal_github_repos/agentic-workflows-lab/.github/aw/logs/run-48058894815/workflow-logs/agent/5_Check OTLP telemetry configuration.txt",
+      "size": 2535,
+      "description": "Text file"
+    },
+    {
+      "path": "/home/fmouad/Dev_WSL/personal_github_repos/agentic-workflows-lab/.github/aw/logs/run-48058894815/workflow-logs/agent/6_Checkout repository (gh-aw default).txt",
+      "size": 13469,
+      "description": "Text file"
+    },
+    {
+      "path": "/home/fmouad/Dev_WSL/personal_github_repos/agentic-workflows-lab/.github/aw/logs/run-48058894815/workflow-logs/agent/7_Initialize agent execution evidence.txt",
+      "size": 2697,
+      "description": "Text file"
+    },
+    {
+      "path": "/home/fmouad/Dev_WSL/personal_github_repos/agentic-workflows-lab/.github/aw/logs/run-48058894815/workflow-logs/agent/8_Create gh-aw temp directory.txt",
+      "size": 2497,
+      "description": "Text file"
+    },
+    {
+      "path": "/home/fmouad/Dev_WSL/personal_github_repos/agentic-workflows-lab/.github/aw/logs/run-48058894815/workflow-logs/agent/97_Post Checkout repository (gh-aw default).txt",
+      "size": 1909,
+      "description": "Text file"
+    },
+    {
+      "path": "/home/fmouad/Dev_WSL/personal_github_repos/agentic-workflows-lab/.github/aw/logs/run-48058894815/workflow-logs/agent/98_Post Setup Scripts.txt",
+      "size": 365,
+      "description": "Text file"
+    },
+    {
+      "path": "/home/fmouad/Dev_WSL/personal_github_repos/agentic-workflows-lab/.github/aw/logs/run-48058894815/workflow-logs/agent/99_Complete job.txt",
+      "size": 1436,
+      "description": "Text file"
+    },
+    {
+      "path": "/home/fmouad/Dev_WSL/personal_github_repos/agentic-workflows-lab/.github/aw/logs/run-48058894815/workflow-logs/agent/9_Configure gh CLI for GitHub Enterprise.txt",
+      "size": 2628,
+      "description": "Text file"
+    },
+    {
+      "path": "/home/fmouad/Dev_WSL/personal_github_repos/agentic-workflows-lab/.github/aw/logs/run-48058894815/workflow-logs/agent/system.txt",
+      "size": 737,
+      "description": "Text file"
+    },
+    {
+      "path": "/home/fmouad/Dev_WSL/personal_github_repos/agentic-workflows-lab/.github/aw/logs/run-48058894815/workflow-logs/conclusion/10_Process no-op messages.txt",
+      "size": 3529,
+      "description": "Text file"
+    },
+    {
+      "path": "/home/fmouad/Dev_WSL/personal_github_repos/agentic-workflows-lab/.github/aw/logs/run-48058894815/workflow-logs/conclusion/11_Log detection run.txt",
+      "size": 3775,
+      "description": "Text file"
+    },
+    {
+      "path": "/home/fmouad/Dev_WSL/personal_github_repos/agentic-workflows-lab/.github/aw/logs/run-48058894815/workflow-logs/conclusion/12_Record missing tool.txt",
+      "size": 2991,
+      "description": "Text file"
+    },
+    {
+      "path": "/home/fmouad/Dev_WSL/personal_github_repos/agentic-workflows-lab/.github/aw/logs/run-48058894815/workflow-logs/conclusion/13_Record incomplete.txt",
+      "size": 3009,
+      "description": "Text file"
+    },
+    {
+      "path": "/home/fmouad/Dev_WSL/personal_github_repos/agentic-workflows-lab/.github/aw/logs/run-48058894815/workflow-logs/conclusion/14_Handle agent failure.txt",
+      "size": 10020,
+      "description": "Text file"
+    },
+    {
+      "path": "/home/fmouad/Dev_WSL/personal_github_repos/agentic-workflows-lab/.github/aw/logs/run-48058894815/workflow-logs/conclusion/15_Report failed jobs.txt",
+      "size": 3296,
+      "description": "Text file"
+    },
+    {
+      "path": "/home/fmouad/Dev_WSL/personal_github_repos/agentic-workflows-lab/.github/aw/logs/run-48058894815/workflow-logs/conclusion/16_Collect usage artifact files.txt",
+      "size": 5172,
+      "description": "Text file"
+    },
+    {
+      "path": "/home/fmouad/Dev_WSL/personal_github_repos/agentic-workflows-lab/.github/aw/logs/run-48058894815/workflow-logs/conclusion/17_Generate usage activity summary and unified session.txt",
+      "size": 95520,
+      "description": "Text file"
+    },
+    {
+      "path": "/home/fmouad/Dev_WSL/personal_github_repos/agentic-workflows-lab/.github/aw/logs/run-48058894815/workflow-logs/conclusion/18_Upload usage artifact.txt",
+      "size": 4453,
+      "description": "Text file"
+    },
+    {
+      "path": "/home/fmouad/Dev_WSL/personal_github_repos/agentic-workflows-lab/.github/aw/logs/run-48058894815/workflow-logs/conclusion/1_Set up job.txt",
+      "size": 2249,
+      "description": "Text file"
+    },
+    {
+      "path": "/home/fmouad/Dev_WSL/personal_github_repos/agentic-workflows-lab/.github/aw/logs/run-48058894815/workflow-logs/conclusion/2_Setup Scripts.txt",
+      "size": 4556,
+      "description": "Text file"
+    },
+    {
+      "path": "/home/fmouad/Dev_WSL/personal_github_repos/agentic-workflows-lab/.github/aw/logs/run-48058894815/workflow-logs/conclusion/3_Download agent output artifact.txt",
+      "size": 4329,
+      "description": "Text file"
+    },
+    {
+      "path": "/home/fmouad/Dev_WSL/personal_github_repos/agentic-workflows-lab/.github/aw/logs/run-48058894815/workflow-logs/conclusion/40_Post Setup Scripts.txt",
+      "size": 370,
+      "description": "Text file"
+    },
+    {
+      "path": "/home/fmouad/Dev_WSL/personal_github_repos/agentic-workflows-lab/.github/aw/logs/run-48058894815/workflow-logs/conclusion/41_Complete job.txt",
+      "size": 119,
+      "description": "Text file"
+    },
+    {
+      "path": "/home/fmouad/Dev_WSL/personal_github_repos/agentic-workflows-lab/.github/aw/logs/run-48058894815/workflow-logs/conclusion/4_Setup agent output environment variable.txt",
+      "size": 6210,
+      "description": "Text file"
+    },
+    {
+      "path": "/home/fmouad/Dev_WSL/personal_github_repos/agentic-workflows-lab/.github/aw/logs/run-48058894815/workflow-logs/conclusion/5_Download workflow metadata.txt",
+      "size": 3462,
+      "description": "Text file"
+    },
+    {
+      "path": "/home/fmouad/Dev_WSL/personal_github_repos/agentic-workflows-lab/.github/aw/logs/run-48058894815/workflow-logs/conclusion/6_Restore runtime model metadata.txt",
+      "size": 1978,
+      "description": "Text file"
+    },
+    {
+      "path": "/home/fmouad/Dev_WSL/personal_github_repos/agentic-workflows-lab/.github/aw/logs/run-48058894815/workflow-logs/conclusion/7_Warn if threat detection produced no verdict.txt",
+      "size": 2168,
+      "description": "Text file"
+    },
+    {
+      "path": "/home/fmouad/Dev_WSL/personal_github_repos/agentic-workflows-lab/.github/aw/logs/run-48058894815/workflow-logs/conclusion/8_Download detection artifact.txt",
+      "size": 3508,
+      "description": "Text file"
+    },
+    {
+      "path": "/home/fmouad/Dev_WSL/personal_github_repos/agentic-workflows-lab/.github/aw/logs/run-48058894815/workflow-logs/conclusion/9_Download Safe Outputs Items Manifest.txt",
+      "size": 3565,
+      "description": "Text file"
+    },
+    {
+      "path": "/home/fmouad/Dev_WSL/personal_github_repos/agentic-workflows-lab/.github/aw/logs/run-48058894815/workflow-logs/conclusion/system.txt",
+      "size": 1795,
+      "description": "Text file"
+    },
+    {
+      "path": "/home/fmouad/Dev_WSL/personal_github_repos/agentic-workflows-lab/.github/aw/logs/run-48058894815/workflow-logs/detection/10_Clean stale firewall files from agent artifact.txt",
+      "size": 1407,
+      "description": "Text file"
+    },
+    {
+      "path": "/home/fmouad/Dev_WSL/personal_github_repos/agentic-workflows-lab/.github/aw/logs/run-48058894815/workflow-logs/detection/11_Download container images.txt",
+      "size": 4400,
+      "description": "Text file"
+    },
+    {
+      "path": "/home/fmouad/Dev_WSL/personal_github_repos/agentic-workflows-lab/.github/aw/logs/run-48058894815/workflow-logs/detection/12_Check if detection needed.txt",
+      "size": 2064,
+      "description": "Text file"
+    },
+    {
+      "path": "/home/fmouad/Dev_WSL/personal_github_repos/agentic-workflows-lab/.github/aw/logs/run-48058894815/workflow-logs/detection/13_Clear MCP Config for detection.txt",
+      "size": 1527,
+      "description": "Text file"
+    },
+    {
+      "path": "/home/fmouad/Dev_WSL/personal_github_repos/agentic-workflows-lab/.github/aw/logs/run-48058894815/workflow-logs/detection/14_Prepare threat detection files.txt",
+      "size": 1998,
+      "description": "Text file"
+    },
+    {
+      "path": "/home/fmouad/Dev_WSL/personal_github_repos/agentic-workflows-lab/.github/aw/logs/run-48058894815/workflow-logs/detection/15_Setup threat detection.txt",
+      "size": 2914,
+      "description": "Text file"
+    },
+    {
+      "path": "/home/fmouad/Dev_WSL/personal_github_repos/agentic-workflows-lab/.github/aw/logs/run-48058894815/workflow-logs/detection/16_Ensure threat-detection directory and log.txt",
+      "size": 1486,
+      "description": "Text file"
+    },
+    {
+      "path": "/home/fmouad/Dev_WSL/personal_github_repos/agentic-workflows-lab/.github/aw/logs/run-48058894815/workflow-logs/detection/17_Install AWF binary.txt",
+      "size": 2418,
+      "description": "Text file"
+    },
+    {
+      "path": "/home/fmouad/Dev_WSL/personal_github_repos/agentic-workflows-lab/.github/aw/logs/run-48058894815/workflow-logs/detection/18_Setup Node.js.txt",
+      "size": 2053,
+      "description": "Text file"
+    },
+    {
+      "path": "/home/fmouad/Dev_WSL/personal_github_repos/agentic-workflows-lab/.github/aw/logs/run-48058894815/workflow-logs/detection/19_Install GitHub Copilot CLI.txt",
+      "size": 4024,
+      "description": "Text file"
+    },
+    {
+      "path": "/home/fmouad/Dev_WSL/personal_github_repos/agentic-workflows-lab/.github/aw/logs/run-48058894815/workflow-logs/detection/1_Set up job.txt",
+      "size": 2773,
+      "description": "Text file"
+    },
+    {
+      "path": "/home/fmouad/Dev_WSL/personal_github_repos/agentic-workflows-lab/.github/aw/logs/run-48058894815/workflow-logs/detection/20_Install threat-detect binary.txt",
+      "size": 2782,
+      "description": "Text file"
+    },
+    {
+      "path": "/home/fmouad/Dev_WSL/personal_github_repos/agentic-workflows-lab/.github/aw/logs/run-48058894815/workflow-logs/detection/21_Execute threat detection with AWF.txt",
+      "size": 43288,
+      "description": "Text file"
+    },
+    {
+      "path": "/home/fmouad/Dev_WSL/personal_github_repos/agentic-workflows-lab/.github/aw/logs/run-48058894815/workflow-logs/detection/22_Copy detection firewall logs.txt",
+      "size": 2265,
+      "description": "Text file"
+    },
+    {
+      "path": "/home/fmouad/Dev_WSL/personal_github_repos/agentic-workflows-lab/.github/aw/logs/run-48058894815/workflow-logs/detection/23_Redact secrets in detection logs.txt",
+      "size": 2876,
+      "description": "Text file"
+    },
+    {
+      "path": "/home/fmouad/Dev_WSL/personal_github_repos/agentic-workflows-lab/.github/aw/logs/run-48058894815/workflow-logs/detection/24_Parse threat detection token usage for step summary.txt",
+      "size": 2928,
+      "description": "Text file"
+    },
+    {
+      "path": "/home/fmouad/Dev_WSL/personal_github_repos/agentic-workflows-lab/.github/aw/logs/run-48058894815/workflow-logs/detection/25_Redact secrets in detection artifacts.txt",
+      "size": 2876,
+      "description": "Text file"
+    },
+    {
+      "path": "/home/fmouad/Dev_WSL/personal_github_repos/agentic-workflows-lab/.github/aw/logs/run-48058894815/workflow-logs/detection/26_Render detection log.txt",
+      "size": 29502,
+      "description": "Text file"
+    },
+    {
+      "path": "/home/fmouad/Dev_WSL/personal_github_repos/agentic-workflows-lab/.github/aw/logs/run-48058894815/workflow-logs/detection/27_Upload threat detection artifact.txt",
+      "size": 3696,
+      "description": "Text file"
+    },
+    {
+      "path": "/home/fmouad/Dev_WSL/personal_github_repos/agentic-workflows-lab/.github/aw/logs/run-48058894815/workflow-logs/detection/28_Conclude threat detection.txt",
+      "size": 6377,
+      "description": "Text file"
+    },
+    {
+      "path": "/home/fmouad/Dev_WSL/personal_github_repos/agentic-workflows-lab/.github/aw/logs/run-48058894815/workflow-logs/detection/2_Setup Scripts.txt",
+      "size": 4112,
+      "description": "Text file"
+    },
+    {
+      "path": "/home/fmouad/Dev_WSL/personal_github_repos/agentic-workflows-lab/.github/aw/logs/run-48058894815/workflow-logs/detection/3_Download activation artifact.txt",
+      "size": 2966,
+      "description": "Text file"
+    },
+    {
+      "path": "/home/fmouad/Dev_WSL/personal_github_repos/agentic-workflows-lab/.github/aw/logs/run-48058894815/workflow-logs/detection/4_Download agent output artifact.txt",
+      "size": 3819,
+      "description": "Text file"
+    },
+    {
+      "path": "/home/fmouad/Dev_WSL/personal_github_repos/agentic-workflows-lab/.github/aw/logs/run-48058894815/workflow-logs/detection/57_Post Setup Node.js.txt",
+      "size": 50,
+      "description": "Text file"
+    },
+    {
+      "path": "/home/fmouad/Dev_WSL/personal_github_repos/agentic-workflows-lab/.github/aw/logs/run-48058894815/workflow-logs/detection/58_Post Setup Scripts.txt",
+      "size": 369,
+      "description": "Text file"
+    },
+    {
+      "path": "/home/fmouad/Dev_WSL/personal_github_repos/agentic-workflows-lab/.github/aw/logs/run-48058894815/workflow-logs/detection/59_Complete job.txt",
+      "size": 357,
+      "description": "Text file"
+    },
+    {
+      "path": "/home/fmouad/Dev_WSL/personal_github_repos/agentic-workflows-lab/.github/aw/logs/run-48058894815/workflow-logs/detection/5_Setup agent output environment variable.txt",
+      "size": 6087,
+      "description": "Text file"
+    },
+    {
+      "path": "/home/fmouad/Dev_WSL/personal_github_repos/agentic-workflows-lab/.github/aw/logs/run-48058894815/workflow-logs/detection/6_Clear agent token usage.txt",
+      "size": 1314,
+      "description": "Text file"
+    },
+    {
+      "path": "/home/fmouad/Dev_WSL/personal_github_repos/agentic-workflows-lab/.github/aw/logs/run-48058894815/workflow-logs/detection/8_Initialize detection execution evidence.txt",
+      "size": 1727,
+      "description": "Text file"
+    },
+    {
+      "path": "/home/fmouad/Dev_WSL/personal_github_repos/agentic-workflows-lab/.github/aw/logs/run-48058894815/workflow-logs/detection/9_Clear inherited Copilot session state.txt",
+      "size": 1364,
+      "description": "Text file"
+    },
+    {
+      "path": "/home/fmouad/Dev_WSL/personal_github_repos/agentic-workflows-lab/.github/aw/logs/run-48058894815/workflow-logs/detection/system.txt",
+      "size": 714,
+      "description": "Text file"
+    },
+    {
+      "path": "/home/fmouad/Dev_WSL/personal_github_repos/agentic-workflows-lab/.github/aw/logs/run-48058894815/workflow-logs/safe_outputs/10_Process Safe Outputs.txt",
+      "size": 10348,
+      "description": "Text file"
+    },
+    {
+      "path": "/home/fmouad/Dev_WSL/personal_github_repos/agentic-workflows-lab/.github/aw/logs/run-48058894815/workflow-logs/safe_outputs/11_Upload Safe Outputs Items.txt",
+      "size": 4362,
+      "description": "Text file"
+    },
+    {
+      "path": "/home/fmouad/Dev_WSL/personal_github_repos/agentic-workflows-lab/.github/aw/logs/run-48058894815/workflow-logs/safe_outputs/1_Set up job.txt",
+      "size": 2703,
+      "description": "Text file"
+    },
+    {
+      "path": "/home/fmouad/Dev_WSL/personal_github_repos/agentic-workflows-lab/.github/aw/logs/run-48058894815/workflow-logs/safe_outputs/22_Post Setup Scripts.txt",
+      "size": 372,
+      "description": "Text file"
+    },
+    {
+      "path": "/home/fmouad/Dev_WSL/personal_github_repos/agentic-workflows-lab/.github/aw/logs/run-48058894815/workflow-logs/safe_outputs/23_Complete job.txt",
+      "size": 950,
+      "description": "Text file"
+    },
+    {
+      "path": "/home/fmouad/Dev_WSL/personal_github_repos/agentic-workflows-lab/.github/aw/logs/run-48058894815/workflow-logs/safe_outputs/2_Setup Scripts.txt",
+      "size": 5340,
+      "description": "Text file"
+    },
+    {
+      "path": "/home/fmouad/Dev_WSL/personal_github_repos/agentic-workflows-lab/.github/aw/logs/run-48058894815/workflow-logs/safe_outputs/3_Mask OTLP telemetry headers.txt",
+      "size": 2585,
+      "description": "Text file"
+    },
+    {
+      "path": "/home/fmouad/Dev_WSL/personal_github_repos/agentic-workflows-lab/.github/aw/logs/run-48058894815/workflow-logs/safe_outputs/4_Download agent output artifact.txt",
+      "size": 5044,
+      "description": "Text file"
+    },
+    {
+      "path": "/home/fmouad/Dev_WSL/personal_github_repos/agentic-workflows-lab/.github/aw/logs/run-48058894815/workflow-logs/safe_outputs/5_Setup agent output environment variable.txt",
+      "size": 6925,
+      "description": "Text file"
+    },
+    {
+      "path": "/home/fmouad/Dev_WSL/personal_github_repos/agentic-workflows-lab/.github/aw/logs/run-48058894815/workflow-logs/safe_outputs/6_Download patch artifact.txt",
+      "size": 4182,
+      "description": "Text file"
+    },
+    {
+      "path": "/home/fmouad/Dev_WSL/personal_github_repos/agentic-workflows-lab/.github/aw/logs/run-48058894815/workflow-logs/safe_outputs/9_Configure GH_HOST for enterprise compatibility.txt",
+      "size": 2993,
+      "description": "Text file"
+    },
+    {
+      "path": "/home/fmouad/Dev_WSL/personal_github_repos/agentic-workflows-lab/.github/aw/logs/run-48058894815/workflow-logs/safe_outputs/system.txt",
+      "size": 794,
+      "description": "Text file"
+    }
+  ],
+  "github_rate_limit_usage": {
+    "total_requests_made": 3,
+    "core_consumed": 2,
+    "core_consumed_source": "response_headers_delta",
+    "core_remaining": 4997,
+    "core_limit": 5000,
+    "resources": [
+      {
+        "resource": "core",
+        "requests_made": 3,
+        "quota_consumed": 2,
+        "final_remaining": 4997,
+        "limit": 5000
+      }
+    ]
+  },
+  "firewall_analysis": {
+    "allowed_domains": [
+      "api.github.com:443",
+      "api.githubcopilot.com:443"
+    ],
+    "total_requests": 33,
+    "allowed_requests": 33,
+    "blocked_requests": 0,
+    "requests_by_domain": {
+      "api.github.com:443": {
+        "allowed": 7,
+        "blocked": 0
+      },
+      "api.githubcopilot.com:443": {
+        "allowed": 26,
+        "blocked": 0
+      }
+    }
+  },
+  "policy_analysis": {
+    "policy_summary": "9 rules, SSL Bump disabled, DLP disabled",
+    "rule_hits": [],
+    "total_requests": 0,
+    "allowed_count": 0,
+    "denied_count": 0,
+    "unique_domains": 0
+  },
+  "errors": [
+    {
+      "type": "step_failure",
+      "message": "##[error]Process completed with exit code 2.",
+      "file": "detection"
+    },
+    {
+      "type": "step_failure",
+      "message": "##[error]Agent execution exited with code 1\n##[error]Process completed with exit code 1.",
+      "file": "agent"
+    },
+    {
+      "type": "step_failure",
+      "message": "##[error]Agent execution exited with code 1\n##[error]Process completed with exit code 1.",
+      "file": "agent/Execute GitHub Copilot CLI"
+    },
+    {
+      "type": "step_failure",
+      "message": "##[error]Agent reported that it could not complete the task",
+      "file": "conclusion/Handle agent failure"
+    },
+    {
+      "type": "step_failure",
+      "message": "##[error]Process completed with exit code 2.",
+      "file": "detection/Execute threat detection with AWF"
+    }
+  ],
+  "graders": {
+    "version": 2,
+    "results": [
+      {
+        "id": "artifact-production",
+        "name": "Artifact Production",
+        "status": "pass",
+        "value": 0,
+        "unit": "count",
+        "direction": "higher_is_better"
+      },
+      {
+        "id": "context-growth",
+        "name": "Context Growth",
+        "status": "unavailable",
+        "unit": "factor",
+        "direction": "lower_is_better"
+      },
+      {
+        "id": "execution-duration",
+        "name": "Execution Duration",
+        "status": "unavailable",
+        "unit": "ms",
+        "direction": "lower_is_better"
+      },
+      {
+        "id": "execution-step-count",
+        "name": "Execution Step Count",
+        "status": "unavailable",
+        "unit": "count",
+        "direction": "lower_is_better"
+      },
+      {
+        "id": "loops",
+        "name": "Loops",
+        "status": "pass",
+        "value": 0,
+        "unit": "count",
+        "passed": true,
+        "direction": "lower_is_better",
+        "threshold": 3
+      },
+      {
+        "id": "retries",
+        "name": "Retries",
+        "status": "pass",
+        "value": 3,
+        "unit": "count",
+        "passed": true,
+        "direction": "lower_is_better",
+        "threshold": 10
+      },
+      {
+        "id": "tool-failure-count",
+        "name": "Tool Failure Count",
+        "status": "pass",
+        "value": 0,
+        "unit": "count",
+        "passed": true,
+        "direction": "lower_is_better",
+        "threshold": 5
+      },
+      {
+        "id": "tool-success-rate",
+        "name": "Tool Success Rate",
+        "status": "pass",
+        "value": 1,
+        "unit": "ratio",
+        "passed": true,
+        "direction": "higher_is_better",
+        "threshold": 0.8
+      },
+      {
+        "id": "trajectory-efficiency",
+        "name": "Trajectory Efficiency",
+        "status": "pass",
+        "value": 1,
+        "unit": "ratio",
+        "direction": "higher_is_better"
+      },
+      {
+        "id": "working-set-rebuild-factor",
+        "name": "Working-Set Rebuild Factor",
+        "status": "unavailable",
+        "unit": "factor",
+        "direction": "lower_is_better"
+      }
+    ],
+    "total": 10,
+    "passed": 6,
+    "failed": 0,
+    "error_count": 0,
+    "unavailable_count": 4
+  },
+  "ledger": {
+    "transactions_added": 0
+  },
+  "friction": {
+    "measurement_state": "measured",
+    "canonical_unit": "aic",
+    "sources": [
+      "agent_session",
+      "firewall"
+    ],
+    "total_events": 0,
+    "total_occurrences": 0,
+    "counted_occurrences": 0,
+    "suppressed_occurrences": 0,
+    "cost": {
+      "aic": 0,
+      "tokens": {
+        "input": 0,
+        "output": 0,
+        "cache_read": 0,
+        "cache_write": 0,
+        "reasoning": 0,
+        "total": 0
+      },
+      "turns": 0,
+      "tool_calls": 0,
+      "latency_ms": 0
+    },
+    "dimension_states": {
+      "aic": "measured",
+      "latency_ms": "measured",
+      "tokens": "measured",
+      "tool_calls": "measured",
+      "turns": "measured"
+    },
+    "uncertainty": {
+      "aic": {
+        "state": "measured",
+        "method": "direct_record",
+        "confidence": "high",
+        "relative_error": 0,
+        "lower_bound": 0,
+        "upper_bound": 0,
+        "basis": "AI credits of errored invocations (measured), of linked follow-up invocations (causal), or the mean healthy-invocation cost (statistical)"
+      },
+      "latency_ms": {
+        "state": "measured",
+        "method": "direct_record",
+        "confidence": "high",
+        "relative_error": 0,
+        "lower_bound": 0,
+        "upper_bound": 0,
+        "basis": "wall-clock duration recorded on the failing tool call or invocation"
+      },
+      "tokens": {
+        "state": "measured",
+        "method": "direct_record",
+        "confidence": "high",
+        "relative_error": 0,
+        "lower_bound": 0,
+        "upper_bound": 0,
+        "basis": "token classes of the attributed invocations"
+      },
+      "tool_calls": {
+        "state": "measured",
+        "method": "direct_record",
+        "confidence": "high",
+        "relative_error": 0,
+        "lower_bound": 0,
+        "upper_bound": 0,
+        "basis": "counted friction occurrences that consumed a tool call"
+      },
+      "turns": {
+        "state": "measured",
+        "method": "direct_record",
+        "confidence": "high",
+        "relative_error": 0,
+        "lower_bound": 0,
+        "upper_bound": 0,
+        "basis": "one additional turn per errored or retried model invocation"
+      }
+    },
+    "unmeasured_drivers": [
+      {
+        "driver": "agent_api_error",
+        "reason": "source_unavailable:agent_token_usage"
+      },
+      {
+        "driver": "firewall_block",
+        "reason": "no_occurrences"
+      },
+      {
+        "driver": "integrity_filter",
+        "reason": "source_unavailable:mcp_gateway"
+      },
+      {
+        "driver": "mcp_tool_error",
+        "reason": "source_unavailable:mcp_gateway"
+      },
+      {
+        "driver": "session_tool_failure",
+        "reason": "no_occurrences"
+      }
+    ]
+  },
+  "retries": {
+    "agent_retries": 3,
+    "detection_retries": 0,
+    "attempts": [
+      {
+        "attempt": 1,
+        "attemptId": "startup:1",
+        "exitCode": 1,
+        "failureClasses": [],
+        "startedAt": 1796732611354,
+        "finishedAt": 1796732746855,
+        "strategy": "restart",
+        "backoffMs": 0,
+        "outcome": "failure",
+        "layer": "startup",
+        "phase": "agent",
+        "path": "agent/harness_retry.json"
+      },
+      {
+        "attempt": 1,
+        "attemptId": "harness:1",
+        "startupAttemptId": "startup:1",
+        "exitCode": 1,
+        "failureClasses": [
+          "capi_server_error"
+        ],
+        "startedAt": 1796732641066,
+        "finishedAt": 1796732657403,
+        "strategy": "restart",
+        "backoffMs": 0,
+        "outcome": "failure",
+        "layer": "harness",
+        "phase": "agent",
+        "path": "agent/harness_retry.json"
+      },
+      {
+        "attempt": 2,
+        "attemptId": "harness:2",
+        "startupAttemptId": "startup:1",
+        "exitCode": 1,
+        "failureClasses": [
+          "capi_server_error"
+        ],
+        "startedAt": 1796732662415,
+        "finishedAt": 1796732679735,
+        "strategy": "restart",
+        "backoffMs": 5000,
+        "outcome": "failure",
+        "layer": "harness",
+        "phase": "agent",
+        "path": "agent/harness_retry.json"
+      },
+      {
+        "attempt": 3,
+        "attemptId": "harness:3",
+        "startupAttemptId": "startup:1",
+        "exitCode": 1,
+        "failureClasses": [
+          "capi_server_error"
+        ],
+        "startedAt": 1796732689743,
+        "finishedAt": 1796732706831,
+        "strategy": "restart",
+        "backoffMs": 10000,
+        "outcome": "failure",
+        "layer": "harness",
+        "phase": "agent",
+        "path": "agent/harness_retry.json"
+      },
+      {
+        "attempt": 4,
+        "attemptId": "harness:4",
+        "startupAttemptId": "startup:1",
+        "exitCode": 1,
+        "failureClasses": [
+          "capi_server_error"
+        ],
+        "startedAt": 1796732726843,
+        "finishedAt": 1796732744205,
+        "strategy": "restart",
+        "backoffMs": 20000,
+        "outcome": "failure",
+        "layer": "harness",
+        "phase": "agent",
+        "path": "agent/harness_retry.json"
+      },
+      {
+        "attempt": 1,
+        "attemptId": "harness:1",
+        "exitCode": 1,
+        "failureClasses": [
+          "capi_server_error"
+        ],
+        "startedAt": 1796732838296,
+        "finishedAt": 1796732858081,
+        "strategy": "restart",
+        "backoffMs": 0,
+        "outcome": "failure",
+        "layer": "harness",
+        "phase": "detection",
+        "path": "threat-detection/detection_harness_retry.json"
+      }
+    ],
+    "engine_retries": 0,
+    "detection_engine_retries": 0
+  }
+}

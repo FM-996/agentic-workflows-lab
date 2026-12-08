@@ -1,0 +1,1030 @@
+﻿2026-12-08T12:28:35.5515381Z ##[group]Run actions/github-script@3a2844b7e9c422d3c10d287c895573f7108da1b3
+2026-12-08T12:28:35.5515882Z with:
+2026-12-08T12:28:35.5517377Z   script: const path = require('path');
+const actionsDir = path.join(process.env.RUNNER_TEMP, 'gh-aw', 'actions');
+const { setupGlobals } = require(path.join(actionsDir, 'setup_globals.cjs'));
+setupGlobals(core, github, context, exec, io, getOctokit);
+const { main } = require(path.join(actionsDir, 'generate_usage_artifacts.cjs'));
+await main();
+
+2026-12-08T12:28:35.5521399Z   github-token: ***
+2026-12-08T12:28:35.5521672Z   debug: false
+2026-12-08T12:28:35.5522580Z   user-agent: actions/github-script
+2026-12-08T12:28:35.5524082Z   result-encoding: json
+2026-12-08T12:28:35.5524350Z   retries: 0
+2026-12-08T12:28:35.5524656Z   retry-exempt-status-codes: 400,401,403,404,422
+2026-12-08T12:28:35.5524995Z env:
+2026-12-08T12:28:35.5525249Z   OTEL_EXPORTER_OTLP_ENDPOINT: 
+2026-12-08T12:28:35.5525560Z   OTEL_EXPORTER_OTLP_PROTOCOL: 
+2026-12-08T12:28:35.5525879Z   OTEL_SERVICE_NAME: gh-aw.update-github-info
+2026-12-08T12:28:35.5527422Z   OTEL_RESOURCE_ATTRIBUTES: gh-aw.workflow.name=update-github-info,gh-aw.repository=FM-996/agentic-workflows-lab,gh-aw.run.id=48058894815,github.run_id=48058894815,gh-aw.engine.id=copilot
+2026-12-08T12:28:35.5528254Z   OTEL_EXPORTER_OTLP_HEADERS: 
+2026-12-08T12:28:35.5528612Z   GH_AW_OTLP_LOGS_ENABLED: 
+2026-12-08T12:28:35.5528904Z   GH_AW_OTLP_LOGS_MAX_BYTES: 
+2026-12-08T12:28:35.5531496Z   GH_AW_OTLP_ENDPOINTS: [{"url":"","headers":""}]
+2026-12-08T12:28:35.5531941Z   GH_AW_OTLP_IF_MISSING: ignore
+2026-12-08T12:28:35.5532596Z   GH_AW_JOB_DISPLAY_NAMES: {"activation":"activation","agent":"agent","conclusion":"conclusion","detection":"detection","safe_outputs":"safe_outputs"}
+2026-12-08T12:28:35.5535094Z   GH_AW_JOB_RESULTS: {"activation":{"result":"success"},"agent":{"result":"failure"},"detection":{"result":"success"},"safe_outputs":{"result":"success"}}
+2026-12-08T12:28:35.5558408Z   GH_AW_JOB_TIMING_ELIGIBLE: {"activation":true,"agent":true,"conclusion":true,"detection":true,"safe_outputs":true}
+2026-12-08T12:28:35.5559023Z   GH_AW_RUNTIME_FEATURES: 
+2026-12-08T12:28:35.5559378Z   GITHUB_AW_OTEL_TRACE_ID: a1c5996c34d1d0fa7294e9f91ba585fe
+2026-12-08T12:28:35.5559786Z   GITHUB_AW_OTEL_PARENT_SPAN_ID: f97ad565fe6c306d
+2026-12-08T12:28:35.5560162Z   GITHUB_AW_OTEL_JOB_START_MS: 1796732900197
+2026-12-08T12:28:35.5560535Z   GH_AW_GRADER_MANIFEST_0: {"version":2,"graders":[]}
+2026-12-08T12:28:35.5561766Z   GH_AW_GRADER_MANIFEST_CHUNKS: 1
+2026-12-08T12:28:35.5563060Z   GH_AW_JOB_DURATIONS: 
+2026-12-08T12:28:35.5564167Z   GH_AW_DAILY_AI_CREDITS_GUARDRAIL_STATUS: skipped
+2026-12-08T12:28:35.5565841Z   GH_AW_DAILY_AI_CREDITS_EXCEEDED: false
+2026-12-08T12:28:35.5568266Z   GH_AW_DAILY_AI_CREDITS_TOTAL: 
+2026-12-08T12:28:35.5569907Z   GH_AW_DAILY_AI_CREDITS_ESTIMATED: 
+2026-12-08T12:28:35.5571320Z   GH_AW_DAILY_AI_CREDITS_THRESHOLD: 
+2026-12-08T12:28:35.5573228Z ##[endgroup]
+2026-12-08T12:28:35.8017462Z safe-output-items manifest: 0 item(s) logged (file present but contained no loggable items)
+2026-12-08T12:28:36.5910413Z /tmp/gh-aw/usage/activity/summary.json
+2026-12-08T12:28:40.1127497Z === Unified session ===
+2026-12-08T12:28:40.1128139Z File format version: 1
+2026-12-08T12:28:40.1130068Z Records: 305 (collector=2, github_api=73, workflow=6, otel=1, mcp=7, harness=8, firewall=152, agent=44, safe_output=1, skill=1, prompt=2, model_resolution=1, usage=1, execution=3, guardrail=1, grader=2)
+2026-12-08T12:28:40.1130859Z 
+2026-12-08T12:28:40.1131353Z Agent source: agent/sandbox/agent/logs/copilot-session-state/8edd72f5-d571-449f-9ef9-4103efa2e188/events.jsonl
+2026-12-08T12:28:40.1132127Z Model: copilot-completions/claude-sonnet-5.5
+2026-12-08T12:28:40.1132512Z Initialization:
+2026-12-08T12:28:40.1132825Z   Engine: copilot
+2026-12-08T12:28:40.1133296Z   Session ID: 8edd72f5-d571-449f-9ef9-4103efa2e188
+2026-12-08T12:28:40.1136395Z   Working Directory: /home/runner/work/agentic-workflows-lab/agentic-workflows-lab
+2026-12-08T12:28:40.1136931Z 
+2026-12-08T12:28:40.1139059Z Statistics:
+2026-12-08T12:28:40.1139962Z   Turns: 1
+2026-12-08T12:28:40.1194925Z   Duration: 16s
+2026-12-08T12:28:40.1195243Z   Errors:
+2026-12-08T12:28:40.1202583Z     {
+2026-12-08T12:28:40.1202847Z   "errorType": "query",
+2026-12-08T12:28:40.1203630Z   "message": "Failed to get response from the AI model; retried 5 times (total retry wait time: 14.00 seconds) Last error: 502 Upstream request failed and no fallback model could be dispatched",
+2026-12-08T12:28:40.1204411Z   "statusCode": 502,
+2026-12-08T12:28:40.1204762Z   "originatingMessageId": "40baa9ff-5603-47b9-85fd-6890e99de18e"
+2026-12-08T12:28:40.1205140Z }
+2026-12-08T12:28:40.1205255Z 
+2026-12-08T12:28:40.1205625Z Agent source: agent/sandbox/agent/logs/copilot-session-state/d2741cef-1caf-4d09-a2dc-faa4d5898b4f/events.jsonl
+2026-12-08T12:28:40.1206595Z Model: copilot-completions/claude-sonnet-5.5
+2026-12-08T12:28:40.1206919Z Initialization:
+2026-12-08T12:28:40.1207157Z   Engine: copilot
+2026-12-08T12:28:40.1207452Z   Session ID: d2741cef-1caf-4d09-a2dc-faa4d5898b4f
+2026-12-08T12:28:40.1207942Z   Working Directory: /home/runner/work/agentic-workflows-lab/agentic-workflows-lab
+2026-12-08T12:28:40.1208294Z 
+2026-12-08T12:28:40.1208396Z Statistics:
+2026-12-08T12:28:40.1208617Z   Turns: 1
+2026-12-08T12:28:40.1208840Z   Duration: 17s
+2026-12-08T12:28:40.1209164Z   Errors:
+2026-12-08T12:28:40.1209370Z     {
+2026-12-08T12:28:40.1209590Z   "errorType": "query",
+2026-12-08T12:28:40.1210322Z   "message": "Failed to get response from the AI model; retried 5 times (total retry wait time: 15.24 seconds) Last error: 502 Upstream request failed and no fallback model could be dispatched",
+2026-12-08T12:28:40.1211063Z   "statusCode": 502,
+2026-12-08T12:28:40.1211410Z   "originatingMessageId": "9532ef96-ab74-4b38-927b-6f9abf0f7d75"
+2026-12-08T12:28:40.1212112Z }
+2026-12-08T12:28:40.1212233Z 
+2026-12-08T12:28:40.1212596Z Agent source: agent/sandbox/agent/logs/copilot-session-state/9a81ae18-2053-4d8f-840f-90abb6a159ce/events.jsonl
+2026-12-08T12:28:40.1213178Z Model: copilot-completions/claude-sonnet-5.5
+2026-12-08T12:28:40.1213501Z Initialization:
+2026-12-08T12:28:40.1213731Z   Engine: copilot
+2026-12-08T12:28:40.1213999Z   Session ID: 9a81ae18-2053-4d8f-840f-90abb6a159ce
+2026-12-08T12:28:40.1214457Z   Working Directory: /home/runner/work/agentic-workflows-lab/agentic-workflows-lab
+2026-12-08T12:28:40.1214797Z 
+2026-12-08T12:28:40.1214899Z Statistics:
+2026-12-08T12:28:40.1215116Z   Turns: 1
+2026-12-08T12:28:40.1215333Z   Duration: 17s
+2026-12-08T12:28:40.1215546Z   Errors:
+2026-12-08T12:28:40.1215751Z     {
+2026-12-08T12:28:40.1215972Z   "errorType": "query",
+2026-12-08T12:28:40.1216893Z   "message": "Failed to get response from the AI model; retried 5 times (total retry wait time: 14.84 seconds) Last error: 502 Upstream request failed and no fallback model could be dispatched",
+2026-12-08T12:28:40.1217640Z   "statusCode": 502,
+2026-12-08T12:28:40.1217985Z   "originatingMessageId": "875beb82-42e9-46cc-83c6-86df18506842"
+2026-12-08T12:28:40.3797749Z }
+2026-12-08T12:28:40.3798187Z 
+2026-12-08T12:28:40.3798683Z Agent source: agent/sandbox/agent/logs/copilot-session-state/be3257ae-84ec-4e0d-baa1-aefdab94e098/events.jsonl
+2026-12-08T12:28:40.3800835Z Model: copilot-completions/claude-sonnet-5.5
+2026-12-08T12:28:40.3801175Z Initialization:
+2026-12-08T12:28:40.3801410Z   Engine: copilot
+2026-12-08T12:28:40.3802577Z   Session ID: be3257ae-84ec-4e0d-baa1-aefdab94e098
+2026-12-08T12:28:40.3803085Z   Working Directory: /home/runner/work/agentic-workflows-lab/agentic-workflows-lab
+2026-12-08T12:28:40.3813940Z 
+2026-12-08T12:28:40.3814086Z Statistics:
+2026-12-08T12:28:40.3814358Z   Turns: 1
+2026-12-08T12:28:40.3814648Z   Duration: 17s
+2026-12-08T12:28:40.3831174Z   Errors:
+2026-12-08T12:28:40.3831431Z     {
+2026-12-08T12:28:40.3831904Z   "errorType": "query",
+2026-12-08T12:28:40.3833063Z   "message": "Failed to get response from the AI model; retried 5 times (total retry wait time: 15.32 seconds) Last error: 502 Upstream request failed and no fallback model could be dispatched",
+2026-12-08T12:28:40.3835896Z   "statusCode": 502,
+2026-12-08T12:28:40.3836710Z   "originatingMessageId": "3abb6290-64b4-4e4a-9b87-d9f2afe6bae2"
+2026-12-08T12:28:40.3837311Z }
+2026-12-08T12:28:40.3837434Z 
+2026-12-08T12:28:40.3837853Z Chronological trace (user prompts omitted; untimed observations follow):
+2026-12-08T12:28:40.3838173Z 
+2026-12-08T12:28:40.3838574Z [1] collector/conclusion session.format version=1 [file metadata]
+2026-12-08T12:28:40.3839177Z   path=usage/aw_session.jsonl
+2026-12-08T12:28:40.3839358Z 
+2026-12-08T12:28:40.3840008Z [2] github_api/workflow github_api.rate_limit source=response_headers operation=repos.getContent resource=core remaining=4999 limit=5000 +0s
+2026-12-08T12:28:40.3840866Z   path=github_rate_limits.jsonl
+2026-12-08T12:28:40.3841258Z 
+2026-12-08T12:28:40.3844736Z [3] workflow/agent workflow.info engineId=copilot model=claude-sonnet-5.5 requestedModel=auto triggerType=workflow_dispatch cliVersion=v1.2.2 awfVersion=v0.29.11 mcpgVersion= agentVersion=1.0.103 workflow=update-github-info workflowId=FM-996/agentic-workflows-lab/.github/workflows/update-github-info.lock.yml@refs/heads/main workflowCallId=48058894815-1:FM-996/agentic-workflows-lab/.github/workflows/update-github-info.lock.yml@refs/heads/main callerWorkflowRef=FM-996/agentic-workflows-lab/.github/workflows/update-github-info.lock.yml@refs/heads/main repository=FM-996/agentic-workflows-lab runId=48058894815 runAttempt=1 ref=refs/heads/main sha=6e57e87e22954ec0dc0fa26ba6c89cde4e94a0e9 actor=FM-996 targetRepo= +0.121s
+2026-12-08T12:28:40.3864250Z   path=runtime/aw_info.json
+2026-12-08T12:28:40.3864457Z 
+2026-12-08T12:28:40.3865539Z [4] workflow/agent model.config [extension payload omitted] [untimed]
+2026-12-08T12:28:40.3866901Z   path=runtime/aw_info.json
+2026-12-08T12:28:40.3867699Z 
+2026-12-08T12:28:40.3868183Z [5] github_api/workflow github_api.rate_limit source=response_headers operation=repos.getContent resource=core remaining=4998 limit=5000 +4.199s
+2026-12-08T12:28:40.3868954Z   path=github_rate_limits.jsonl
+2026-12-08T12:28:40.3869160Z 
+2026-12-08T12:28:40.3869643Z [6] github_api/workflow github_api.rate_limit source=response_headers operation=repos.getContent resource=core remaining=4997 limit=5000 +0.228s
+2026-12-08T12:28:40.3870438Z   path=github_rate_limits.jsonl
+2026-12-08T12:28:40.3870627Z 
+2026-12-08T12:28:40.3871140Z [7] otel/agent otel.span name=gh-aw.agent.setup traceId=a1c5996c34d1d0fa7294e9f91ba585fe spanId=e4b27568d3f860e8 parentSpanId=47beb2ac7747fe68 code=1 +10.896s
+2026-12-08T12:28:40.3871844Z   path=otel.jsonl
+2026-12-08T12:28:40.3872001Z 
+2026-12-08T12:28:40.3872405Z [8] mcp/agent mcp.configuration servers=[serverName=github transport=stdio; serverName=safeoutputs transport=stdio] +39.525s
+2026-12-08T12:28:40.3873006Z   path=mcp-logs/configuration.jsonl
+2026-12-08T12:28:40.3873229Z 
+2026-12-08T12:28:40.3873512Z [9] mcp/agent mcp.rpc.request serverName=safeoutputs direction=OUT method=tools/list +9.328s
+2026-12-08T12:28:40.3874047Z   path=mcp-logs/rpc-messages.jsonl
+2026-12-08T12:28:40.3874244Z 
+2026-12-08T12:28:40.3874568Z [10] mcp/agent mcp.rpc.response serverName=safeoutputs direction=IN rpcId=1 [response observed] +0.017s
+2026-12-08T12:28:40.3875143Z   path=mcp-logs/rpc-messages.jsonl
+2026-12-08T12:28:40.3875346Z 
+2026-12-08T12:28:40.3875606Z [11] mcp/agent mcp.rpc.request serverName=github direction=OUT method=tools/list +0.081s
+2026-12-08T12:28:40.3876294Z   path=mcp-logs/rpc-messages.jsonl
+2026-12-08T12:28:40.3876494Z 
+2026-12-08T12:28:40.3876785Z [12] mcp/agent mcp.rpc.response serverName=github direction=IN rpcId=1 [response observed] +0.07s
+2026-12-08T12:28:40.3877273Z   path=mcp-logs/rpc-messages.jsonl
+2026-12-08T12:28:40.3877460Z 
+2026-12-08T12:28:40.3877716Z [13] mcp/agent mcp.rpc.request serverName=github direction=OUT method=prompts/list +0.005s
+2026-12-08T12:28:40.3878192Z   path=mcp-logs/rpc-messages.jsonl
+2026-12-08T12:28:40.3878367Z 
+2026-12-08T12:28:40.3878652Z [14] mcp/agent mcp.rpc.response serverName=github direction=IN rpcId=1 [response observed] +0.005s
+2026-12-08T12:28:40.3879134Z   path=mcp-logs/rpc-messages.jsonl
+2026-12-08T12:28:40.3879466Z 
+2026-12-08T12:28:40.3879885Z [15] github_api/workflow github_api.rate_limit source=rate_limit_api operation=agent_start resource=core remaining=4991 limit=5000 +1.012s
+2026-12-08T12:28:40.3880504Z   path=github_rate_limits.jsonl
+2026-12-08T12:28:40.3880695Z 
+2026-12-08T12:28:40.3881086Z [16] github_api/workflow github_api.rate_limit source=rate_limit_api operation=agent_start resource=search remaining=30 limit=30 +0s
+2026-12-08T12:28:40.3881670Z   path=github_rate_limits.jsonl
+2026-12-08T12:28:40.3881840Z 
+2026-12-08T12:28:40.3882231Z [17] github_api/workflow github_api.rate_limit source=rate_limit_api operation=agent_start resource=graphql remaining=5000 limit=5000 +0s
+2026-12-08T12:28:40.3882829Z   path=github_rate_limits.jsonl
+2026-12-08T12:28:40.3883000Z 
+2026-12-08T12:28:40.3883445Z [18] github_api/workflow github_api.rate_limit source=rate_limit_api operation=agent_start resource=integration_manifest remaining=5000 limit=5000 +0s
+2026-12-08T12:28:40.3884082Z   path=github_rate_limits.jsonl
+2026-12-08T12:28:40.3884256Z 
+2026-12-08T12:28:40.3884672Z [19] github_api/workflow github_api.rate_limit source=rate_limit_api operation=agent_start resource=source_import remaining=100 limit=100 +0s
+2026-12-08T12:28:40.3885276Z   path=github_rate_limits.jsonl
+2026-12-08T12:28:40.3885442Z 
+2026-12-08T12:28:40.3885875Z [20] github_api/workflow github_api.rate_limit source=rate_limit_api operation=agent_start resource=code_scanning_autofix remaining=10 limit=10 +0s
+2026-12-08T12:28:40.3886731Z   path=github_rate_limits.jsonl
+2026-12-08T12:28:40.3886921Z 
+2026-12-08T12:28:40.3887397Z [21] github_api/workflow github_api.rate_limit source=rate_limit_api operation=agent_start resource=actions_runner_registration remaining=10000 limit=10000 +0s
+2026-12-08T12:28:40.3888262Z   path=github_rate_limits.jsonl
+2026-12-08T12:28:40.3888449Z 
+2026-12-08T12:28:40.3888845Z [22] github_api/workflow github_api.rate_limit source=rate_limit_api operation=agent_start resource=scim remaining=15000 limit=15000 +0s
+2026-12-08T12:28:40.3889440Z   path=github_rate_limits.jsonl
+2026-12-08T12:28:40.3889610Z 
+2026-12-08T12:28:40.3890046Z [23] github_api/workflow github_api.rate_limit source=rate_limit_api operation=agent_start resource=dependency_snapshots remaining=100 limit=100 +0s
+2026-12-08T12:28:40.3890674Z   path=github_rate_limits.jsonl
+2026-12-08T12:28:40.3890843Z 
+2026-12-08T12:28:40.3891255Z [24] github_api/workflow github_api.rate_limit source=rate_limit_api operation=agent_start resource=dependency_sbom remaining=100 limit=100 +0s
+2026-12-08T12:28:40.3891863Z   path=github_rate_limits.jsonl
+2026-12-08T12:28:40.3892035Z 
+2026-12-08T12:28:40.3892434Z [25] github_api/workflow github_api.rate_limit source=rate_limit_api operation=agent_start resource=audit_log remaining=1750 limit=1750 +0s
+2026-12-08T12:28:40.3893035Z   path=github_rate_limits.jsonl
+2026-12-08T12:28:40.3893204Z 
+2026-12-08T12:28:40.3893631Z [26] github_api/workflow github_api.rate_limit source=rate_limit_api operation=agent_start resource=audit_log_streaming remaining=15 limit=15 +0s
+2026-12-08T12:28:40.3894256Z   path=github_rate_limits.jsonl
+2026-12-08T12:28:40.3894437Z 
+2026-12-08T12:28:40.3894836Z [27] github_api/workflow github_api.rate_limit source=rate_limit_api operation=agent_start resource=code_search remaining=10 limit=10 +0s
+2026-12-08T12:28:40.3895423Z   path=github_rate_limits.jsonl
+2026-12-08T12:28:40.3895597Z 
+2026-12-08T12:28:40.3896212Z [28] github_api/workflow github_api.rate_limit source=rate_limit_api operation=agent_start resource=copilot_usage_records remaining=1750 limit=1750 +0s
+2026-12-08T12:28:40.3896876Z   path=github_rate_limits.jsonl
+2026-12-08T12:28:40.3897046Z 
+2026-12-08T12:28:40.3897509Z [29] github_api/workflow github_api.rate_limit source=rate_limit_api operation=agent_start resource=enterprise_token_inventory remaining=1750 limit=1750 +0s
+2026-12-08T12:28:40.3898177Z   path=github_rate_limits.jsonl
+2026-12-08T12:28:40.3898345Z 
+2026-12-08T12:28:40.3898554Z [30] harness/agent harness.retry [extension payload omitted] [untimed]
+2026-12-08T12:28:40.3899068Z   path=agent/harness_retry.json
+2026-12-08T12:28:40.3899238Z 
+2026-12-08T12:28:40.3899428Z [31] harness/agent harness.attempt [extension payload omitted] +0.172s
+2026-12-08T12:28:40.3899814Z   path=agent/harness_retry.json
+2026-12-08T12:28:40.3899980Z 
+2026-12-08T12:28:40.3900298Z [32] firewall/agent firewall.http_access host=- method=- status=0 decision=NONE_NONE +12.591s
+2026-12-08T12:28:40.3900783Z   path=sandbox/firewall/logs/audit.jsonl
+2026-12-08T12:28:40.3900990Z 
+2026-12-08T12:28:40.3901340Z [33] firewall/agent firewall.http_access host=api.github.com:443 method=CONNECT status=200 decision=TCP_TUNNEL +1.444s
+2026-12-08T12:28:40.3901889Z   path=sandbox/firewall/logs/audit.jsonl
+2026-12-08T12:28:40.3902093Z 
+2026-12-08T12:28:40.3902413Z [34] firewall/agent firewall.http_access host=api.github.com:443 method=CONNECT status=200 decision=TCP_TUNNEL +0.105s
+2026-12-08T12:28:40.3902944Z   path=sandbox/firewall/logs/audit.jsonl
+2026-12-08T12:28:40.3903134Z 
+2026-12-08T12:28:40.3903469Z [35] firewall/agent firewall.http_access host=api.github.com:443 method=CONNECT status=200 decision=TCP_TUNNEL +0.138s
+2026-12-08T12:28:40.3903992Z   path=sandbox/firewall/logs/audit.jsonl
+2026-12-08T12:28:40.3904184Z 
+2026-12-08T12:28:40.3904504Z [36] firewall/agent firewall.http_access host=api.github.com:443 method=CONNECT status=200 decision=TCP_TUNNEL +0.064s
+2026-12-08T12:28:40.3905029Z   path=sandbox/firewall/logs/audit.jsonl
+2026-12-08T12:28:40.3905220Z 
+2026-12-08T12:28:40.3905582Z [37] firewall/agent firewall.http_access host=api.githubcopilot.com:443 method=CONNECT status=200 decision=TCP_TUNNEL +0.047s
+2026-12-08T12:28:40.3906304Z   path=sandbox/firewall/logs/audit.jsonl
+2026-12-08T12:28:40.3906497Z 
+2026-12-08T12:28:40.3906971Z [38] firewall/agent firewall.http_access host=api.githubcopilot.com:443 method=CONNECT status=200 decision=TCP_TUNNEL +0.05s
+2026-12-08T12:28:40.3907535Z   path=sandbox/firewall/logs/audit.jsonl
+2026-12-08T12:28:40.3907727Z 
+2026-12-08T12:28:40.3907998Z [39] firewall/agent firewall.http_access host=- method=- status=0 decision=NONE_NONE +0.185s
+2026-12-08T12:28:40.3908454Z   path=sandbox/firewall/logs/audit.jsonl
+2026-12-08T12:28:40.3908643Z 
+2026-12-08T12:28:40.3908989Z [40] firewall/agent firewall.http_access host=api.github.com:443 method=CONNECT status=200 decision=TCP_TUNNEL +0.431s
+2026-12-08T12:28:40.3909534Z   path=sandbox/firewall/logs/audit.jsonl
+2026-12-08T12:28:40.3909743Z 
+2026-12-08T12:28:40.3910079Z [41] firewall/agent firewall.http_access host=api.github.com:443 method=CONNECT status=200 decision=TCP_TUNNEL +0.217s
+2026-12-08T12:28:40.3910617Z   path=sandbox/firewall/logs/audit.jsonl
+2026-12-08T12:28:40.3910812Z 
+2026-12-08T12:28:40.3911135Z [42] firewall/agent firewall.http_access host=api.github.com:443 method=CONNECT status=200 decision=TCP_TUNNEL +0.142s
+2026-12-08T12:28:40.3911664Z   path=sandbox/firewall/logs/audit.jsonl
+2026-12-08T12:28:40.3911855Z 
+2026-12-08T12:28:40.3912117Z [43] firewall/agent firewall.http_access host=- method=- status=0 decision=NONE_NONE +1.245s
+2026-12-08T12:28:40.3912603Z   path=sandbox/firewall/logs/audit.jsonl
+2026-12-08T12:28:40.3912797Z 
+2026-12-08T12:28:40.3913042Z [44] firewall/agent firewall.http_access host=- method=- status=0 decision=NONE_NONE +2.037s
+2026-12-08T12:28:40.3913539Z   path=sandbox/firewall/logs/audit.jsonl
+2026-12-08T12:28:40.3913730Z 
+2026-12-08T12:28:40.3913976Z [45] firewall/agent firewall.http_access host=- method=- status=0 decision=NONE_NONE +2.034s
+2026-12-08T12:28:40.3914423Z   path=sandbox/firewall/logs/audit.jsonl
+2026-12-08T12:28:40.3914616Z 
+2026-12-08T12:28:40.3914863Z [46] firewall/agent firewall.http_access host=- method=- status=0 decision=NONE_NONE +2.037s
+2026-12-08T12:28:40.3915306Z   path=sandbox/firewall/logs/audit.jsonl
+2026-12-08T12:28:40.3915498Z 
+2026-12-08T12:28:40.3915734Z [47] firewall/agent firewall.http_access host=- method=- status=0 decision=NONE_NONE +2.038s
+2026-12-08T12:28:40.3916368Z   path=sandbox/firewall/logs/audit.jsonl
+2026-12-08T12:28:40.3916672Z 
+2026-12-08T12:28:40.3916917Z [48] firewall/agent firewall.http_access host=- method=- status=0 decision=NONE_NONE +2.034s
+2026-12-08T12:28:40.3917362Z   path=sandbox/firewall/logs/audit.jsonl
+2026-12-08T12:28:40.3917554Z 
+2026-12-08T12:28:40.3917797Z [49] firewall/agent firewall.http_access host=- method=- status=0 decision=NONE_NONE +2.042s
+2026-12-08T12:28:40.3918243Z   path=sandbox/firewall/logs/audit.jsonl
+2026-12-08T12:28:40.3918430Z 
+2026-12-08T12:28:40.3918624Z [50] harness/agent harness.attempt [extension payload omitted] +0.831s
+2026-12-08T12:28:40.3919031Z   path=agent/harness_retry.json
+2026-12-08T12:28:40.3919217Z 
+2026-12-08T12:28:40.3919869Z [51] agent/agent session.start model=copilot-completions/claude-sonnet-5.5 sessionId=8edd72f5-d571-449f-9ef9-4103efa2e188 cwd=/home/runner/work/agentic-workflows-lab/agentic-workflows-lab +0.213s
+2026-12-08T12:28:40.3923586Z   path=sandbox/agent/logs/copilot-session-state/8edd72f5-d571-449f-9ef9-4103efa2e188/events.jsonl sessionId=8edd72f5-d571-449f-9ef9-4103efa2e188
+2026-12-08T12:28:40.3924181Z 
+2026-12-08T12:28:40.3924886Z [52] agent/agent session.init sourceEngine=copilot model=copilot-completions/claude-sonnet-5.5 sessionId=8edd72f5-d571-449f-9ef9-4103efa2e188 cwd=/home/runner/work/agentic-workflows-lab/agentic-workflows-lab +0s
+2026-12-08T12:28:40.3926268Z   path=sandbox/agent/logs/copilot-session-state/8edd72f5-d571-449f-9ef9-4103efa2e188/events.jsonl sessionId=8edd72f5-d571-449f-9ef9-4103efa2e188
+2026-12-08T12:28:40.3926820Z 
+2026-12-08T12:28:40.3927025Z [54] agent/agent system.message [system instructions omitted] +0.335s
+2026-12-08T12:28:40.3927599Z   path=sandbox/agent/logs/copilot-session-state/8edd72f5-d571-449f-9ef9-4103efa2e188/events.jsonl
+2026-12-08T12:28:40.3927988Z 
+2026-12-08T12:28:40.3928478Z [55] agent/agent assistant.turn_start turnId=0 interactionId=0954a491-8d4d-4a08-91e7-5303a3c871a8 +0.006s
+2026-12-08T12:28:40.3929147Z   path=sandbox/agent/logs/copilot-session-state/8edd72f5-d571-449f-9ef9-4103efa2e188/events.jsonl
+2026-12-08T12:28:40.3929530Z 
+2026-12-08T12:28:40.3929911Z [56] firewall/agent firewall.http_access host=api.githubcopilot.com:443 method=CONNECT status=200 decision=TCP_TUNNEL +0.3s
+2026-12-08T12:28:40.3930494Z   path=sandbox/firewall/logs/audit.jsonl
+2026-12-08T12:28:40.3930697Z 
+2026-12-08T12:28:40.3930961Z [57] firewall/agent firewall.http_access host=- method=- status=0 decision=NONE_NONE +0.349s
+2026-12-08T12:28:40.3931453Z   path=sandbox/firewall/logs/audit.jsonl
+2026-12-08T12:28:40.3931650Z 
+2026-12-08T12:28:40.3932016Z [58] firewall/agent firewall.http_access host=api.githubcopilot.com:443 method=CONNECT status=200 decision=TCP_TUNNEL +0.304s
+2026-12-08T12:28:40.3932583Z   path=sandbox/firewall/logs/audit.jsonl
+2026-12-08T12:28:40.3932768Z 
+2026-12-08T12:28:40.3933128Z [59] firewall/agent firewall.http_access host=api.githubcopilot.com:443 method=CONNECT status=200 decision=TCP_TUNNEL +1.145s
+2026-12-08T12:28:40.3933686Z   path=sandbox/firewall/logs/audit.jsonl
+2026-12-08T12:28:40.3933875Z 
+2026-12-08T12:28:40.3934143Z [60] firewall/agent firewall.http_access host=- method=- status=0 decision=NONE_NONE +0.585s
+2026-12-08T12:28:40.3934617Z   path=sandbox/firewall/logs/audit.jsonl
+2026-12-08T12:28:40.3934819Z 
+2026-12-08T12:28:40.3935188Z [61] firewall/agent firewall.http_access host=api.githubcopilot.com:443 method=CONNECT status=200 decision=TCP_TUNNEL +1.546s
+2026-12-08T12:28:40.3935758Z   path=sandbox/firewall/logs/audit.jsonl
+2026-12-08T12:28:40.3935952Z 
+2026-12-08T12:28:40.3936360Z [62] firewall/agent firewall.http_access host=- method=- status=0 decision=NONE_NONE +0.488s
+2026-12-08T12:28:40.3936832Z   path=sandbox/firewall/logs/audit.jsonl
+2026-12-08T12:28:40.3937033Z 
+2026-12-08T12:28:40.3937345Z [63] firewall/agent firewall.event event=otel_span status={   "code": 2,   "message": "HTTP 502" } +0.596s
+2026-12-08T12:28:40.3937910Z   path=sandbox/firewall/logs/api-proxy-logs/otel.jsonl
+2026-12-08T12:28:40.3938157Z 
+2026-12-08T12:28:40.3938437Z [64] firewall/agent firewall.event event=otel_span status={   "code": 2,   "message": "HTTP 502" } +0s
+2026-12-08T12:28:40.3939089Z   path=sandbox/firewall/logs/api-proxy-logs/otel.jsonl
+2026-12-08T12:28:40.3939323Z 
+2026-12-08T12:28:40.3939597Z [65] firewall/agent firewall.event event=otel_span status={   "code": 2,   "message": "HTTP 502" } +0s
+2026-12-08T12:28:40.3940091Z   path=sandbox/firewall/logs/api-proxy-logs/otel.jsonl
+2026-12-08T12:28:40.3940322Z 
+2026-12-08T12:28:40.3940587Z [66] firewall/agent firewall.event event=otel_span status={   "code": 2,   "message": "HTTP 502" } +0s
+2026-12-08T12:28:40.3941088Z   path=sandbox/firewall/logs/api-proxy-logs/otel.jsonl
+2026-12-08T12:28:40.3941322Z 
+2026-12-08T12:28:40.3941606Z [67] firewall/agent firewall.http_access host=- method=- status=0 decision=NONE_NONE +1.443s
+2026-12-08T12:28:40.3942111Z   path=sandbox/firewall/logs/audit.jsonl
+2026-12-08T12:28:40.3942313Z 
+2026-12-08T12:28:40.3942686Z [68] firewall/agent firewall.http_access host=api.githubcopilot.com:443 method=CONNECT status=200 decision=TCP_TUNNEL +1.118s
+2026-12-08T12:28:40.3943557Z   path=sandbox/firewall/logs/audit.jsonl
+2026-12-08T12:28:40.3943822Z 
+2026-12-08T12:28:40.3944083Z [69] firewall/agent firewall.http_access host=- method=- status=0 decision=NONE_NONE +0.915s
+2026-12-08T12:28:40.3944543Z   path=sandbox/firewall/logs/audit.jsonl
+2026-12-08T12:28:40.3944731Z 
+2026-12-08T12:28:40.3945028Z [70] firewall/agent firewall.http_access host=- method=- status=0 decision=NONE_NONE +2.034s
+2026-12-08T12:28:40.3945477Z   path=sandbox/firewall/logs/audit.jsonl
+2026-12-08T12:28:40.3945675Z 
+2026-12-08T12:28:40.3945944Z [71] firewall/agent firewall.http_access host=- method=- status=0 decision=NONE_NONE +2.034s
+2026-12-08T12:28:40.3946609Z   path=sandbox/firewall/logs/audit.jsonl
+2026-12-08T12:28:40.3946937Z 
+2026-12-08T12:28:40.3947241Z [72] firewall/agent firewall.event event=otel_span status={   "code": 2,   "message": "HTTP 502" } +0.021s
+2026-12-08T12:28:40.3947783Z   path=sandbox/firewall/logs/api-proxy-logs/otel.jsonl
+2026-12-08T12:28:40.3948025Z 
+2026-12-08T12:28:40.3948290Z [73] firewall/agent firewall.http_access host=- method=- status=0 decision=NONE_NONE +2.013s
+2026-12-08T12:28:40.3948749Z   path=sandbox/firewall/logs/audit.jsonl
+2026-12-08T12:28:40.3948953Z 
+2026-12-08T12:28:40.3949321Z [74] firewall/agent firewall.http_access host=api.githubcopilot.com:443 method=CONNECT status=200 decision=TCP_TUNNEL +0.765s
+2026-12-08T12:28:40.3949893Z   path=sandbox/firewall/logs/audit.jsonl
+2026-12-08T12:28:40.3950085Z 
+2026-12-08T12:28:40.3950233Z [75] agent/agent assistant.turn_end turnId=0 +0.006s
+2026-12-08T12:28:40.3950762Z   path=sandbox/agent/logs/copilot-session-state/8edd72f5-d571-449f-9ef9-4103efa2e188/events.jsonl
+2026-12-08T12:28:40.3951192Z 
+2026-12-08T12:28:40.3951964Z [76] agent/agent session.error errorType=query statusCode=502 message=Failed to get response from the AI model; retried 5 times (total retry wait time: 14.00 seconds) Last error: 502 Upstream request failed and no fallback model could be dispatched +0.002s
+2026-12-08T12:28:40.3953133Z   path=sandbox/agent/logs/copilot-session-state/8edd72f5-d571-449f-9ef9-4103efa2e188/events.jsonl
+2026-12-08T12:28:40.3953513Z 
+2026-12-08T12:28:40.3953635Z [77] agent/agent session.result  +0s
+2026-12-08T12:28:40.3954308Z   path=sandbox/agent/logs/copilot-session-state/8edd72f5-d571-449f-9ef9-4103efa2e188/events.jsonl sessionId=8edd72f5-d571-449f-9ef9-4103efa2e188
+2026-12-08T12:28:40.3954856Z 
+2026-12-08T12:28:40.3955228Z [78] agent/agent session.shutdown shutdownType=routine premiumRequests=0 totalApiDurationMs=0 totalNanoAiu=0 +0.061s
+2026-12-08T12:28:40.3956535Z   path=sandbox/agent/logs/copilot-session-state/8edd72f5-d571-449f-9ef9-4103efa2e188/events.jsonl
+2026-12-08T12:28:40.3957098Z 
+2026-12-08T12:28:40.3957275Z [79] agent/agent session.result durationMs=16076 +0s
+2026-12-08T12:28:40.3958034Z   path=sandbox/agent/logs/copilot-session-state/8edd72f5-d571-449f-9ef9-4103efa2e188/events.jsonl sessionId=8edd72f5-d571-449f-9ef9-4103efa2e188
+2026-12-08T12:28:40.3958592Z 
+2026-12-08T12:28:40.3958740Z [80] agent/agent session.result numTurns=1 +0s
+2026-12-08T12:28:40.3959736Z   path=sandbox/agent/logs/copilot-session-state/8edd72f5-d571-449f-9ef9-4103efa2e188/events.jsonl sessionId=8edd72f5-d571-449f-9ef9-4103efa2e188
+2026-12-08T12:28:40.3960265Z 
+2026-12-08T12:28:40.3960527Z [81] firewall/agent firewall.http_access host=- method=- status=0 decision=NONE_NONE +1.2s
+2026-12-08T12:28:40.3961013Z   path=sandbox/firewall/logs/audit.jsonl
+2026-12-08T12:28:40.3961227Z 
+2026-12-08T12:28:40.3961495Z [82] firewall/agent firewall.http_access host=- method=- status=0 decision=NONE_NONE +2.034s
+2026-12-08T12:28:40.3961962Z   path=sandbox/firewall/logs/audit.jsonl
+2026-12-08T12:28:40.3962158Z 
+2026-12-08T12:28:40.3962457Z [83] firewall/agent firewall.event event=otel_span status={   "code": 2,   "message": "HTTP 502" } +1.7s
+2026-12-08T12:28:40.3963024Z   path=sandbox/firewall/logs/api-proxy-logs/otel.jsonl
+2026-12-08T12:28:40.3963270Z 
+2026-12-08T12:28:40.3963483Z [84] harness/agent harness.attempt [extension payload omitted] +0.136s
+2026-12-08T12:28:40.3963901Z   path=agent/harness_retry.json
+2026-12-08T12:28:40.3964092Z 
+2026-12-08T12:28:40.3964366Z [85] firewall/agent firewall.http_access host=- method=- status=0 decision=NONE_NONE +0.205s
+2026-12-08T12:28:40.3964856Z   path=sandbox/firewall/logs/audit.jsonl
+2026-12-08T12:28:40.3965070Z 
+2026-12-08T12:28:40.3965725Z [86] agent/agent session.start model=copilot-completions/claude-sonnet-5.5 sessionId=d2741cef-1caf-4d09-a2dc-faa4d5898b4f cwd=/home/runner/work/agentic-workflows-lab/agentic-workflows-lab +0.009s
+2026-12-08T12:28:40.3967091Z   path=sandbox/agent/logs/copilot-session-state/d2741cef-1caf-4d09-a2dc-faa4d5898b4f/events.jsonl sessionId=d2741cef-1caf-4d09-a2dc-faa4d5898b4f
+2026-12-08T12:28:40.3967669Z 
+2026-12-08T12:28:40.3968537Z [87] agent/agent session.init sourceEngine=copilot model=copilot-completions/claude-sonnet-5.5 sessionId=d2741cef-1caf-4d09-a2dc-faa4d5898b4f cwd=/home/runner/work/agentic-workflows-lab/agentic-workflows-lab +0s
+2026-12-08T12:28:40.3969768Z   path=sandbox/agent/logs/copilot-session-state/d2741cef-1caf-4d09-a2dc-faa4d5898b4f/events.jsonl sessionId=d2741cef-1caf-4d09-a2dc-faa4d5898b4f
+2026-12-08T12:28:40.3970329Z 
+2026-12-08T12:28:40.3970533Z [89] agent/agent system.message [system instructions omitted] +0.203s
+2026-12-08T12:28:40.3971105Z   path=sandbox/agent/logs/copilot-session-state/d2741cef-1caf-4d09-a2dc-faa4d5898b4f/events.jsonl
+2026-12-08T12:28:40.3971493Z 
+2026-12-08T12:28:40.3971805Z [90] agent/agent assistant.turn_start turnId=0 interactionId=b7837a6b-1942-4e9b-a28d-7f21f573b192 +0.009s
+2026-12-08T12:28:40.3972655Z   path=sandbox/agent/logs/copilot-session-state/d2741cef-1caf-4d09-a2dc-faa4d5898b4f/events.jsonl
+2026-12-08T12:28:40.3973038Z 
+2026-12-08T12:28:40.3973423Z [91] firewall/agent firewall.http_access host=api.githubcopilot.com:443 method=CONNECT status=200 decision=TCP_TUNNEL +0.255s
+2026-12-08T12:28:40.3974021Z   path=sandbox/firewall/logs/audit.jsonl
+2026-12-08T12:28:40.3974226Z 
+2026-12-08T12:28:40.3974591Z [92] firewall/agent firewall.http_access host=api.githubcopilot.com:443 method=CONNECT status=200 decision=TCP_TUNNEL +0.75s
+2026-12-08T12:28:40.3975193Z   path=sandbox/firewall/logs/audit.jsonl
+2026-12-08T12:28:40.3975403Z 
+2026-12-08T12:28:40.3975670Z [93] firewall/agent firewall.http_access host=- method=- status=0 decision=NONE_NONE +0.81s
+2026-12-08T12:28:40.3977173Z   path=sandbox/firewall/logs/audit.jsonl
+2026-12-08T12:28:40.3977379Z 
+2026-12-08T12:28:40.3977765Z [94] firewall/agent firewall.http_access host=api.githubcopilot.com:443 method=CONNECT status=200 decision=TCP_TUNNEL +0.429s
+2026-12-08T12:28:40.3978334Z   path=sandbox/firewall/logs/audit.jsonl
+2026-12-08T12:28:40.3978529Z 
+2026-12-08T12:28:40.3979134Z [95] firewall/agent firewall.http_access host=- method=- status=0 decision=NONE_NONE +1.605s
+2026-12-08T12:28:40.3979613Z   path=sandbox/firewall/logs/audit.jsonl
+2026-12-08T12:28:40.3979810Z 
+2026-12-08T12:28:40.3980161Z [96] firewall/agent firewall.http_access host=api.githubcopilot.com:443 method=CONNECT status=200 decision=TCP_TUNNEL +0.969s
+2026-12-08T12:28:40.3980952Z   path=sandbox/firewall/logs/audit.jsonl
+2026-12-08T12:28:40.3981150Z 
+2026-12-08T12:28:40.3981472Z [97] firewall/agent firewall.event event=otel_span status={   "code": 2,   "message": "HTTP 502" } +0.441s
+2026-12-08T12:28:40.3982061Z   path=sandbox/firewall/logs/api-proxy-logs/otel.jsonl
+2026-12-08T12:28:40.3982337Z 
+2026-12-08T12:28:40.3982621Z [98] firewall/agent firewall.event event=otel_span status={   "code": 2,   "message": "HTTP 502" } +0s
+2026-12-08T12:28:40.3983147Z   path=sandbox/firewall/logs/api-proxy-logs/otel.jsonl
+2026-12-08T12:28:40.3983382Z 
+2026-12-08T12:28:40.3983663Z [99] firewall/agent firewall.event event=otel_span status={   "code": 2,   "message": "HTTP 502" } +0s
+2026-12-08T12:28:40.3984178Z   path=sandbox/firewall/logs/api-proxy-logs/otel.jsonl
+2026-12-08T12:28:40.3984411Z 
+2026-12-08T12:28:40.3984702Z [100] firewall/agent firewall.event event=otel_span status={   "code": 2,   "message": "HTTP 502" } +0s
+2026-12-08T12:28:40.3985227Z   path=sandbox/firewall/logs/api-proxy-logs/otel.jsonl
+2026-12-08T12:28:40.3985457Z 
+2026-12-08T12:28:40.3985726Z [101] firewall/agent firewall.http_access host=- method=- status=0 decision=NONE_NONE +0.623s
+2026-12-08T12:28:40.3986408Z   path=sandbox/firewall/logs/audit.jsonl
+2026-12-08T12:28:40.3986617Z 
+2026-12-08T12:28:40.3986876Z [102] firewall/agent firewall.http_access host=- method=- status=0 decision=NONE_NONE +2.034s
+2026-12-08T12:28:40.3987338Z   path=sandbox/firewall/logs/audit.jsonl
+2026-12-08T12:28:40.3987525Z 
+2026-12-08T12:28:40.3987908Z [103] firewall/agent firewall.http_access host=api.githubcopilot.com:443 method=CONNECT status=200 decision=TCP_TUNNEL +1.349s
+2026-12-08T12:28:40.3988483Z   path=sandbox/firewall/logs/audit.jsonl
+2026-12-08T12:28:40.3988804Z 
+2026-12-08T12:28:40.3989059Z [104] firewall/agent firewall.http_access host=- method=- status=0 decision=NONE_NONE +0.685s
+2026-12-08T12:28:40.3989521Z   path=sandbox/firewall/logs/audit.jsonl
+2026-12-08T12:28:40.3989712Z 
+2026-12-08T12:28:40.3989968Z [105] firewall/agent firewall.http_access host=- method=- status=0 decision=NONE_NONE +2.033s
+2026-12-08T12:28:40.3990424Z   path=sandbox/firewall/logs/audit.jsonl
+2026-12-08T12:28:40.3990620Z 
+2026-12-08T12:28:40.3990863Z [106] firewall/agent firewall.http_access host=- method=- status=0 decision=NONE_NONE +2.033s
+2026-12-08T12:28:40.3991319Z   path=sandbox/firewall/logs/audit.jsonl
+2026-12-08T12:28:40.3991513Z 
+2026-12-08T12:28:40.3991818Z [107] firewall/agent firewall.event event=otel_span status={   "code": 2,   "message": "HTTP 502" } +0.252s
+2026-12-08T12:28:40.3992354Z   path=sandbox/firewall/logs/api-proxy-logs/otel.jsonl
+2026-12-08T12:28:40.3992588Z 
+2026-12-08T12:28:40.3992842Z [108] firewall/agent firewall.http_access host=- method=- status=0 decision=NONE_NONE +1.781s
+2026-12-08T12:28:40.3993306Z   path=sandbox/firewall/logs/audit.jsonl
+2026-12-08T12:28:40.3993499Z 
+2026-12-08T12:28:40.3993867Z [109] firewall/agent firewall.http_access host=api.githubcopilot.com:443 method=CONNECT status=200 decision=TCP_TUNNEL +0.728s
+2026-12-08T12:28:40.3994435Z   path=sandbox/firewall/logs/audit.jsonl
+2026-12-08T12:28:40.3994628Z 
+2026-12-08T12:28:40.3994782Z [110] agent/agent assistant.turn_end turnId=0 +0.006s
+2026-12-08T12:28:40.3995342Z   path=sandbox/agent/logs/copilot-session-state/d2741cef-1caf-4d09-a2dc-faa4d5898b4f/events.jsonl
+2026-12-08T12:28:40.3995731Z 
+2026-12-08T12:28:40.3996730Z [111] agent/agent session.error errorType=query statusCode=502 message=Failed to get response from the AI model; retried 5 times (total retry wait time: 15.24 seconds) Last error: 502 Upstream request failed and no fallback model could be dispatched +0.002s
+2026-12-08T12:28:40.3997890Z   path=sandbox/agent/logs/copilot-session-state/d2741cef-1caf-4d09-a2dc-faa4d5898b4f/events.jsonl
+2026-12-08T12:28:40.3998275Z 
+2026-12-08T12:28:40.3998395Z [112] agent/agent session.result  +0s
+2026-12-08T12:28:40.3999060Z   path=sandbox/agent/logs/copilot-session-state/d2741cef-1caf-4d09-a2dc-faa4d5898b4f/events.jsonl sessionId=d2741cef-1caf-4d09-a2dc-faa4d5898b4f
+2026-12-08T12:28:40.3999761Z 
+2026-12-08T12:28:40.4000123Z [113] agent/agent session.shutdown shutdownType=routine premiumRequests=0 totalApiDurationMs=0 totalNanoAiu=0 +0.056s
+2026-12-08T12:28:40.4000858Z   path=sandbox/agent/logs/copilot-session-state/d2741cef-1caf-4d09-a2dc-faa4d5898b4f/events.jsonl
+2026-12-08T12:28:40.4001231Z 
+2026-12-08T12:28:40.4001383Z [114] agent/agent session.result durationMs=17064 +0s
+2026-12-08T12:28:40.4002059Z   path=sandbox/agent/logs/copilot-session-state/d2741cef-1caf-4d09-a2dc-faa4d5898b4f/events.jsonl sessionId=d2741cef-1caf-4d09-a2dc-faa4d5898b4f
+2026-12-08T12:28:40.4002592Z 
+2026-12-08T12:28:40.4002734Z [115] agent/agent session.result numTurns=1 +0s
+2026-12-08T12:28:40.4003401Z   path=sandbox/agent/logs/copilot-session-state/d2741cef-1caf-4d09-a2dc-faa4d5898b4f/events.jsonl sessionId=d2741cef-1caf-4d09-a2dc-faa4d5898b4f
+2026-12-08T12:28:40.4003928Z 
+2026-12-08T12:28:40.4004195Z [116] firewall/agent firewall.http_access host=- method=- status=0 decision=NONE_NONE +1.24s
+2026-12-08T12:28:40.4004666Z   path=sandbox/firewall/logs/audit.jsonl
+2026-12-08T12:28:40.4004867Z 
+2026-12-08T12:28:40.4005126Z [117] firewall/agent firewall.http_access host=- method=- status=0 decision=NONE_NONE +2.034s
+2026-12-08T12:28:40.4005587Z   path=sandbox/firewall/logs/audit.jsonl
+2026-12-08T12:28:40.4005780Z 
+2026-12-08T12:28:40.4006262Z [118] firewall/agent firewall.event event=otel_span status={   "code": 2,   "message": "HTTP 502" } +1.665s
+2026-12-08T12:28:40.4006813Z   path=sandbox/firewall/logs/api-proxy-logs/otel.jsonl
+2026-12-08T12:28:40.4007058Z 
+2026-12-08T12:28:40.4007323Z [119] firewall/agent firewall.http_access host=- method=- status=0 decision=NONE_NONE +0.368s
+2026-12-08T12:28:40.4007914Z   path=sandbox/firewall/logs/audit.jsonl
+2026-12-08T12:28:40.4008117Z 
+2026-12-08T12:28:40.4008378Z [120] firewall/agent firewall.http_access host=- method=- status=0 decision=NONE_NONE +2.034s
+2026-12-08T12:28:40.4008870Z   path=sandbox/firewall/logs/audit.jsonl
+2026-12-08T12:28:40.4009074Z 
+2026-12-08T12:28:40.4009328Z [121] firewall/agent firewall.http_access host=- method=- status=0 decision=NONE_NONE +2.034s
+2026-12-08T12:28:40.4009786Z   path=sandbox/firewall/logs/audit.jsonl
+2026-12-08T12:28:40.4009978Z 
+2026-12-08T12:28:40.4010190Z [122] harness/agent harness.attempt [extension payload omitted] +0.686s
+2026-12-08T12:28:40.4010602Z   path=agent/harness_retry.json
+2026-12-08T12:28:40.4010785Z 
+2026-12-08T12:28:40.4011424Z [123] agent/agent session.start model=copilot-completions/claude-sonnet-5.5 sessionId=9a81ae18-2053-4d8f-840f-90abb6a159ce cwd=/home/runner/work/agentic-workflows-lab/agentic-workflows-lab +0.216s
+2026-12-08T12:28:40.4012647Z   path=sandbox/agent/logs/copilot-session-state/9a81ae18-2053-4d8f-840f-90abb6a159ce/events.jsonl sessionId=9a81ae18-2053-4d8f-840f-90abb6a159ce
+2026-12-08T12:28:40.4013212Z 
+2026-12-08T12:28:40.4014295Z [124] agent/agent session.init sourceEngine=copilot model=copilot-completions/claude-sonnet-5.5 sessionId=9a81ae18-2053-4d8f-840f-90abb6a159ce cwd=/home/runner/work/agentic-workflows-lab/agentic-workflows-lab +0s
+2026-12-08T12:28:40.4015567Z   path=sandbox/agent/logs/copilot-session-state/9a81ae18-2053-4d8f-840f-90abb6a159ce/events.jsonl sessionId=9a81ae18-2053-4d8f-840f-90abb6a159ce
+2026-12-08T12:28:40.4016255Z 
+2026-12-08T12:28:40.4016469Z [126] agent/agent system.message [system instructions omitted] +0.204s
+2026-12-08T12:28:40.4017057Z   path=sandbox/agent/logs/copilot-session-state/9a81ae18-2053-4d8f-840f-90abb6a159ce/events.jsonl
+2026-12-08T12:28:40.4017618Z 
+2026-12-08T12:28:40.4017941Z [127] agent/agent assistant.turn_start turnId=0 interactionId=de6ba2ca-f25f-4329-90e4-fe385e3d9050 +0.005s
+2026-12-08T12:28:40.4018617Z   path=sandbox/agent/logs/copilot-session-state/9a81ae18-2053-4d8f-840f-90abb6a159ce/events.jsonl
+2026-12-08T12:28:40.4019004Z 
+2026-12-08T12:28:40.4019395Z [128] firewall/agent firewall.http_access host=api.githubcopilot.com:443 method=CONNECT status=200 decision=TCP_TUNNEL +0.289s
+2026-12-08T12:28:40.4020938Z   path=sandbox/firewall/logs/audit.jsonl
+2026-12-08T12:28:40.4021155Z 
+2026-12-08T12:28:40.4021438Z [129] firewall/agent firewall.http_access host=- method=- status=0 decision=NONE_NONE +0.635s
+2026-12-08T12:28:40.4021928Z   path=sandbox/firewall/logs/audit.jsonl
+2026-12-08T12:28:40.4022131Z 
+2026-12-08T12:28:40.4022515Z [130] firewall/agent firewall.http_access host=api.githubcopilot.com:443 method=CONNECT status=200 decision=TCP_TUNNEL +0.176s
+2026-12-08T12:28:40.4023094Z   path=sandbox/firewall/logs/audit.jsonl
+2026-12-08T12:28:40.4023290Z 
+2026-12-08T12:28:40.4023647Z [131] firewall/agent firewall.http_access host=api.githubcopilot.com:443 method=CONNECT status=200 decision=TCP_TUNNEL +1.25s
+2026-12-08T12:28:40.4024228Z   path=sandbox/firewall/logs/audit.jsonl
+2026-12-08T12:28:40.4024422Z 
+2026-12-08T12:28:40.4024684Z [132] firewall/agent firewall.http_access host=- method=- status=0 decision=NONE_NONE +0.608s
+2026-12-08T12:28:40.4025142Z   path=sandbox/firewall/logs/audit.jsonl
+2026-12-08T12:28:40.4025342Z 
+2026-12-08T12:28:40.4025705Z [133] firewall/agent firewall.http_access host=api.githubcopilot.com:443 method=CONNECT status=200 decision=TCP_TUNNEL +1.523s
+2026-12-08T12:28:40.4026461Z   path=sandbox/firewall/logs/audit.jsonl
+2026-12-08T12:28:40.4026657Z 
+2026-12-08T12:28:40.4026918Z [134] firewall/agent firewall.http_access host=- method=- status=0 decision=NONE_NONE +0.51s
+2026-12-08T12:28:40.4027370Z   path=sandbox/firewall/logs/audit.jsonl
+2026-12-08T12:28:40.4027563Z 
+2026-12-08T12:28:40.4027876Z [135] firewall/agent firewall.event event=otel_span status={   "code": 2,   "message": "HTTP 502" } +0.303s
+2026-12-08T12:28:40.4028429Z   path=sandbox/firewall/logs/api-proxy-logs/otel.jsonl
+2026-12-08T12:28:40.4028814Z 
+2026-12-08T12:28:40.4029102Z [136] firewall/agent firewall.event event=otel_span status={   "code": 2,   "message": "HTTP 502" } +0s
+2026-12-08T12:28:40.4029639Z   path=sandbox/firewall/logs/api-proxy-logs/otel.jsonl
+2026-12-08T12:28:40.4029876Z 
+2026-12-08T12:28:40.4030164Z [137] firewall/agent firewall.event event=otel_span status={   "code": 2,   "message": "HTTP 502" } +0s
+2026-12-08T12:28:40.4030670Z   path=sandbox/firewall/logs/api-proxy-logs/otel.jsonl
+2026-12-08T12:28:40.4030913Z 
+2026-12-08T12:28:40.4031182Z [138] firewall/agent firewall.event event=otel_span status={   "code": 2,   "message": "HTTP 502" } +0s
+2026-12-08T12:28:40.4031683Z   path=sandbox/firewall/logs/api-proxy-logs/otel.jsonl
+2026-12-08T12:28:40.4031910Z 
+2026-12-08T12:28:40.4032171Z [139] firewall/agent firewall.http_access host=- method=- status=0 decision=NONE_NONE +1.73s
+2026-12-08T12:28:40.4032646Z   path=sandbox/firewall/logs/audit.jsonl
+2026-12-08T12:28:40.4032850Z 
+2026-12-08T12:28:40.4033225Z [140] firewall/agent firewall.http_access host=api.githubcopilot.com:443 method=CONNECT status=200 decision=TCP_TUNNEL +1.462s
+2026-12-08T12:28:40.4033804Z   path=sandbox/firewall/logs/audit.jsonl
+2026-12-08T12:28:40.4033994Z 
+2026-12-08T12:28:40.4034251Z [141] firewall/agent firewall.http_access host=- method=- status=0 decision=NONE_NONE +0.57s
+2026-12-08T12:28:40.4034709Z   path=sandbox/firewall/logs/audit.jsonl
+2026-12-08T12:28:40.4034898Z 
+2026-12-08T12:28:40.4035163Z [142] firewall/agent firewall.http_access host=- method=- status=0 decision=NONE_NONE +2.034s
+2026-12-08T12:28:40.4035625Z   path=sandbox/firewall/logs/audit.jsonl
+2026-12-08T12:28:40.4035818Z 
+2026-12-08T12:28:40.4036254Z [143] firewall/agent firewall.http_access host=- method=- status=0 decision=NONE_NONE +2.033s
+2026-12-08T12:28:40.4036747Z   path=sandbox/firewall/logs/audit.jsonl
+2026-12-08T12:28:40.4036953Z 
+2026-12-08T12:28:40.4037255Z [144] firewall/agent firewall.event event=otel_span status={   "code": 2,   "message": "HTTP 502" } +0.368s
+2026-12-08T12:28:40.4037815Z   path=sandbox/firewall/logs/api-proxy-logs/otel.jsonl
+2026-12-08T12:28:40.4038061Z 
+2026-12-08T12:28:40.4038329Z [145] firewall/agent firewall.http_access host=- method=- status=0 decision=NONE_NONE +1.666s
+2026-12-08T12:28:40.4038811Z   path=sandbox/firewall/logs/audit.jsonl
+2026-12-08T12:28:40.4039126Z 
+2026-12-08T12:28:40.4039500Z [146] firewall/agent firewall.http_access host=api.githubcopilot.com:443 method=CONNECT status=200 decision=TCP_TUNNEL +1.384s
+2026-12-08T12:28:40.4040105Z   path=sandbox/firewall/logs/audit.jsonl
+2026-12-08T12:28:40.4040304Z 
+2026-12-08T12:28:40.4040457Z [147] agent/agent assistant.turn_end turnId=0 +0.008s
+2026-12-08T12:28:40.4040986Z   path=sandbox/agent/logs/copilot-session-state/9a81ae18-2053-4d8f-840f-90abb6a159ce/events.jsonl
+2026-12-08T12:28:40.4041375Z 
+2026-12-08T12:28:40.4042155Z [148] agent/agent session.error errorType=query statusCode=502 message=Failed to get response from the AI model; retried 5 times (total retry wait time: 14.84 seconds) Last error: 502 Upstream request failed and no fallback model could be dispatched +0.002s
+2026-12-08T12:28:40.4043289Z   path=sandbox/agent/logs/copilot-session-state/9a81ae18-2053-4d8f-840f-90abb6a159ce/events.jsonl
+2026-12-08T12:28:40.4043662Z 
+2026-12-08T12:28:40.4043784Z [149] agent/agent session.result  +0s
+2026-12-08T12:28:40.4044444Z   path=sandbox/agent/logs/copilot-session-state/9a81ae18-2053-4d8f-840f-90abb6a159ce/events.jsonl sessionId=9a81ae18-2053-4d8f-840f-90abb6a159ce
+2026-12-08T12:28:40.4044980Z 
+2026-12-08T12:28:40.4045350Z [150] agent/agent session.shutdown shutdownType=routine premiumRequests=0 totalApiDurationMs=0 totalNanoAiu=0 +0.058s
+2026-12-08T12:28:40.4046247Z   path=sandbox/agent/logs/copilot-session-state/9a81ae18-2053-4d8f-840f-90abb6a159ce/events.jsonl
+2026-12-08T12:28:40.4046630Z 
+2026-12-08T12:28:40.4046784Z [151] agent/agent session.result durationMs=16824 +0s
+2026-12-08T12:28:40.4047447Z   path=sandbox/agent/logs/copilot-session-state/9a81ae18-2053-4d8f-840f-90abb6a159ce/events.jsonl sessionId=9a81ae18-2053-4d8f-840f-90abb6a159ce
+2026-12-08T12:28:40.4048094Z 
+2026-12-08T12:28:40.4048242Z [152] agent/agent session.result numTurns=1 +0s
+2026-12-08T12:28:40.4052672Z   path=sandbox/agent/logs/copilot-session-state/9a81ae18-2053-4d8f-840f-90abb6a159ce/events.jsonl sessionId=9a81ae18-2053-4d8f-840f-90abb6a159ce
+2026-12-08T12:28:40.4053272Z 
+2026-12-08T12:28:40.4053559Z [153] firewall/agent firewall.http_access host=- method=- status=0 decision=NONE_NONE +0.581s
+2026-12-08T12:28:40.4054064Z   path=sandbox/firewall/logs/audit.jsonl
+2026-12-08T12:28:40.4054276Z 
+2026-12-08T12:28:40.4054540Z [154] firewall/agent firewall.http_access host=- method=- status=0 decision=NONE_NONE +2.033s
+2026-12-08T12:28:40.4055004Z   path=sandbox/firewall/logs/audit.jsonl
+2026-12-08T12:28:40.4055193Z 
+2026-12-08T12:28:40.4055447Z [155] firewall/agent firewall.http_access host=- method=- status=0 decision=NONE_NONE +2.035s
+2026-12-08T12:28:40.4055907Z   path=sandbox/firewall/logs/audit.jsonl
+2026-12-08T12:28:40.4056282Z 
+2026-12-08T12:28:40.4056605Z [156] firewall/agent firewall.event event=otel_span status={   "code": 2,   "message": "HTTP 502" } +0.288s
+2026-12-08T12:28:40.4057164Z   path=sandbox/firewall/logs/api-proxy-logs/otel.jsonl
+2026-12-08T12:28:40.4057411Z 
+2026-12-08T12:28:40.4057673Z [157] firewall/agent firewall.http_access host=- method=- status=0 decision=NONE_NONE +1.748s
+2026-12-08T12:28:40.4058132Z   path=sandbox/firewall/logs/audit.jsonl
+2026-12-08T12:28:40.4058329Z 
+2026-12-08T12:28:40.4058571Z [158] firewall/agent firewall.http_access host=- method=- status=0 decision=NONE_NONE +2.036s
+2026-12-08T12:28:40.4059029Z   path=sandbox/firewall/logs/audit.jsonl
+2026-12-08T12:28:40.4059223Z 
+2026-12-08T12:28:40.4059468Z [159] firewall/agent firewall.http_access host=- method=- status=0 decision=NONE_NONE +2.034s
+2026-12-08T12:28:40.4059914Z   path=sandbox/firewall/logs/audit.jsonl
+2026-12-08T12:28:40.4060106Z 
+2026-12-08T12:28:40.4060357Z [160] firewall/agent firewall.http_access host=- method=- status=0 decision=NONE_NONE +2.033s
+2026-12-08T12:28:40.4060833Z   path=sandbox/firewall/logs/audit.jsonl
+2026-12-08T12:28:40.4061032Z 
+2026-12-08T12:28:40.4061284Z [161] firewall/agent firewall.http_access host=- method=- status=0 decision=NONE_NONE +2.034s
+2026-12-08T12:28:40.4061750Z   path=sandbox/firewall/logs/audit.jsonl
+2026-12-08T12:28:40.4062111Z 
+2026-12-08T12:28:40.4062371Z [162] firewall/agent firewall.http_access host=- method=- status=0 decision=NONE_NONE +2.033s
+2026-12-08T12:28:40.4062836Z   path=sandbox/firewall/logs/audit.jsonl
+2026-12-08T12:28:40.4063031Z 
+2026-12-08T12:28:40.4063282Z [163] firewall/agent firewall.http_access host=- method=- status=0 decision=NONE_NONE +2.034s
+2026-12-08T12:28:40.4063734Z   path=sandbox/firewall/logs/audit.jsonl
+2026-12-08T12:28:40.4063927Z 
+2026-12-08T12:28:40.4064136Z [164] harness/agent harness.attempt [extension payload omitted] +1.177s
+2026-12-08T12:28:40.4064544Z   path=agent/harness_retry.json
+2026-12-08T12:28:40.4064730Z 
+2026-12-08T12:28:40.4065387Z [165] agent/agent session.start model=copilot-completions/claude-sonnet-5.5 sessionId=be3257ae-84ec-4e0d-baa1-aefdab94e098 cwd=/home/runner/work/agentic-workflows-lab/agentic-workflows-lab +0.214s
+2026-12-08T12:28:40.4066791Z   path=sandbox/agent/logs/copilot-session-state/be3257ae-84ec-4e0d-baa1-aefdab94e098/events.jsonl sessionId=be3257ae-84ec-4e0d-baa1-aefdab94e098
+2026-12-08T12:28:40.4067370Z 
+2026-12-08T12:28:40.4068064Z [166] agent/agent session.init sourceEngine=copilot model=copilot-completions/claude-sonnet-5.5 sessionId=be3257ae-84ec-4e0d-baa1-aefdab94e098 cwd=/home/runner/work/agentic-workflows-lab/agentic-workflows-lab +0s
+2026-12-08T12:28:40.4069279Z   path=sandbox/agent/logs/copilot-session-state/be3257ae-84ec-4e0d-baa1-aefdab94e098/events.jsonl sessionId=be3257ae-84ec-4e0d-baa1-aefdab94e098
+2026-12-08T12:28:40.4069820Z 
+2026-12-08T12:28:40.4070023Z [168] agent/agent system.message [system instructions omitted] +0.204s
+2026-12-08T12:28:40.4070604Z   path=sandbox/agent/logs/copilot-session-state/be3257ae-84ec-4e0d-baa1-aefdab94e098/events.jsonl
+2026-12-08T12:28:40.4071105Z 
+2026-12-08T12:28:40.4071430Z [169] agent/agent assistant.turn_start turnId=0 interactionId=75eccbfa-302a-44ab-a3ff-94cb44b8feda +0.004s
+2026-12-08T12:28:40.4072117Z   path=sandbox/agent/logs/copilot-session-state/be3257ae-84ec-4e0d-baa1-aefdab94e098/events.jsonl
+2026-12-08T12:28:40.4072609Z 
+2026-12-08T12:28:40.4073000Z [170] firewall/agent firewall.http_access host=api.githubcopilot.com:443 method=CONNECT status=200 decision=TCP_TUNNEL +0.258s
+2026-12-08T12:28:40.4073595Z   path=sandbox/firewall/logs/audit.jsonl
+2026-12-08T12:28:40.4073808Z 
+2026-12-08T12:28:40.4074104Z [171] firewall/agent firewall.http_access host=- method=- status=0 decision=NONE_NONE +0.177s
+2026-12-08T12:28:40.4074586Z   path=sandbox/firewall/logs/audit.jsonl
+2026-12-08T12:28:40.4074784Z 
+2026-12-08T12:28:40.4075884Z [172] firewall/agent firewall.http_access host=api.githubcopilot.com:443 method=CONNECT status=200 decision=TCP_TUNNEL +0.495s
+2026-12-08T12:28:40.4098153Z   path=sandbox/firewall/logs/audit.jsonl
+2026-12-08T12:28:40.4098455Z 
+2026-12-08T12:28:40.4098865Z [173] firewall/agent firewall.http_access host=api.githubcopilot.com:443 method=CONNECT status=200 decision=TCP_TUNNEL +1.329s
+2026-12-08T12:28:40.4099489Z   path=sandbox/firewall/logs/audit.jsonl
+2026-12-08T12:28:40.4099708Z 
+2026-12-08T12:28:40.4099991Z [174] firewall/agent firewall.http_access host=- method=- status=0 decision=NONE_NONE +0.209s
+2026-12-08T12:28:40.4100471Z   path=sandbox/firewall/logs/audit.jsonl
+2026-12-08T12:28:40.4100673Z 
+2026-12-08T12:28:40.4100931Z [175] firewall/agent firewall.http_access host=- method=- status=0 decision=NONE_NONE +2.033s
+2026-12-08T12:28:40.4101382Z   path=sandbox/firewall/logs/audit.jsonl
+2026-12-08T12:28:40.4101570Z 
+2026-12-08T12:28:40.4101934Z [176] firewall/agent firewall.http_access host=api.githubcopilot.com:443 method=CONNECT status=200 decision=TCP_TUNNEL +0.052s
+2026-12-08T12:28:40.4102502Z   path=sandbox/firewall/logs/audit.jsonl
+2026-12-08T12:28:40.4102690Z 
+2026-12-08T12:28:40.4103007Z [177] firewall/agent firewall.event event=otel_span status={   "code": 2,   "message": "HTTP 502" } +0.709s
+2026-12-08T12:28:40.4103584Z   path=sandbox/firewall/logs/api-proxy-logs/otel.jsonl
+2026-12-08T12:28:40.4103837Z 
+2026-12-08T12:28:40.4104413Z [178] firewall/agent firewall.event event=otel_span status={   "code": 2,   "message": "HTTP 502" } +0s
+2026-12-08T12:28:40.4104979Z   path=sandbox/firewall/logs/api-proxy-logs/otel.jsonl
+2026-12-08T12:28:40.4105223Z 
+2026-12-08T12:28:40.4105513Z [179] firewall/agent firewall.event event=otel_span status={   "code": 2,   "message": "HTTP 502" } +0s
+2026-12-08T12:28:40.4106218Z   path=sandbox/firewall/logs/api-proxy-logs/otel.jsonl
+2026-12-08T12:28:40.4106472Z 
+2026-12-08T12:28:40.4106769Z [180] firewall/agent firewall.event event=otel_span status={   "code": 2,   "message": "HTTP 502" } +0s
+2026-12-08T12:28:40.4107292Z   path=sandbox/firewall/logs/api-proxy-logs/otel.jsonl
+2026-12-08T12:28:40.4107524Z 
+2026-12-08T12:28:40.4107802Z [181] firewall/agent firewall.http_access host=- method=- status=0 decision=NONE_NONE +1.271s
+2026-12-08T12:28:40.4108291Z   path=sandbox/firewall/logs/audit.jsonl
+2026-12-08T12:28:40.4108499Z 
+2026-12-08T12:28:40.4108871Z [182] firewall/agent firewall.http_access host=api.githubcopilot.com:443 method=CONNECT status=200 decision=TCP_TUNNEL +1.82s
+2026-12-08T12:28:40.4109464Z   path=sandbox/firewall/logs/audit.jsonl
+2026-12-08T12:28:40.4109664Z 
+2026-12-08T12:28:40.4109933Z [183] firewall/agent firewall.http_access host=- method=- status=0 decision=NONE_NONE +0.214s
+2026-12-08T12:28:40.4110412Z   path=sandbox/firewall/logs/audit.jsonl
+2026-12-08T12:28:40.4110615Z 
+2026-12-08T12:28:40.4110867Z [184] firewall/agent firewall.http_access host=- method=- status=0 decision=NONE_NONE +2.035s
+2026-12-08T12:28:40.4111321Z   path=sandbox/firewall/logs/audit.jsonl
+2026-12-08T12:28:40.4111507Z 
+2026-12-08T12:28:40.4111751Z [185] firewall/agent firewall.http_access host=- method=- status=0 decision=NONE_NONE +2.034s
+2026-12-08T12:28:40.4112351Z   path=sandbox/firewall/logs/audit.jsonl
+2026-12-08T12:28:40.4112540Z 
+2026-12-08T12:28:40.4112848Z [186] firewall/agent firewall.event event=otel_span status={   "code": 2,   "message": "HTTP 502" } +0.722s
+2026-12-08T12:28:40.4113403Z   path=sandbox/firewall/logs/api-proxy-logs/otel.jsonl
+2026-12-08T12:28:40.4113658Z 
+2026-12-08T12:28:40.4113922Z [187] firewall/agent firewall.http_access host=- method=- status=0 decision=NONE_NONE +1.312s
+2026-12-08T12:28:40.4114399Z   path=sandbox/firewall/logs/audit.jsonl
+2026-12-08T12:28:40.4114607Z 
+2026-12-08T12:28:40.4114862Z [188] firewall/agent firewall.http_access host=- method=- status=0 decision=NONE_NONE +2.034s
+2026-12-08T12:28:40.4119568Z   path=sandbox/firewall/logs/audit.jsonl
+2026-12-08T12:28:40.4119942Z 
+2026-12-08T12:28:40.4120356Z [189] firewall/agent firewall.http_access host=api.githubcopilot.com:443 method=CONNECT status=200 decision=TCP_TUNNEL +0.115s
+2026-12-08T12:28:40.4120986Z   path=sandbox/firewall/logs/audit.jsonl
+2026-12-08T12:28:40.4121260Z 
+2026-12-08T12:28:40.4121425Z [190] agent/agent assistant.turn_end turnId=0 +0.007s
+2026-12-08T12:28:40.4121986Z   path=sandbox/agent/logs/copilot-session-state/be3257ae-84ec-4e0d-baa1-aefdab94e098/events.jsonl
+2026-12-08T12:28:40.4122381Z 
+2026-12-08T12:28:40.4123173Z [191] agent/agent session.error errorType=query statusCode=502 message=Failed to get response from the AI model; retried 5 times (total retry wait time: 15.32 seconds) Last error: 502 Upstream request failed and no fallback model could be dispatched +0.002s
+2026-12-08T12:28:40.4124402Z   path=sandbox/agent/logs/copilot-session-state/be3257ae-84ec-4e0d-baa1-aefdab94e098/events.jsonl
+2026-12-08T12:28:40.4124792Z 
+2026-12-08T12:28:40.4124912Z [192] agent/agent session.result  +0s
+2026-12-08T12:28:40.4125613Z   path=sandbox/agent/logs/copilot-session-state/be3257ae-84ec-4e0d-baa1-aefdab94e098/events.jsonl sessionId=be3257ae-84ec-4e0d-baa1-aefdab94e098
+2026-12-08T12:28:40.4126377Z 
+2026-12-08T12:28:40.4126746Z [193] agent/agent session.shutdown shutdownType=routine premiumRequests=0 totalApiDurationMs=0 totalNanoAiu=0 +0.058s
+2026-12-08T12:28:40.4127501Z   path=sandbox/agent/logs/copilot-session-state/be3257ae-84ec-4e0d-baa1-aefdab94e098/events.jsonl
+2026-12-08T12:28:40.4127892Z 
+2026-12-08T12:28:40.4128666Z [194] agent/agent session.result durationMs=17103 +0s
+2026-12-08T12:28:40.4129398Z   path=sandbox/agent/logs/copilot-session-state/be3257ae-84ec-4e0d-baa1-aefdab94e098/events.jsonl sessionId=be3257ae-84ec-4e0d-baa1-aefdab94e098
+2026-12-08T12:28:40.4129961Z 
+2026-12-08T12:28:40.4130105Z [195] agent/agent session.result numTurns=1 +0s
+2026-12-08T12:28:40.4130780Z   path=sandbox/agent/logs/copilot-session-state/be3257ae-84ec-4e0d-baa1-aefdab94e098/events.jsonl sessionId=be3257ae-84ec-4e0d-baa1-aefdab94e098
+2026-12-08T12:28:40.4131404Z 
+2026-12-08T12:28:40.4131728Z [196] firewall/agent firewall.event event=otel_span status={   "code": 2,   "message": "HTTP 502" } +0.799s
+2026-12-08T12:28:40.4132290Z   path=sandbox/firewall/logs/api-proxy-logs/otel.jsonl
+2026-12-08T12:28:40.4135259Z 
+2026-12-08T12:28:40.4139476Z [197] github_api/workflow github_api.rate_limit source=rate_limit_api operation=agent_end resource=core remaining=4991 limit=5000 +2.299s
+2026-12-08T12:28:40.4140886Z   path=github_rate_limits.jsonl
+2026-12-08T12:28:40.4141113Z 
+2026-12-08T12:28:40.4141512Z [198] github_api/workflow github_api.rate_limit source=rate_limit_api operation=agent_end resource=search remaining=30 limit=30 +0s
+2026-12-08T12:28:40.4142124Z   path=github_rate_limits.jsonl
+2026-12-08T12:28:40.4142300Z 
+2026-12-08T12:28:40.4142721Z [199] github_api/workflow github_api.rate_limit source=rate_limit_api operation=agent_end resource=graphql remaining=5000 limit=5000 +0s
+2026-12-08T12:28:40.4143421Z   path=github_rate_limits.jsonl
+2026-12-08T12:28:40.4143595Z 
+2026-12-08T12:28:40.4144034Z [200] github_api/workflow github_api.rate_limit source=rate_limit_api operation=agent_end resource=integration_manifest remaining=5000 limit=5000 +0s
+2026-12-08T12:28:40.4144694Z   path=github_rate_limits.jsonl
+2026-12-08T12:28:40.4145205Z 
+2026-12-08T12:28:40.4145627Z [201] github_api/workflow github_api.rate_limit source=rate_limit_api operation=agent_end resource=source_import remaining=100 limit=100 +0s
+2026-12-08T12:28:40.4146484Z   path=github_rate_limits.jsonl
+2026-12-08T12:28:40.4146683Z 
+2026-12-08T12:28:40.4147124Z [202] github_api/workflow github_api.rate_limit source=rate_limit_api operation=agent_end resource=code_scanning_autofix remaining=10 limit=10 +0s
+2026-12-08T12:28:40.4147760Z   path=github_rate_limits.jsonl
+2026-12-08T12:28:40.4147934Z 
+2026-12-08T12:28:40.4148410Z [203] github_api/workflow github_api.rate_limit source=rate_limit_api operation=agent_end resource=actions_runner_registration remaining=10000 limit=10000 +0s
+2026-12-08T12:28:40.4149068Z   path=github_rate_limits.jsonl
+2026-12-08T12:28:40.4149246Z 
+2026-12-08T12:28:40.4149643Z [204] github_api/workflow github_api.rate_limit source=rate_limit_api operation=agent_end resource=scim remaining=15000 limit=15000 +0s
+2026-12-08T12:28:40.4150245Z   path=github_rate_limits.jsonl
+2026-12-08T12:28:40.4150421Z 
+2026-12-08T12:28:40.4150861Z [205] github_api/workflow github_api.rate_limit source=rate_limit_api operation=agent_end resource=dependency_snapshots remaining=100 limit=100 +0s
+2026-12-08T12:28:40.4151499Z   path=github_rate_limits.jsonl
+2026-12-08T12:28:40.4151669Z 
+2026-12-08T12:28:40.4152082Z [206] github_api/workflow github_api.rate_limit source=rate_limit_api operation=agent_end resource=dependency_sbom remaining=100 limit=100 +0s
+2026-12-08T12:28:40.4152693Z   path=github_rate_limits.jsonl
+2026-12-08T12:28:40.4152861Z 
+2026-12-08T12:28:40.4153253Z [207] github_api/workflow github_api.rate_limit source=rate_limit_api operation=agent_end resource=audit_log remaining=1750 limit=1750 +0s
+2026-12-08T12:28:40.4153847Z   path=github_rate_limits.jsonl
+2026-12-08T12:28:40.4154032Z 
+2026-12-08T12:28:40.4154460Z [208] github_api/workflow github_api.rate_limit source=rate_limit_api operation=agent_end resource=audit_log_streaming remaining=15 limit=15 +0s
+2026-12-08T12:28:40.4155091Z   path=github_rate_limits.jsonl
+2026-12-08T12:28:40.4155275Z 
+2026-12-08T12:28:40.4155677Z [209] github_api/workflow github_api.rate_limit source=rate_limit_api operation=agent_end resource=code_search remaining=10 limit=10 +0s
+2026-12-08T12:28:40.4156585Z   path=github_rate_limits.jsonl
+2026-12-08T12:28:40.4156756Z 
+2026-12-08T12:28:40.4157199Z [210] github_api/workflow github_api.rate_limit source=rate_limit_api operation=agent_end resource=copilot_usage_records remaining=1750 limit=1750 +0s
+2026-12-08T12:28:40.4157825Z   path=github_rate_limits.jsonl
+2026-12-08T12:28:40.4157993Z 
+2026-12-08T12:28:40.4158460Z [211] github_api/workflow github_api.rate_limit source=rate_limit_api operation=agent_end resource=enterprise_token_inventory remaining=1750 limit=1750 +0s
+2026-12-08T12:28:40.4159120Z   path=github_rate_limits.jsonl
+2026-12-08T12:28:40.4159285Z 
+2026-12-08T12:28:40.4159579Z [212] firewall/detection firewall.http_access host=- method=- status=0 decision=NONE_NONE +74.091s
+2026-12-08T12:28:40.4160150Z   path=threat-detection/sandbox/firewall/logs/audit.jsonl
+2026-12-08T12:28:40.4160408Z 
+2026-12-08T12:28:40.4160780Z [213] firewall/detection firewall.http_access host=api.github.com:443 method=CONNECT status=200 decision=TCP_TUNNEL +1.635s
+2026-12-08T12:28:40.4161393Z   path=threat-detection/sandbox/firewall/logs/audit.jsonl
+2026-12-08T12:28:40.4161632Z 
+2026-12-08T12:28:40.4161905Z [214] firewall/detection firewall.http_access host=- method=- status=0 decision=NONE_NONE +0.395s
+2026-12-08T12:28:40.4162422Z   path=threat-detection/sandbox/firewall/logs/audit.jsonl
+2026-12-08T12:28:40.4162660Z 
+2026-12-08T12:28:40.4163043Z [215] firewall/detection firewall.http_access host=api.githubcopilot.com:443 method=CONNECT status=200 decision=TCP_TUNNEL +0.001s
+2026-12-08T12:28:40.4163674Z   path=threat-detection/sandbox/firewall/logs/audit.jsonl
+2026-12-08T12:28:40.4163907Z 
+2026-12-08T12:28:40.4164278Z [216] firewall/detection firewall.http_access host=api.githubcopilot.com:443 method=CONNECT status=200 decision=TCP_TUNNEL +0.075s
+2026-12-08T12:28:40.4165038Z   path=threat-detection/sandbox/firewall/logs/audit.jsonl
+2026-12-08T12:28:40.4165273Z 
+2026-12-08T12:28:40.4165545Z [217] firewall/detection firewall.http_access host=- method=- status=0 decision=NONE_NONE +1.953s
+2026-12-08T12:28:40.4166229Z   path=threat-detection/sandbox/firewall/logs/audit.jsonl
+2026-12-08T12:28:40.4166471Z 
+2026-12-08T12:28:40.4166740Z [218] firewall/detection firewall.http_access host=- method=- status=0 decision=NONE_NONE +2.029s
+2026-12-08T12:28:40.4167247Z   path=threat-detection/sandbox/firewall/logs/audit.jsonl
+2026-12-08T12:28:40.4167482Z 
+2026-12-08T12:28:40.4167748Z [219] firewall/detection firewall.http_access host=- method=- status=0 decision=NONE_NONE +2.027s
+2026-12-08T12:28:40.4168252Z   path=threat-detection/sandbox/firewall/logs/audit.jsonl
+2026-12-08T12:28:40.4168485Z 
+2026-12-08T12:28:40.4168744Z [220] firewall/detection firewall.http_access host=- method=- status=0 decision=NONE_NONE +2.028s
+2026-12-08T12:28:40.4169253Z   path=threat-detection/sandbox/firewall/logs/audit.jsonl
+2026-12-08T12:28:40.4169502Z 
+2026-12-08T12:28:40.4169784Z [221] firewall/detection firewall.http_access host=- method=- status=0 decision=NONE_NONE +2.03s
+2026-12-08T12:28:40.4170327Z   path=threat-detection/sandbox/firewall/logs/audit.jsonl
+2026-12-08T12:28:40.4170571Z 
+2026-12-08T12:28:40.4170852Z [222] firewall/detection firewall.http_access host=- method=- status=0 decision=NONE_NONE +2.028s
+2026-12-08T12:28:40.4171371Z   path=threat-detection/sandbox/firewall/logs/audit.jsonl
+2026-12-08T12:28:40.4171607Z 
+2026-12-08T12:28:40.4171873Z [223] firewall/detection firewall.http_access host=- method=- status=0 decision=NONE_NONE +2.029s
+2026-12-08T12:28:40.4172378Z   path=threat-detection/sandbox/firewall/logs/audit.jsonl
+2026-12-08T12:28:40.4172610Z 
+2026-12-08T12:28:40.4172829Z [224] harness/detection harness.retry [extension payload omitted] [untimed]
+2026-12-08T12:28:40.4173299Z   path=threat-detection/detection_harness_retry.json
+2026-12-08T12:28:40.4173541Z 
+2026-12-08T12:28:40.4173754Z [225] harness/detection harness.attempt [extension payload omitted] +0.726s
+2026-12-08T12:28:40.4174200Z   path=threat-detection/detection_harness_retry.json
+2026-12-08T12:28:40.4174559Z 
+2026-12-08T12:28:40.4174830Z [226] firewall/detection firewall.http_access host=- method=- status=0 decision=NONE_NONE +1.301s
+2026-12-08T12:28:40.4176813Z   path=threat-detection/sandbox/firewall/logs/audit.jsonl
+2026-12-08T12:28:40.4177077Z 
+2026-12-08T12:28:40.4177471Z [227] firewall/detection firewall.http_access host=api.githubcopilot.com:443 method=CONNECT status=200 decision=TCP_TUNNEL +0.409s
+2026-12-08T12:28:40.4179137Z   path=threat-detection/sandbox/firewall/logs/audit.jsonl
+2026-12-08T12:28:40.4179488Z 
+2026-12-08T12:28:40.4179875Z [228] firewall/detection firewall.http_access host=api.githubcopilot.com:443 method=CONNECT status=200 decision=TCP_TUNNEL +1.048s
+2026-12-08T12:28:40.4180516Z   path=threat-detection/sandbox/firewall/logs/audit.jsonl
+2026-12-08T12:28:40.4180770Z 
+2026-12-08T12:28:40.4181053Z [229] firewall/detection firewall.http_access host=- method=- status=0 decision=NONE_NONE +0.571s
+2026-12-08T12:28:40.4181576Z   path=threat-detection/sandbox/firewall/logs/audit.jsonl
+2026-12-08T12:28:40.4181904Z 
+2026-12-08T12:28:40.4182283Z [230] firewall/detection firewall.http_access host=api.githubcopilot.com:443 method=CONNECT status=200 decision=TCP_TUNNEL +0.777s
+2026-12-08T12:28:40.4182906Z   path=threat-detection/sandbox/firewall/logs/audit.jsonl
+2026-12-08T12:28:40.4183138Z 
+2026-12-08T12:28:40.4183400Z [231] firewall/detection firewall.http_access host=- method=- status=0 decision=NONE_NONE +1.251s
+2026-12-08T12:28:40.4183906Z   path=threat-detection/sandbox/firewall/logs/audit.jsonl
+2026-12-08T12:28:40.4184141Z 
+2026-12-08T12:28:40.4184467Z [232] firewall/detection firewall.event event=otel_span status={   "code": 2,   "message": "HTTP 502" } +1.362s
+2026-12-08T12:28:40.4185094Z   path=threat-detection/sandbox/firewall/logs/api-proxy-logs/otel.jsonl
+2026-12-08T12:28:40.4185620Z 
+2026-12-08T12:28:40.4185925Z [233] firewall/detection firewall.event event=otel_span status={   "code": 2,   "message": "HTTP 502" } +0s
+2026-12-08T12:28:40.4186709Z   path=threat-detection/sandbox/firewall/logs/api-proxy-logs/otel.jsonl
+2026-12-08T12:28:40.4187018Z 
+2026-12-08T12:28:40.4187321Z [234] firewall/detection firewall.event event=otel_span status={   "code": 2,   "message": "HTTP 502" } +0s
+2026-12-08T12:28:40.4187906Z   path=threat-detection/sandbox/firewall/logs/api-proxy-logs/otel.jsonl
+2026-12-08T12:28:40.4188204Z 
+2026-12-08T12:28:40.4188595Z [235] firewall/detection firewall.http_access host=api.githubcopilot.com:443 method=CONNECT status=200 decision=TCP_TUNNEL +0.223s
+2026-12-08T12:28:40.4189235Z   path=threat-detection/sandbox/firewall/logs/audit.jsonl
+2026-12-08T12:28:40.4189499Z 
+2026-12-08T12:28:40.4189785Z [236] firewall/detection firewall.http_access host=- method=- status=0 decision=NONE_NONE +0.443s
+2026-12-08T12:28:40.4190320Z   path=threat-detection/sandbox/firewall/logs/audit.jsonl
+2026-12-08T12:28:40.4190564Z 
+2026-12-08T12:28:40.4190830Z [237] firewall/detection firewall.http_access host=- method=- status=0 decision=NONE_NONE +2.027s
+2026-12-08T12:28:40.4191336Z   path=threat-detection/sandbox/firewall/logs/audit.jsonl
+2026-12-08T12:28:40.4191568Z 
+2026-12-08T12:28:40.4191835Z [238] firewall/detection firewall.http_access host=- method=- status=0 decision=NONE_NONE +2.028s
+2026-12-08T12:28:40.4192337Z   path=threat-detection/sandbox/firewall/logs/audit.jsonl
+2026-12-08T12:28:40.4192570Z 
+2026-12-08T12:28:40.4192954Z [239] firewall/detection firewall.http_access host=api.githubcopilot.com:443 method=CONNECT status=200 decision=TCP_TUNNEL +0.468s
+2026-12-08T12:28:40.4193574Z   path=threat-detection/sandbox/firewall/logs/audit.jsonl
+2026-12-08T12:28:40.4193804Z 
+2026-12-08T12:28:40.4194121Z [240] firewall/detection firewall.event event=otel_span status={   "code": 2,   "message": "HTTP 502" } +0.038s
+2026-12-08T12:28:40.4194739Z   path=threat-detection/sandbox/firewall/logs/api-proxy-logs/otel.jsonl
+2026-12-08T12:28:40.4195037Z 
+2026-12-08T12:28:40.4195335Z [241] firewall/detection firewall.event event=otel_span status={   "code": 2,   "message": "HTTP 502" } +0s
+2026-12-08T12:28:40.4196375Z   path=threat-detection/sandbox/firewall/logs/api-proxy-logs/otel.jsonl
+2026-12-08T12:28:40.4196710Z 
+2026-12-08T12:28:40.4197016Z [242] firewall/detection firewall.http_access host=- method=- status=0 decision=NONE_NONE +1.522s
+2026-12-08T12:28:40.4197579Z   path=threat-detection/sandbox/firewall/logs/audit.jsonl
+2026-12-08T12:28:40.4197833Z 
+2026-12-08T12:28:40.4198107Z [243] firewall/detection firewall.http_access host=- method=- status=0 decision=NONE_NONE +2.029s
+2026-12-08T12:28:40.4198629Z   path=threat-detection/sandbox/firewall/logs/audit.jsonl
+2026-12-08T12:28:40.4198865Z 
+2026-12-08T12:28:40.4199134Z [244] firewall/detection firewall.http_access host=- method=- status=0 decision=NONE_NONE +2.028s
+2026-12-08T12:28:40.4200762Z   path=threat-detection/sandbox/firewall/logs/audit.jsonl
+2026-12-08T12:28:40.4201016Z 
+2026-12-08T12:28:40.4201298Z [245] firewall/detection firewall.http_access host=- method=- status=0 decision=NONE_NONE +2.028s
+2026-12-08T12:28:40.4201818Z   path=threat-detection/sandbox/firewall/logs/audit.jsonl
+2026-12-08T12:28:40.4202067Z 
+2026-12-08T12:28:40.4202517Z [246] firewall/detection firewall.http_access host=api.githubcopilot.com:443 method=CONNECT status=200 decision=TCP_TUNNEL +0.167s
+2026-12-08T12:28:40.4203689Z   path=threat-detection/sandbox/firewall/logs/audit.jsonl
+2026-12-08T12:28:40.4203936Z 
+2026-12-08T12:28:40.4204267Z [247] firewall/detection firewall.event event=otel_span status={   "code": 2,   "message": "HTTP 502" } +0.656s
+2026-12-08T12:28:40.4205266Z   path=threat-detection/sandbox/firewall/logs/api-proxy-logs/otel.jsonl
+2026-12-08T12:28:40.4205577Z 
+2026-12-08T12:28:40.4205961Z [248] safe_output/safe_outputs safe_output.outcome type=report_incomplete messageIndex=0 status=success staged=false +25.162s
+2026-12-08T12:28:40.4207218Z   path=safe-output-outcomes.jsonl
+2026-12-08T12:28:40.4207423Z 
+2026-12-08T12:28:40.4207931Z [249] github_api/workflow github_api.rate_limit source=response_headers operation=search.issuesAndPullRequests resource=search remaining=29 limit=30 +25.355s
+2026-12-08T12:28:40.4208637Z   path=github_rate_limits.jsonl
+2026-12-08T12:28:40.4208892Z 
+2026-12-08T12:28:40.4209356Z [250] github_api/workflow github_api.rate_limit source=response_headers operation=issues.createComment resource=core remaining=4985 limit=5000 +0.906s
+2026-12-08T12:28:40.4210023Z   path=github_rate_limits.jsonl
+2026-12-08T12:28:40.4210208Z 
+2026-12-08T12:28:40.4210705Z [251] github_api/workflow github_api.rate_limit source=response_headers operation=actions.listJobsForWorkflowRun resource=core remaining=4984 limit=5000 +1.321s
+2026-12-08T12:28:40.4211386Z   path=github_rate_limits.jsonl
+2026-12-08T12:28:40.4211562Z 
+2026-12-08T12:28:40.4212046Z [252] github_api/workflow github_api.rate_limit source=response_headers operation=search.issuesAndPullRequests resource=search remaining=28 limit=30 +1.888s
+2026-12-08T12:28:40.4212728Z   path=github_rate_limits.jsonl
+2026-12-08T12:28:40.4212894Z 
+2026-12-08T12:28:40.4213365Z [253] github_api/workflow github_api.rate_limit source=response_headers operation=search.issuesAndPullRequests resource=search remaining=27 limit=30 +0.347s
+2026-12-08T12:28:40.4214030Z   path=github_rate_limits.jsonl
+2026-12-08T12:28:40.4214192Z 
+2026-12-08T12:28:40.4214641Z [254] github_api/workflow github_api.rate_limit source=response_headers operation=issues.createComment resource=core remaining=4983 limit=5000 +0.626s
+2026-12-08T12:28:40.4215280Z   path=github_rate_limits.jsonl
+2026-12-08T12:28:40.4215447Z 
+2026-12-08T12:28:40.4215907Z [255] github_api/workflow github_api.rate_limit source=response_headers operation=search.issuesAndPullRequests resource=search remaining=26 limit=30 +0.297s
+2026-12-08T12:28:40.4216780Z   path=github_rate_limits.jsonl
+2026-12-08T12:28:40.4216973Z 
+2026-12-08T12:28:40.4217418Z [256] github_api/workflow github_api.rate_limit source=response_headers operation=rateLimit.get resource=core remaining=4983 limit=5000 +0.614s
+2026-12-08T12:28:40.4218048Z   path=github_rate_limits.jsonl
+2026-12-08T12:28:40.4218213Z 
+2026-12-08T12:28:40.4218789Z [257] github_api/workflow github_api.rate_limit source=rate_limit_api operation=report_failed_jobs_before resource=core remaining=4983 limit=5000 +0.001s
+2026-12-08T12:28:40.4219437Z   path=github_rate_limits.jsonl
+2026-12-08T12:28:40.4219604Z 
+2026-12-08T12:28:40.4220041Z [258] github_api/workflow github_api.rate_limit source=rate_limit_api operation=report_failed_jobs_before resource=search remaining=26 limit=30 +0s
+2026-12-08T12:28:40.4220692Z   path=github_rate_limits.jsonl
+2026-12-08T12:28:40.4231566Z 
+2026-12-08T12:28:40.4232101Z [259] github_api/workflow github_api.rate_limit source=rate_limit_api operation=report_failed_jobs_before resource=graphql remaining=5000 limit=5000 +0s
+2026-12-08T12:28:40.4232795Z   path=github_rate_limits.jsonl
+2026-12-08T12:28:40.4232999Z 
+2026-12-08T12:28:40.4233508Z [260] github_api/workflow github_api.rate_limit source=rate_limit_api operation=report_failed_jobs_before resource=integration_manifest remaining=5000 limit=5000 +0s
+2026-12-08T12:28:40.4234200Z   path=github_rate_limits.jsonl
+2026-12-08T12:28:40.4234371Z 
+2026-12-08T12:28:40.4234835Z [261] github_api/workflow github_api.rate_limit source=rate_limit_api operation=report_failed_jobs_before resource=source_import remaining=100 limit=100 +0s
+2026-12-08T12:28:40.4235486Z   path=github_rate_limits.jsonl
+2026-12-08T12:28:40.4235668Z 
+2026-12-08T12:28:40.4236416Z [262] github_api/workflow github_api.rate_limit source=rate_limit_api operation=report_failed_jobs_before resource=code_scanning_autofix remaining=10 limit=10 +0s
+2026-12-08T12:28:40.4237116Z   path=github_rate_limits.jsonl
+2026-12-08T12:28:40.4237293Z 
+2026-12-08T12:28:40.4237817Z [263] github_api/workflow github_api.rate_limit source=rate_limit_api operation=report_failed_jobs_before resource=actions_runner_registration remaining=10000 limit=10000 +0s
+2026-12-08T12:28:40.4238728Z   path=github_rate_limits.jsonl
+2026-12-08T12:28:40.4238900Z 
+2026-12-08T12:28:40.4239344Z [264] github_api/workflow github_api.rate_limit source=rate_limit_api operation=report_failed_jobs_before resource=scim remaining=15000 limit=15000 +0s
+2026-12-08T12:28:40.4239988Z   path=github_rate_limits.jsonl
+2026-12-08T12:28:40.4240156Z 
+2026-12-08T12:28:40.4240651Z [265] github_api/workflow github_api.rate_limit source=rate_limit_api operation=report_failed_jobs_before resource=dependency_snapshots remaining=100 limit=100 +0s
+2026-12-08T12:28:40.4241334Z   path=github_rate_limits.jsonl
+2026-12-08T12:28:40.4241512Z 
+2026-12-08T12:28:40.4241996Z [266] github_api/workflow github_api.rate_limit source=rate_limit_api operation=report_failed_jobs_before resource=dependency_sbom remaining=100 limit=100 +0s
+2026-12-08T12:28:40.4242674Z   path=github_rate_limits.jsonl
+2026-12-08T12:28:40.4242850Z 
+2026-12-08T12:28:40.4243313Z [267] github_api/workflow github_api.rate_limit source=rate_limit_api operation=report_failed_jobs_before resource=audit_log remaining=1750 limit=1750 +0s
+2026-12-08T12:28:40.4243967Z   path=github_rate_limits.jsonl
+2026-12-08T12:28:40.4244145Z 
+2026-12-08T12:28:40.4244627Z [268] github_api/workflow github_api.rate_limit source=rate_limit_api operation=report_failed_jobs_before resource=audit_log_streaming remaining=15 limit=15 +0s
+2026-12-08T12:28:40.4245321Z   path=github_rate_limits.jsonl
+2026-12-08T12:28:40.4245505Z 
+2026-12-08T12:28:40.4245971Z [269] github_api/workflow github_api.rate_limit source=rate_limit_api operation=report_failed_jobs_before resource=code_search remaining=10 limit=10 +0s
+2026-12-08T12:28:40.4246817Z   path=github_rate_limits.jsonl
+2026-12-08T12:28:40.4246992Z 
+2026-12-08T12:28:40.4247484Z [270] github_api/workflow github_api.rate_limit source=rate_limit_api operation=report_failed_jobs_before resource=copilot_usage_records remaining=1750 limit=1750 +0s
+2026-12-08T12:28:40.4248187Z   path=github_rate_limits.jsonl
+2026-12-08T12:28:40.4248355Z 
+2026-12-08T12:28:40.4248868Z [271] github_api/workflow github_api.rate_limit source=rate_limit_api operation=report_failed_jobs_before resource=enterprise_token_inventory remaining=1750 limit=1750 +0s
+2026-12-08T12:28:40.4249697Z   path=github_rate_limits.jsonl
+2026-12-08T12:28:40.4249871Z 
+2026-12-08T12:28:40.4250331Z [272] github_api/workflow github_api.rate_limit source=response_headers operation=rateLimit.get resource=core remaining=4983 limit=5000 +0.261s
+2026-12-08T12:28:40.4250982Z   path=github_rate_limits.jsonl
+2026-12-08T12:28:40.4251150Z 
+2026-12-08T12:28:40.4251585Z [273] github_api/workflow github_api.rate_limit source=rate_limit_api operation=report_failed_jobs_after resource=core remaining=4983 limit=5000 +0s
+2026-12-08T12:28:40.4252226Z   path=github_rate_limits.jsonl
+2026-12-08T12:28:40.4252392Z 
+2026-12-08T12:28:40.4252819Z [274] github_api/workflow github_api.rate_limit source=rate_limit_api operation=report_failed_jobs_after resource=search remaining=26 limit=30 +0s
+2026-12-08T12:28:40.4253443Z   path=github_rate_limits.jsonl
+2026-12-08T12:28:40.4253607Z 
+2026-12-08T12:28:40.4254051Z [275] github_api/workflow github_api.rate_limit source=rate_limit_api operation=report_failed_jobs_after resource=graphql remaining=5000 limit=5000 +0s
+2026-12-08T12:28:40.4254686Z   path=github_rate_limits.jsonl
+2026-12-08T12:28:40.4254853Z 
+2026-12-08T12:28:40.4255333Z [276] github_api/workflow github_api.rate_limit source=rate_limit_api operation=report_failed_jobs_after resource=integration_manifest remaining=5000 limit=5000 +0s
+2026-12-08T12:28:40.4256005Z   path=github_rate_limits.jsonl
+2026-12-08T12:28:40.4256360Z 
+2026-12-08T12:28:40.4256819Z [277] github_api/workflow github_api.rate_limit source=rate_limit_api operation=report_failed_jobs_after resource=source_import remaining=100 limit=100 +0s
+2026-12-08T12:28:40.4257472Z   path=github_rate_limits.jsonl
+2026-12-08T12:28:40.4257644Z 
+2026-12-08T12:28:40.4258121Z [278] github_api/workflow github_api.rate_limit source=rate_limit_api operation=report_failed_jobs_after resource=code_scanning_autofix remaining=10 limit=10 +0s
+2026-12-08T12:28:40.4258904Z   path=github_rate_limits.jsonl
+2026-12-08T12:28:40.4259072Z 
+2026-12-08T12:28:40.4259585Z [279] github_api/workflow github_api.rate_limit source=rate_limit_api operation=report_failed_jobs_after resource=actions_runner_registration remaining=10000 limit=10000 +0s
+2026-12-08T12:28:40.4260300Z   path=github_rate_limits.jsonl
+2026-12-08T12:28:40.4260468Z 
+2026-12-08T12:28:40.4261307Z [280] github_api/workflow github_api.rate_limit source=rate_limit_api operation=report_failed_jobs_after resource=scim remaining=15000 limit=15000 +0s
+2026-12-08T12:28:40.4261938Z   path=github_rate_limits.jsonl
+2026-12-08T12:28:40.4262113Z 
+2026-12-08T12:28:40.4262592Z [281] github_api/workflow github_api.rate_limit source=rate_limit_api operation=report_failed_jobs_after resource=dependency_snapshots remaining=100 limit=100 +0s
+2026-12-08T12:28:40.4263264Z   path=github_rate_limits.jsonl
+2026-12-08T12:28:40.4263437Z 
+2026-12-08T12:28:40.4263897Z [282] github_api/workflow github_api.rate_limit source=rate_limit_api operation=report_failed_jobs_after resource=dependency_sbom remaining=100 limit=100 +0s
+2026-12-08T12:28:40.4264903Z   path=github_rate_limits.jsonl
+2026-12-08T12:28:40.4265084Z 
+2026-12-08T12:28:40.4265542Z [283] github_api/workflow github_api.rate_limit source=rate_limit_api operation=report_failed_jobs_after resource=audit_log remaining=1750 limit=1750 +0s
+2026-12-08T12:28:40.4266351Z   path=github_rate_limits.jsonl
+2026-12-08T12:28:40.4266529Z 
+2026-12-08T12:28:40.4267007Z [284] github_api/workflow github_api.rate_limit source=rate_limit_api operation=report_failed_jobs_after resource=audit_log_streaming remaining=15 limit=15 +0s
+2026-12-08T12:28:40.4267663Z   path=github_rate_limits.jsonl
+2026-12-08T12:28:40.4267827Z 
+2026-12-08T12:28:40.4268279Z [285] github_api/workflow github_api.rate_limit source=rate_limit_api operation=report_failed_jobs_after resource=code_search remaining=10 limit=10 +0s
+2026-12-08T12:28:40.4268914Z   path=github_rate_limits.jsonl
+2026-12-08T12:28:40.4269497Z 
+2026-12-08T12:28:40.4269993Z [286] github_api/workflow github_api.rate_limit source=rate_limit_api operation=report_failed_jobs_after resource=copilot_usage_records remaining=1750 limit=1750 +0s
+2026-12-08T12:28:40.4271102Z   path=github_rate_limits.jsonl
+2026-12-08T12:28:40.4272362Z 
+2026-12-08T12:28:40.4273425Z [287] github_api/workflow github_api.rate_limit source=rate_limit_api operation=report_failed_jobs_after resource=enterprise_token_inventory remaining=1750 limit=1750 +0s
+2026-12-08T12:28:40.4274902Z   path=github_rate_limits.jsonl
+2026-12-08T12:28:40.4275087Z 
+2026-12-08T12:28:40.4275709Z [288] github_api/workflow github_api.rate_limit source=response_headers operation=actions.listJobsForWorkflowRunAttempt resource=core remaining=4982 limit=5000 +4.414s
+2026-12-08T12:28:40.4276633Z   path=github_rate_limits.jsonl
+2026-12-08T12:28:40.4276808Z 
+2026-12-08T12:28:40.4277013Z [289] skill/activation skill.inventory installed skills=1 [untimed]
+2026-12-08T12:28:40.4277400Z   path=skill_inventory.json
+2026-12-08T12:28:40.4277572Z 
+2026-12-08T12:28:40.4304763Z [292] firewall/agent model.inventory endpoints=[   {     "provider": "openai",     "configured": false   },   {     "provider": "anthropic",     "configured": false   },   {     "provider": "copilot",     "configured": true,     "models": [       "claude-fable-5",       "claude-fable-5.1",       "claude-fable-5.2",       "claude-haiku-4.5",       "claude-haiku-5.5",       "claude-opus-5",       "claude-opus-5.5",       "claude-sonnet-5",       "claude-sonnet-5.5",       "copilot-search-a",       "copilot-search-b",       "gpt-3.5-turbo",       "gpt-3.5-turbo-0613",       "gpt-4",       "gpt-4-0613",       "gpt-4-o-preview",       "gpt-4.1",       "gpt-4.1-2025-04-14",       "gpt-41-copilot",       "gpt-4o",       "gpt-4o-2024-05-13",       "gpt-4o-2024-08-06",       "gpt-4o-2024-11-20",       "gpt-4o-mini",       "gpt-4o-mini-2024-07-18",       "gpt-5.6-luna",       "gpt-5.6-luna-free-auto",       "gpt-5.6-luna-utility",       "gpt-5.6-sol",       "gpt-6-astra",       "gpt-6-luna",       "gpt-6-luna-decisions",       "gpt-6-sol",       "gpt-6.1-sol",       "kimi-k3",       "mai-code-1.1-flash",       "mai-code-2",       "mai-code-2-flash",       "microsoft-decision-1-1",       "text-embedding-3-small",       "text-embedding-3-small-inference",       "text-embedding-ada-002"     ],     "routingModels": [       {         "modelId": "claude-fable-5",         "supportedEndpoints": [           "/v1/messages",           "/chat/completions"         ],         "supportedReasoningEfforts": [           "low",           "medium",           "high",           "xhigh",           "max"         ],         "contextWindowTokens": 1000000       },       {         "modelId": "claude-fable-5.1",         "supportedEndpoints": [           "/v1/messages",           "/chat/completions"         ],         "supportedReasoningEfforts": [           "low",           "medium",           "high",           "xhigh",           "max"         ],         "contextWindowTokens": 1000000       },       {         "modelId": "claude-fable-5.2",         "supportedEndpoints": [           "/v1/messages",           "/chat/completions"         ],         "supportedReasoningEfforts": [           "low",           "medium",           "high",           "xhigh",           "max"         ],         "contextWindowTokens": 1000000       },       {         "modelId": "claude-haiku-4.5",         "supportedEndpoints": [           "/chat/completions",           "/v1/messages"         ],         "supportedReasoningEfforts": [],         "contextWindowTokens": 144000       },       {         "modelId": "claude-haiku-5.5",         "supportedEndpoints": [           "/v1/messages",           "/chat/completions"         ],         "supportedReasoningEfforts": [           "low",           "medium",           "high",           "xhigh",           "max"         ],         "contextWindowTokens": 1000000       },       {         "modelId": "claude-opus-5",         "supportedEndpoints": [           "/v1/messages",           "/chat/completions"         ],         "supportedReasoningEfforts": [           "low",           "medium",           "high",           "xhigh",           "max"         ],         "contextWindowTokens": 1000000       },       {         "modelId": "claude-opus-5.5",         "supportedEndpoints": [           "/v1/messages",           "/chat/completions"         ],         "supportedReasoningEfforts": [           "low",           "medium",           "high",           "xhigh",           "max"         ],         "contextWindowTokens": 1000000       },       {         "modelId": "claude-sonnet-5",         "supportedEndpoints": [           "/v1/messages",           "/chat/completions"         ],         "supportedReasoningEfforts": [           "low",           "medium",           "high",           "xhigh",           "max"         ],         "contextWindowTokens": 1000000       },       {         "modelId": "claude-sonnet-5.5",         "supportedEndpoints": [           "/v1/messages",           "/chat/completions"         ],         "supportedReasoningEfforts": [           "low",           "medium",           "high",           "xhigh",           "max"         ],         "contextWindowTokens": 1000000       },       {         "modelId": "copilot-search-a",         "supportedEndpoints": [           "/chat/completions"         ],         "supportedReasoningEfforts": [],         "contextWindowTokens": 260000       },       {         "modelId": "copilot-search-b",         "supportedEndpoints": [           "/chat/completions"         ],         "supportedReasoningEfforts": [],         "contextWindowTokens": 260000       },       {         "modelId": "gpt-3.5-turbo",         "supportedEndpoints": [],         "supportedReasoningEfforts": [],         "contextWindowTokens": 16384       },       {         "modelId": "gpt-3.5-turbo-0613",         "supportedEndpoints": [],         "supportedReasoningEfforts": [],         "contextWindowTokens": 16384       },       {         "modelId": "gpt-4",         "supportedEndpoints": [],         "supportedReasoningEfforts": [],         "contextWindowTokens": 32768       },       {         "modelId": "gpt-4-0613",         "supportedEndpoints": [],         "supportedReasoningEfforts": [],         "contextWindowTokens": 32768       },       {         "modelId": "gpt-4-o-preview",         "supportedEndpoints": [],         "supportedReasoningEfforts": [],         "contextWindowTokens": 128000       },       {         "modelId": "gpt-4.1",         "supportedEndpoints": [],         "supportedReasoningEfforts": [],         "contextWindowTokens": 128000       },       {         "modelId": "gpt-4.1-2025-04-14",         "supportedEndpoints": [],         "supportedReasoningEfforts": [],         "contextWindowTokens": 128000       },       {         "modelId": "gpt-41-copilot",         "supportedEndpoints": [],         "supportedReasoningEfforts": []       },       {         "modelId": "gpt-4o",         "supportedEndpoints": [],         "supportedReasoningEfforts": [],         "contextWindowTokens": 128000       },       {         "modelId": "gpt-4o-2024-05-13",         "supportedEndpoints": [],         "supportedReasoningEfforts": [],         "contextWindowTokens": 128000       },       {         "modelId": "gpt-4o-2024-08-06",         "supportedEndpoints": [],         "supportedReasoningEfforts": [],         "contextWindowTokens": 128000       },       {         "modelId": "gpt-4o-2024-11-20",         "supportedEndpoints": [],         "supportedReasoningEfforts": [],         "contextWindowTokens": 128000       },       {         "modelId": "gpt-4o-mini",         "supportedEndpoints": [],         "supportedReasoningEfforts": [],         "contextWindowTokens": 128000       },       {         "modelId": "gpt-4o-mini-2024-07-18",         "supportedEndpoints": [],         "supportedReasoningEfforts": [],         "contextWindowTokens": 128000       },       {         "modelId": "gpt-5.6-luna",         "supportedEndpoints": [           "/responses",           "ws:/responses"         ],         "supportedReasoningEfforts": [           "none",           "low",           "medium",           "high",           "xhigh",           "max"         ],         "contextWindowTokens": 1050000       },       {         "modelId": "gpt-5.6-luna-free-auto",         "supportedEndpoints": [           "/responses",           "ws:/responses"         ],         "supportedReasoningEfforts": [           "none",           "low",           "medium",           "high",           "xhigh",           "max"         ],         "contextWindowTokens": 1050000       },       {         "modelId": "gpt-5.6-luna-utility",         "supportedEndpoints": [           "/responses",           "ws:/responses"         ],         "supportedReasoningEfforts": [           "none",           "low",           "medium",           "high",           "xhigh",           "max"         ],         "contextWindowTokens": 1050000       },       {         "modelId": "gpt-5.6-sol",         "supportedEndpoints": [           "/responses",           "ws:/respons... [truncated: long summary line]
+2026-12-08T12:28:40.4325609Z   path=sandbox/firewall/awf-reflect.json
+2026-12-08T12:28:40.4325838Z 
+2026-12-08T12:28:40.4326546Z [293] model_resolution/agent model.resolution engine=copilot role=main configured_model=auto resolved_model=claude-sonnet-5.5 provider=copilot status=resolved cause=null [untimed]
+2026-12-08T12:28:40.4327350Z   path=agent/model-resolution.json
+2026-12-08T12:28:40.4327550Z 
+2026-12-08T12:28:40.4327735Z [294] usage/detection usage.report provider=unknown [untimed]
+2026-12-08T12:28:40.4328139Z   path=threat-detection/detection_usage.jsonl
+2026-12-08T12:28:40.4328363Z 
+2026-12-08T12:28:40.4328504Z [295] execution/agent execution.result  [untimed]
+2026-12-08T12:28:40.4328835Z   path=agent_execution.json
+2026-12-08T12:28:40.4329012Z 
+2026-12-08T12:28:40.4329157Z [296] execution/detection execution.result  [untimed]
+2026-12-08T12:28:40.4329509Z   path=threat-detection/execution.json
+2026-12-08T12:28:40.4329834Z 
+2026-12-08T12:28:40.4330269Z [297] execution/agent agent.execution categories=["capi_server_error"] errorCodes=[502] errorTypes=["query","sdk_driver"] exitCode=1 [untimed]
+2026-12-08T12:28:40.4330907Z   path=agent-errors.jsonl
+2026-12-08T12:28:40.4331085Z 
+2026-12-08T12:28:40.4331348Z [298] guardrail/activation guardrail.daily_aic status=skipped exceeded=false [untimed]
+2026-12-08T12:28:40.4331810Z   path=usage/aw_session.jsonl
+2026-12-08T12:28:40.4331989Z 
+2026-12-08T12:28:40.4332298Z [299] workflow/conclusion workflow.job_result jobId=activation result=success durationMs=31000 [untimed]
+2026-12-08T12:28:40.4332814Z   path=usage/aw_session.jsonl
+2026-12-08T12:28:40.4332985Z 
+2026-12-08T12:28:40.4333276Z [300] workflow/conclusion workflow.job_result jobId=agent result=failure durationMs=196000 [untimed]
+2026-12-08T12:28:40.4333762Z   path=usage/aw_session.jsonl
+2026-12-08T12:28:40.4333926Z 
+2026-12-08T12:28:40.4334220Z [301] workflow/conclusion workflow.job_result jobId=detection result=success durationMs=111000 [untimed]
+2026-12-08T12:28:40.4334710Z   path=usage/aw_session.jsonl
+2026-12-08T12:28:40.4334969Z 
+2026-12-08T12:28:40.4335282Z [302] workflow/conclusion workflow.job_result jobId=safe_outputs result=success durationMs=18000 [untimed]
+2026-12-08T12:28:40.4335781Z   path=usage/aw_session.jsonl
+2026-12-08T12:28:40.4335946Z 
+2026-12-08T12:28:40.4336530Z [303] collector/conclusion session.collection sources=33 warnings=0 untimedEvents=19 absentComponents=[   "experiment",   "eval" ] [untimed]
+2026-12-08T12:28:40.4337163Z   path=usage/aw_session.jsonl
+2026-12-08T12:28:40.4337338Z 
+2026-12-08T12:28:40.4337505Z [304] grader/conclusion grader.manifest graders=10 [untimed]
+2026-12-08T12:28:40.4337889Z   path=usage/graders/grader_manifest.json
+2026-12-08T12:28:40.4338096Z 
+2026-12-08T12:28:40.4340480Z [305] grader/conclusion grader.result results=[id=tool-success-rate value=1 unit=ratio passed=true status=pass; id=tool-failure-count value=0 unit=count passed=true status=pass; id=retries value=3 unit=count passed=true status=pass; id=loops value=0 unit=count passed=true status=pass; id=trajectory-efficiency value=1 unit=ratio passed=null status=pass; id=execution-step-count value=null unit=count passed=null status=unavailable; id=execution-duration value=null unit=ms passed=null status=unavailable; id=working-set-rebuild-factor value=null unit=factor passed=null status=unavailable; id=context-growth value=null unit=factor passed=null status=unavailable; id=artifact-production value=0 unit=count passed=null status=pass] [untimed]
+2026-12-08T12:28:40.4343120Z   path=usage/graders/grader_results.json
+2026-12-08T12:28:40.4343753Z /tmp/gh-aw/usage/activity/summary.json
+2026-12-08T12:28:40.4344084Z /tmp/gh-aw/usage/agent/execution.json
+2026-12-08T12:28:40.4344392Z /tmp/gh-aw/usage/agent/harness_retry.json
+2026-12-08T12:28:40.4344711Z /tmp/gh-aw/usage/agent/token_usage.jsonl
+2026-12-08T12:28:40.4345014Z /tmp/gh-aw/usage/aw_info.json
+2026-12-08T12:28:40.4345294Z /tmp/gh-aw/usage/aw_session.jsonl
+2026-12-08T12:28:40.4345601Z /tmp/gh-aw/usage/detection/execution.json
+2026-12-08T12:28:40.4345930Z /tmp/gh-aw/usage/detection/harness_retry.json
+2026-12-08T12:28:40.4346442Z /tmp/gh-aw/usage/detection/token_usage.jsonl
+2026-12-08T12:28:40.4346770Z /tmp/gh-aw/usage/detection_usage.jsonl
+2026-12-08T12:28:40.4347096Z /tmp/gh-aw/usage/github_rate_limits.jsonl
+2026-12-08T12:28:40.4347430Z /tmp/gh-aw/usage/graders/grader_manifest.json
+2026-12-08T12:28:40.4347755Z /tmp/gh-aw/usage/graders/grader_results.json

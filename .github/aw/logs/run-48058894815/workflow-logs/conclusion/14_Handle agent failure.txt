@@ -1,0 +1,138 @@
+﻿2026-12-08T12:28:30.6292577Z ##[group]Run actions/github-script@3a2844b7e9c422d3c10d287c895573f7108da1b3
+2026-12-08T12:28:30.6293043Z with:
+2026-12-08T12:28:30.6295539Z   github-token: ***
+2026-12-08T12:28:30.6297147Z   script: const path = require('path');
+const actionsDir = path.join(process.env.RUNNER_TEMP, 'gh-aw', 'actions');
+const { setupGlobals } = require(path.join(actionsDir, 'setup_globals.cjs'));
+setupGlobals(core, github, context, exec, io, getOctokit);
+const { main } = require(path.join(actionsDir, 'handle_agent_failure.cjs'));
+await main();
+
+2026-12-08T12:28:30.6298397Z   debug: false
+2026-12-08T12:28:30.6298660Z   user-agent: actions/github-script
+2026-12-08T12:28:30.6298972Z   result-encoding: json
+2026-12-08T12:28:30.6299228Z   retries: 0
+2026-12-08T12:28:30.6299510Z   retry-exempt-status-codes: 400,401,403,404,422
+2026-12-08T12:28:30.6299862Z env:
+2026-12-08T12:28:30.6300105Z   OTEL_EXPORTER_OTLP_ENDPOINT: 
+2026-12-08T12:28:30.6300404Z   OTEL_EXPORTER_OTLP_PROTOCOL: 
+2026-12-08T12:28:30.6300710Z   OTEL_SERVICE_NAME: gh-aw.update-github-info
+2026-12-08T12:28:30.6301598Z   OTEL_RESOURCE_ATTRIBUTES: gh-aw.workflow.name=update-github-info,gh-aw.repository=FM-996/agentic-workflows-lab,gh-aw.run.id=48058894815,github.run_id=48058894815,gh-aw.engine.id=copilot
+2026-12-08T12:28:30.6302403Z   OTEL_EXPORTER_OTLP_HEADERS: 
+2026-12-08T12:28:30.6302700Z   GH_AW_OTLP_LOGS_ENABLED: 
+2026-12-08T12:28:30.6302987Z   GH_AW_OTLP_LOGS_MAX_BYTES: 
+2026-12-08T12:28:30.6303308Z   GH_AW_OTLP_ENDPOINTS: [{"url":"","headers":""}]
+2026-12-08T12:28:30.6303649Z   GH_AW_OTLP_IF_MISSING: ignore
+2026-12-08T12:28:30.6304271Z   GH_AW_JOB_DISPLAY_NAMES: {"activation":"activation","agent":"agent","conclusion":"conclusion","detection":"detection","safe_outputs":"safe_outputs"}
+2026-12-08T12:28:30.6305217Z   GH_AW_JOB_RESULTS: {"activation":{"result":"success"},"agent":{"result":"failure"},"detection":{"result":"success"},"safe_outputs":{"result":"success"}}
+2026-12-08T12:28:30.6306266Z   GH_AW_JOB_TIMING_ELIGIBLE: {"activation":true,"agent":true,"conclusion":true,"detection":true,"safe_outputs":true}
+2026-12-08T12:28:30.6306821Z   GH_AW_RUNTIME_FEATURES: 
+2026-12-08T12:28:30.6307163Z   GITHUB_AW_OTEL_TRACE_ID: a1c5996c34d1d0fa7294e9f91ba585fe
+2026-12-08T12:28:30.6307566Z   GITHUB_AW_OTEL_PARENT_SPAN_ID: f97ad565fe6c306d
+2026-12-08T12:28:30.6307922Z   GITHUB_AW_OTEL_JOB_START_MS: 1796732900197
+2026-12-08T12:28:30.6308286Z   GH_AW_AGENT_OUTPUT: /tmp/gh-aw/agent_output.json
+2026-12-08T12:28:30.6308641Z   GH_AW_WORKFLOW_NAME: update-github-info
+2026-12-08T12:28:30.6309266Z   GH_AW_WORKFLOW_SOURCE_URL: https://github.com/FM-996/agentic-workflows-lab/blob/main/.github/workflows/update-github-info.md
+2026-12-08T12:28:30.6310011Z   GH_AW_RUN_URL: https://github.com/FM-996/agentic-workflows-lab/actions/runs/48058894815
+2026-12-08T12:28:30.6310486Z   GH_AW_AGENT_CONCLUSION: failure
+2026-12-08T12:28:30.6310796Z   GH_AW_ACTIVATION_RESULT: success
+2026-12-08T12:28:30.6311112Z   GH_AW_WORKFLOW_ID: update-github-info
+2026-12-08T12:28:30.6311443Z   GH_AW_ACTION_FAILURE_ISSUE_EXPIRES_HOURS: 0
+2026-12-08T12:28:30.6311782Z   GH_AW_ENGINE_ID: copilot
+2026-12-08T12:28:30.6312107Z   GH_AW_SECRET_VERIFICATION_RESULT: success
+2026-12-08T12:28:30.6313721Z   GH_AW_ENGINE_SECRET_FAILURE_MESSAGE: **Alternative**: If your organization has a Copilot subscription, you can avoid the need for a personal access token by adding a top-level `permissions` block to your workflow file. This enables Copilot inference through the org using the built-in GitHub Actions token.
+
+```yaml
+permissions:
+  copilot-requests: write
+```
+
+See: https://github.github.com/gh-aw/reference/engines/#github-copilot-default
+2026-12-08T12:28:30.6315280Z   GH_AW_CHECKOUT_PR_SUCCESS: true
+2026-12-08T12:28:30.6315590Z   GH_AW_CHECKOUT_PR_INVALIDATED: false
+2026-12-08T12:28:30.6315914Z   GH_AW_AI_CREDITS_RATE_LIMIT_ERROR: false
+2026-12-08T12:28:30.6316626Z   GH_AW_UNKNOWN_MODEL_AI_CREDITS: false
+2026-12-08T12:28:30.6316934Z   GH_AW_AIC: 
+2026-12-08T12:28:30.6317183Z   GH_AW_THREAT_DETECTION_AIC: 
+2026-12-08T12:28:30.6317484Z   GH_AW_DETECTION_JOB_RESULT: success
+2026-12-08T12:28:30.6317929Z   GH_AW_MAX_AI_CREDITS: 1000
+2026-12-08T12:28:30.6318252Z   GH_AW_DEFAULT_CHECKOUT_USES_TRIGGER_REF: true
+2026-12-08T12:28:30.6318599Z   GH_AW_INFERENCE_ACCESS_ERROR: false
+2026-12-08T12:28:30.6318903Z   GH_AW_MCP_POLICY_ERROR: false
+2026-12-08T12:28:30.6319207Z   GH_AW_AGENTIC_ENGINE_TIMEOUT: false
+2026-12-08T12:28:30.6319522Z   GH_AW_MODEL_NOT_SUPPORTED_ERROR: false
+2026-12-08T12:28:30.6319863Z   GH_AW_MODEL_ENDPOINT_MISMATCH_ERROR: false
+2026-12-08T12:28:30.6320199Z   GH_AW_HTTP_400_RESPONSE_ERROR: false
+2026-12-08T12:28:30.6320514Z   GH_AW_MAX_CACHE_MISSES_EXCEEDED: false
+2026-12-08T12:28:30.6320833Z   GH_AW_MISSING_MODEL_PRICING_ERROR: false
+2026-12-08T12:28:30.6321156Z   GH_AW_MISSING_MODEL_PRICING_MODEL_NAME: 
+2026-12-08T12:28:30.6321497Z   GH_AW_SHELL_EXPANSION_GUARD_REJECTED: false
+2026-12-08T12:28:30.6322280Z   GH_AW_ENGINE_API_HOSTS: api.enterprise.githubcopilot.com,api.githubcopilot.com,api.business.githubcopilot.com,api.individual.githubcopilot.com
+2026-12-08T12:28:30.6323058Z   GH_AW_CODE_PUSH_FAILURE_ERRORS: 
+2026-12-08T12:28:30.6323374Z   GH_AW_CODE_PUSH_FAILURE_COUNT: 0
+2026-12-08T12:28:30.6323680Z   GH_AW_LOCKDOWN_CHECK_FAILED: false
+2026-12-08T12:28:30.6323988Z   GH_AW_OAUTH_TOKEN_CHECK_FAILED: false
+2026-12-08T12:28:30.6324301Z   GH_AW_STALE_LOCK_FILE_FAILED: false
+2026-12-08T12:28:30.6324612Z   GH_AW_DAILY_AI_CREDITS_EXCEEDED: false
+2026-12-08T12:28:30.6324954Z   GH_AW_DAILY_AI_CREDITS_GUARDRAIL_STATUS: skipped
+2026-12-08T12:28:30.6325309Z   GH_AW_DAILY_AI_CREDITS_GUARDRAIL_ERROR: 
+2026-12-08T12:28:30.6325628Z   GH_AW_DAILY_AI_CREDITS_TOTAL: 
+2026-12-08T12:28:30.6325928Z   GH_AW_DAILY_AI_CREDITS_ESTIMATED: 
+2026-12-08T12:28:30.6326400Z   GH_AW_DAILY_AI_CREDITS_THRESHOLD: 
+2026-12-08T12:28:30.6326733Z   GH_AW_DAILY_AI_CREDITS_CONTINUE_ON_ERROR: false
+2026-12-08T12:28:30.6327080Z   GH_AW_GROUP_REPORTS: false
+2026-12-08T12:28:30.6327373Z   GH_AW_FAILURE_REPORT_AS_ISSUE: true
+2026-12-08T12:28:30.6327684Z   GH_AW_MISSING_TOOL_REPORT_AS_FAILURE: true
+2026-12-08T12:28:30.6328029Z   GH_AW_MISSING_DATA_REPORT_AS_FAILURE: true
+2026-12-08T12:28:30.6328349Z   GH_AW_TIMEOUT_MINUTES: 20
+2026-12-08T12:28:30.6328617Z ##[endgroup]
+2026-12-08T12:28:30.8784138Z [ai-credits] aiCredits source=none GH_AW_AIC=(unset)
+2026-12-08T12:28:30.8789592Z [ai-credits] maxAICredits source=awf_config value=1000
+2026-12-08T12:28:30.8792300Z [ai-credits] rateLimitSignal source=none
+2026-12-08T12:28:30.8825824Z Agent conclusion: failure
+2026-12-08T12:28:30.8828988Z Workflow name: update-github-info
+2026-12-08T12:28:30.8831601Z Workflow ID: update-github-info
+2026-12-08T12:28:30.8834082Z Secret verification result: success
+2026-12-08T12:28:30.8836890Z Engine secret failure message: (set)
+2026-12-08T12:28:30.8839372Z Assignment error count: 0
+2026-12-08T12:28:30.8843832Z Assign copilot failure count: 0
+2026-12-08T12:28:30.8846871Z Skill install failure count: 0
+2026-12-08T12:28:30.8849730Z Create discussion error count: 0
+2026-12-08T12:28:30.8852333Z Code push failure count: 0
+2026-12-08T12:28:30.8854933Z Checkout PR success: true
+2026-12-08T12:28:30.8857758Z AI credits: (none)
+2026-12-08T12:28:30.8860303Z Configured max AI credits: 1000
+2026-12-08T12:28:30.8862846Z AI credits rate-limit error: false
+2026-12-08T12:28:30.8866484Z Max AI credits exceeded (harness budget abort): false
+2026-12-08T12:28:30.8869148Z Daily workflow AIC guardrail exceeded: false
+2026-12-08T12:28:30.8871807Z Daily workflow AIC guardrail status: skipped; error detail: (none)
+2026-12-08T12:28:30.8874552Z Daily workflow AIC guardrail continue-on-error (warning mode): false
+2026-12-08T12:28:30.8877424Z Inference access error: false
+2026-12-08T12:28:30.8880935Z MCP policy error: false
+2026-12-08T12:28:30.8883090Z Agentic engine timeout: false
+2026-12-08T12:28:30.8884101Z Model not supported error: false
+2026-12-08T12:28:30.8885556Z HTTP 400 response error: false
+2026-12-08T12:28:30.8886747Z Unknown model AI credits error: false
+2026-12-08T12:28:30.8887752Z Unknown model AI credits sources (audit/output): false/false
+2026-12-08T12:28:30.8889008Z Missing model pricing error: false (model: (unknown))
+2026-12-08T12:28:30.8901555Z Shell expansion guard rejected: false
+2026-12-08T12:28:30.8901950Z Push repo-memory result: 
+2026-12-08T12:28:30.8902388Z App token minting failed (safe_outputs/conclusion/activation): false/false/false
+2026-12-08T12:28:30.8902851Z Lockdown check failed: false
+2026-12-08T12:28:30.8903143Z OAuth token check failed: false
+2026-12-08T12:28:30.8903435Z Stale lock file check failed: false
+2026-12-08T12:28:30.8903737Z Cache memory enabled: false
+2026-12-08T12:28:30.8904068Z Cache memory restored (from restore outputs): false
+2026-12-08T12:28:30.8904442Z Missing tool report-as-failure: true
+2026-12-08T12:28:30.8904762Z Missing data report-as-failure: true
+2026-12-08T12:28:30.8905083Z Agent output content length: 1297
+2026-12-08T12:28:30.8919530Z Agent emitted 1 report_incomplete signal(s) - activating failure handling
+2026-12-08T12:28:30.8927950Z ##[error]Agent reported that it could not complete the task
+2026-12-08T12:28:33.0407494Z Searching for pull request from branch: main
+2026-12-08T12:28:33.3045521Z No pull request found for branch: main
+2026-12-08T12:28:33.3148985Z Parent issue creation is disabled (group-reports: false)
+2026-12-08T12:28:33.3152261Z Checking for existing issue with precise failure metadata for title: "[aw] update-github-info: experienced an engine outage"
+2026-12-08T12:28:33.6530836Z Found existing issue #6: https://github.com/FM-996/agentic-workflows-lab/issues/6
+2026-12-08T12:28:33.6641151Z Generating failure comment footer with aiCredits context: (none)
+2026-12-08T12:28:34.2777033Z ✓ Added comment to existing issue #6
+2026-12-08T12:28:34.5744225Z Cascade check: 1 failure issue(s) in the last 60 min (threshold: 10) — no cascade

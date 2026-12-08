@@ -1,0 +1,40 @@
+﻿2026-12-08T12:26:22.1358195Z ##[group]Run actions/github-script@3a2844b7e9c422d3c10d287c895573f7108da1b3
+2026-12-08T12:26:22.1358520Z with:
+2026-12-08T12:26:22.1359412Z   script: const path = require('path');
+const actionsDir = path.join(process.env.RUNNER_TEMP, 'gh-aw', 'actions');
+const { setupGlobals } = require(path.join(actionsDir, 'setup_globals.cjs'));
+setupGlobals(core, github, context, exec, io, getOctokit);
+const { main } = require(path.join(actionsDir, 'setup_threat_detection.cjs'));
+await main();
+
+2026-12-08T12:26:22.1362371Z   github-token: ***
+2026-12-08T12:26:22.1362577Z   debug: false
+2026-12-08T12:26:22.1362768Z   user-agent: actions/github-script
+2026-12-08T12:26:22.1362997Z   result-encoding: json
+2026-12-08T12:26:22.1363193Z   retries: 0
+2026-12-08T12:26:22.1363391Z   retry-exempt-status-codes: 400,401,403,404,422
+2026-12-08T12:26:22.1363639Z env:
+2026-12-08T12:26:22.1363811Z   OTEL_EXPORTER_OTLP_ENDPOINT: 
+2026-12-08T12:26:22.1364034Z   OTEL_EXPORTER_OTLP_PROTOCOL: 
+2026-12-08T12:26:22.1364268Z   OTEL_SERVICE_NAME: gh-aw.update-github-info
+2026-12-08T12:26:22.1364930Z   OTEL_RESOURCE_ATTRIBUTES: gh-aw.workflow.name=update-github-info,gh-aw.repository=FM-996/agentic-workflows-lab,gh-aw.run.id=48058894815,github.run_id=48058894815,gh-aw.engine.id=copilot
+2026-12-08T12:26:22.1365540Z   OTEL_EXPORTER_OTLP_HEADERS: 
+2026-12-08T12:26:22.1365885Z   GH_AW_OTLP_LOGS_ENABLED: 
+2026-12-08T12:26:22.1366098Z   GH_AW_OTLP_LOGS_MAX_BYTES: 
+2026-12-08T12:26:22.1366322Z   GH_AW_OTLP_ENDPOINTS: [{"url":"","headers":""}]
+2026-12-08T12:26:22.1366578Z   GH_AW_OTLP_IF_MISSING: ignore
+2026-12-08T12:26:22.1366787Z   GH_AW_RUNTIME_FEATURES: 
+2026-12-08T12:26:22.1367022Z   GITHUB_AW_OTEL_TRACE_ID: a1c5996c34d1d0fa7294e9f91ba585fe
+2026-12-08T12:26:22.1367316Z   GITHUB_AW_OTEL_PARENT_SPAN_ID: 4e8d4b8a1c97aded
+2026-12-08T12:26:22.1367567Z   GITHUB_AW_OTEL_JOB_START_MS: 1796732770054
+2026-12-08T12:26:22.1367815Z   WORKFLOW_NAME: update-github-info
+2026-12-08T12:26:22.1368303Z   WORKFLOW_DESCRIPTION: Refreshes site/content/github-info.md from the latest GitHub Blog and Changelog and opens a pull request for Mona to review.
+2026-12-08T12:26:22.1368786Z   HAS_PATCH: false
+2026-12-08T12:26:22.1368983Z   GH_AW_DETECTION_CONTINUE_ON_ERROR: true
+2026-12-08T12:26:22.1369241Z   GH_AW_DETECTION_SKIP_PROMPT_SUMMARY: true
+2026-12-08T12:26:22.1369466Z ##[endgroup]
+2026-12-08T12:26:22.2183640Z Removed framework system prompt block from /tmp/gh-aw/threat-detection/aw-prompts/prompt.txt
+2026-12-08T12:26:22.2184351Z Prompt file found: /tmp/gh-aw/threat-detection/aw-prompts/prompt.txt (1076 bytes)
+2026-12-08T12:26:22.2185580Z Agent output file found: /tmp/gh-aw/threat-detection/agent_output.json (1297 bytes)
+2026-12-08T12:26:22.2189571Z Skipping threat detection prompt step summary (external detector renders its own prompt)
+2026-12-08T12:26:22.2207877Z Threat detection setup completed
