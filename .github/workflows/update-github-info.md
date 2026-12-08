@@ -17,6 +17,7 @@ network:
     - defaults
     - github.blog
     - github.com
+    - awesome-copilot.github.com
 safe-outputs:
   create-pull-request:
     title-prefix: "[update-github-info] "
@@ -37,8 +38,9 @@ Keep `site/content/github-info.md` current with the latest GitHub news and open 
 1. Read `notes/mona-notes.md` and follow its guidance on tone, structure, and focus.
 2. Use web fetch to read https://github.blog/latest/ for the most recent GitHub Blog posts.
 3. Use web fetch to read https://github.blog/changelog/ for the most recent changelog entries.
-4. Update `site/content/github-info.md` with the relevant new information, preserving its existing structure and front matter. Link each item to its source URL and do not invent details that are not on those pages.
-5. Edit only `site/content/github-info.md`. Never write directly to `main`.
-6. Open a pull request with a short summary of what changed so Mona can review it.
+4. Use web fetch to read https://awesome-copilot.github.com/workflows/ for the Awesome Copilot workflows.
+5. Update `site/content/github-info.md` with the relevant new information, preserving its existing structure and front matter. Link each item to its source URL and do not invent details that are not on those pages.
+6. Edit only `site/content/github-info.md`. Never write directly to `main`.
+7. Open a pull request with a short summary of what changed so Mona can review it.
 
 If the fetched content leads to no meaningful change to the file, call `noop` instead of opening a pull request.
