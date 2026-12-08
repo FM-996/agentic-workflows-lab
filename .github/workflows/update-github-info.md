@@ -2,7 +2,7 @@
 name: update-github-info
 description: Refreshes site/content/github-info.md from the latest GitHub Blog and Changelog and opens a pull request for Mona to review.
 on:
-  schedule: daily
+  #schedule: daily 08-12-27: COMMENTED BECAUSE WORKFLOW UNABLE TO CALL AGENT TO EXECUTE IT!!! 
   workflow_dispatch:
 permissions:
   contents: read

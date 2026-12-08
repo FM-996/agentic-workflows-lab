@@ -1,0 +1,62 @@
+﻿2026-12-08T12:28:03.8533152Z ##[group]Run actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
+2026-12-08T12:28:03.8534058Z with:
+2026-12-08T12:28:03.8534286Z   name: safe-outputs-items
+2026-12-08T12:28:03.8534946Z   path: /tmp/gh-aw/safe-output-items.jsonl
+/tmp/gh-aw/safe-output-outcomes.jsonl
+/tmp/gh-aw/temporary-id-map.json
+/tmp/gh-aw/safe-output-errors.json
+
+2026-12-08T12:28:03.8535641Z   if-no-files-found: ignore
+2026-12-08T12:28:03.8535899Z   retention-days: 0
+2026-12-08T12:28:03.8536128Z   compression-level: 6
+2026-12-08T12:28:03.8536366Z   overwrite: false
+2026-12-08T12:28:03.8536596Z   include-hidden-files: false
+2026-12-08T12:28:03.8536852Z   archive: true
+2026-12-08T12:28:03.8537061Z env:
+2026-12-08T12:28:03.8537276Z   OTEL_EXPORTER_OTLP_ENDPOINT: 
+2026-12-08T12:28:03.8537547Z   OTEL_EXPORTER_OTLP_PROTOCOL: 
+2026-12-08T12:28:03.8537840Z   OTEL_SERVICE_NAME: gh-aw.update-github-info
+2026-12-08T12:28:03.8538863Z   OTEL_RESOURCE_ATTRIBUTES: gh-aw.workflow.name=update-github-info,gh-aw.repository=FM-996/agentic-workflows-lab,gh-aw.run.id=48058894815,github.run_id=48058894815,gh-aw.engine.id=copilot
+2026-12-08T12:28:03.8539698Z   OTEL_EXPORTER_OTLP_HEADERS: 
+2026-12-08T12:28:03.8539964Z   GH_AW_OTLP_LOGS_ENABLED: 
+2026-12-08T12:28:03.8540209Z   GH_AW_OTLP_LOGS_MAX_BYTES: 
+2026-12-08T12:28:03.8540500Z   GH_AW_OTLP_ENDPOINTS: [{"url":"","headers":""}]
+2026-12-08T12:28:03.8540809Z   GH_AW_OTLP_IF_MISSING: ignore
+2026-12-08T12:28:03.8541058Z   GH_AW_AGENT_AIC: 
+2026-12-08T12:28:03.8541267Z   GH_AW_AIC: 
+2026-12-08T12:28:03.8541480Z   GH_AW_AMBIENT_CONTEXT: 
+2026-12-08T12:28:03.8541834Z   GH_AW_CALLER_WORKFLOW_ID: FM-996/agentic-workflows-lab/update-github-info
+2026-12-08T12:28:03.8542255Z   GH_AW_DETECTION_CONCLUSION: warning
+2026-12-08T12:28:03.8542549Z   GH_AW_DETECTION_REASON: agent_failure
+2026-12-08T12:28:03.8542832Z   GH_AW_DETECTION_THREAT_KINDS: 
+2026-12-08T12:28:03.8543098Z   GH_AW_ENGINE_ID: copilot
+2026-12-08T12:28:03.8543487Z   GH_AW_ENGINE_MODEL: auto
+2026-12-08T12:28:03.8543743Z   GH_AW_OBJECT_PACK_FETCH_DEPTHS: 
+2026-12-08T12:28:03.8544022Z   GH_AW_OBJECT_PACK_MAX_BYTES: 
+2026-12-08T12:28:03.8544284Z   GH_AW_OBJECT_PACK_MAX_OBJECTS: 
+2026-12-08T12:28:03.8544552Z   GH_AW_OBJECT_PACK_TIMEOUT_MS: 
+2026-12-08T12:28:03.8544814Z   GH_AW_RUNTIME_FEATURES: 
+2026-12-08T12:28:03.8545057Z   GH_AW_RUN_DETECTION: true
+2026-12-08T12:28:03.8545311Z   GH_AW_THREAT_DETECTION_AIC: 
+2026-12-08T12:28:03.8545580Z   GH_AW_WORKFLOW_ID: update-github-info
+2026-12-08T12:28:03.8545886Z   GH_AW_WORKFLOW_NAME: update-github-info
+2026-12-08T12:28:03.8546471Z   GH_AW_WORKFLOW_SOURCE_URL: https://github.com/FM-996/agentic-workflows-lab/blob/main/.github/workflows/update-github-info.md
+2026-12-08T12:28:03.8547110Z   GITHUB_AW_OTEL_TRACE_ID: a1c5996c34d1d0fa7294e9f91ba585fe
+2026-12-08T12:28:03.8547485Z   GITHUB_AW_OTEL_PARENT_SPAN_ID: aace8640879ad43a
+2026-12-08T12:28:03.8547809Z   GITHUB_AW_OTEL_JOB_START_MS: 1796732879320
+2026-12-08T12:28:03.8548101Z   GH_HOST: github.com
+2026-12-08T12:28:03.8548324Z ##[endgroup]
+2026-12-08T12:28:04.0084774Z Multiple search paths detected. Calculating the least common ancestor of all paths
+2026-12-08T12:28:04.0087583Z The least common ancestor is /tmp/gh-aw. This will be the root directory of the artifact
+2026-12-08T12:28:04.0088468Z With the provided path, there will be 3 files uploaded
+2026-12-08T12:28:04.0094498Z Artifact name is valid!
+2026-12-08T12:28:04.0095094Z Root directory input is valid!
+2026-12-08T12:28:04.4374579Z Uploading artifact: safe-outputs-items.zip
+2026-12-08T12:28:04.4415426Z Beginning upload of artifact content to blob storage
+2026-12-08T12:28:04.7678327Z Uploaded bytes 552
+2026-12-08T12:28:04.8463579Z Finished uploading artifact content to blob storage!
+2026-12-08T12:28:04.8465344Z SHA256 digest of uploaded artifact is 687dbcc8ddec15198fa2741cae92a491230a3b000b01bc61a0dc28409b6b7e53
+2026-12-08T12:28:04.8466490Z Finalizing artifact upload
+2026-12-08T12:28:05.5492109Z Artifact safe-outputs-items successfully finalized. Artifact ID 16167401649
+2026-12-08T12:28:05.5493657Z Artifact safe-outputs-items has been successfully uploaded! Final size is 552 bytes. Artifact ID is 16167401649
+2026-12-08T12:28:05.5496789Z Artifact download URL: https://github.com/FM-996/agentic-workflows-lab/actions/runs/48058894815/artifacts/16167401649

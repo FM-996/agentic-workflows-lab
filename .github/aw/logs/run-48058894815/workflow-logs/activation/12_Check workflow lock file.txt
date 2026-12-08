@@ -1,0 +1,48 @@
+﻿2026-12-08T12:22:29.4906557Z ##[group]Run actions/github-script@3a2844b7e9c422d3c10d287c895573f7108da1b3
+2026-12-08T12:22:29.4907440Z with:
+2026-12-08T12:22:29.4909822Z   script: const path = require('path');
+const actionsDir = path.join(process.env.RUNNER_TEMP, 'gh-aw', 'actions');
+const { setupGlobals } = require(path.join(actionsDir, 'setup_globals.cjs'));
+setupGlobals(core, github, context, exec, io, getOctokit);
+const { main } = require(path.join(actionsDir, 'check_workflow_timestamp_api.cjs'));
+await main();
+
+2026-12-08T12:22:29.4916373Z   github-token: ***
+2026-12-08T12:22:29.4916871Z   debug: false
+2026-12-08T12:22:29.4917376Z   user-agent: actions/github-script
+2026-12-08T12:22:29.4917967Z   result-encoding: json
+2026-12-08T12:22:29.4918460Z   retries: 0
+2026-12-08T12:22:29.4918965Z   retry-exempt-status-codes: 400,401,403,404,422
+2026-12-08T12:22:29.4919584Z env:
+2026-12-08T12:22:29.4920034Z   OTEL_EXPORTER_OTLP_ENDPOINT: 
+2026-12-08T12:22:29.4920800Z   OTEL_EXPORTER_OTLP_PROTOCOL: 
+2026-12-08T12:22:29.4921398Z   OTEL_SERVICE_NAME: gh-aw.update-github-info
+2026-12-08T12:22:29.4923040Z   OTEL_RESOURCE_ATTRIBUTES: gh-aw.workflow.name=update-github-info,gh-aw.repository=FM-996/agentic-workflows-lab,gh-aw.run.id=48058894815,github.run_id=48058894815,gh-aw.engine.id=copilot
+2026-12-08T12:22:29.4924551Z   OTEL_EXPORTER_OTLP_HEADERS: 
+2026-12-08T12:22:29.4925096Z   GH_AW_OTLP_LOGS_ENABLED: 
+2026-12-08T12:22:29.4925652Z   GH_AW_OTLP_LOGS_MAX_BYTES: 
+2026-12-08T12:22:29.4926229Z   GH_AW_OTLP_ENDPOINTS: [{"url":"","headers":""}]
+2026-12-08T12:22:29.4926868Z   GH_AW_OTLP_IF_MISSING: ignore
+2026-12-08T12:22:29.4927426Z   GH_AW_MAX_DAILY_AI_CREDITS: 5000
+2026-12-08T12:22:29.4927987Z   GH_AW_RUNTIME_FEATURES: 
+2026-12-08T12:22:29.4928601Z   GITHUB_AW_OTEL_TRACE_ID: a1c5996c34d1d0fa7294e9f91ba585fe
+2026-12-08T12:22:29.4929348Z   GITHUB_AW_OTEL_PARENT_SPAN_ID: 47beb2ac7747fe68
+2026-12-08T12:22:29.4930037Z   GITHUB_AW_OTEL_JOB_START_MS: 1796732544515
+2026-12-08T12:22:29.4930905Z   GH_AW_WORKFLOW_FILE: update-github-info.lock.yml
+2026-12-08T12:22:29.4932070Z   GH_AW_CONTEXT_WORKFLOW_REF: FM-996/agentic-workflows-lab/.github/workflows/update-github-info.lock.yml@refs/heads/main
+2026-12-08T12:22:29.4933137Z ##[endgroup]
+2026-12-08T12:22:29.6361828Z Checking for stale lock file using frontmatter hash:
+2026-12-08T12:22:29.6367817Z   Source: .github/workflows/update-github-info.md
+2026-12-08T12:22:29.6371573Z   Lock file: .github/workflows/update-github-info.lock.yml
+2026-12-08T12:22:29.6376243Z Using immutable workflow revision from GITHUB_WORKFLOW_SHA: 6e57e87e22954ec0dc0fa26ba6c89cde4e94a0e9
+2026-12-08T12:22:29.6380063Z Env workflow ref already identifies this workflow, skipping referenced_workflows API lookup
+2026-12-08T12:22:29.6406685Z GITHUB_WORKFLOW_REF: FM-996/agentic-workflows-lab/.github/workflows/update-github-info.lock.yml@refs/heads/main
+2026-12-08T12:22:29.6409548Z GH_AW_CONTEXT_WORKFLOW_REF: FM-996/agentic-workflows-lab/.github/workflows/update-github-info.lock.yml@refs/heads/main (available as env fallback)
+2026-12-08T12:22:29.6412121Z GITHUB_REPOSITORY: FM-996/agentic-workflows-lab
+2026-12-08T12:22:29.6413985Z Resolved source repo: FM-996/agentic-workflows-lab @ 6e57e87e22954ec0dc0fa26ba6c89cde4e94a0e9
+2026-12-08T12:22:29.6418701Z Same-repo invocation: checking out FM-996/agentic-workflows-lab @ 6e57e87e22954ec0dc0fa26ba6c89cde4e94a0e9
+2026-12-08T12:22:30.2452620Z Frontmatter hash comparison:
+2026-12-08T12:22:30.2456754Z   Lock file hash:    15e082d91c770d308518b724060a19b54aee1cfdbba31fa44428254c58f6c67f
+2026-12-08T12:22:30.2460216Z   Recomputed hash:   15e082d91c770d308518b724060a19b54aee1cfdbba31fa44428254c58f6c67f
+2026-12-08T12:22:30.2464500Z   Status: ✅ Hashes match
+2026-12-08T12:22:30.2467862Z ✅ Lock file is up to date (hashes match)

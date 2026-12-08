@@ -1,0 +1,16 @@
+﻿2026-12-08T12:25:52.6917832Z Post job cleanup.
+2026-12-08T12:25:52.7655500Z [command]/usr/bin/git version
+2026-12-08T12:25:52.7699061Z git version 2.56.1
+2026-12-08T12:25:52.7723061Z Copying '/home/runner/.gitconfig' to '/home/runner/work/_temp/a9120475-b8f4-4638-b4be-91f7d7a86769/.gitconfig'
+2026-12-08T12:25:52.7732318Z Temporarily overriding HOME='/home/runner/work/_temp/a9120475-b8f4-4638-b4be-91f7d7a86769' before making global git config changes
+2026-12-08T12:25:52.7733355Z Adding repository directory to the temporary git global config as a safe directory
+2026-12-08T12:25:52.7738110Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/agentic-workflows-lab/agentic-workflows-lab
+2026-12-08T12:25:52.7772812Z Removing SSH command configuration
+2026-12-08T12:25:52.7778426Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2026-12-08T12:25:52.7815275Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2026-12-08T12:25:52.8099544Z Removing HTTP extra header
+2026-12-08T12:25:52.8107324Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-12-08T12:25:52.8158628Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2026-12-08T12:25:52.8442033Z Removing includeIf entries pointing to credentials config files
+2026-12-08T12:25:52.8449181Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-12-08T12:25:52.8483350Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url

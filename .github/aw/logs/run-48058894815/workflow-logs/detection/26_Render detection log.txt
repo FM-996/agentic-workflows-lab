@@ -1,0 +1,218 @@
+﻿2026-12-08T12:27:41.2637041Z ##[group]Run actions/github-script@3a2844b7e9c422d3c10d287c895573f7108da1b3
+2026-12-08T12:27:41.2637397Z with:
+2026-12-08T12:27:41.2638267Z   script: const path = require('path');
+const actionsDir = path.join(process.env.RUNNER_TEMP, 'gh-aw', 'actions');
+const { setupGlobals } = require(path.join(actionsDir, 'setup_globals.cjs'));
+setupGlobals(core, github, context, exec, io, getOctokit);
+const { main } = require(path.join(actionsDir, 'render_detection_log.cjs'));
+await main();
+
+2026-12-08T12:27:41.2640946Z   github-token: ***
+2026-12-08T12:27:41.2641143Z   debug: false
+2026-12-08T12:27:41.2641326Z   user-agent: actions/github-script
+2026-12-08T12:27:41.2641556Z   result-encoding: json
+2026-12-08T12:27:41.2641749Z   retries: 0
+2026-12-08T12:27:41.2641945Z   retry-exempt-status-codes: 400,401,403,404,422
+2026-12-08T12:27:41.2642190Z env:
+2026-12-08T12:27:41.2642360Z   OTEL_EXPORTER_OTLP_ENDPOINT: 
+2026-12-08T12:27:41.2642581Z   OTEL_EXPORTER_OTLP_PROTOCOL: 
+2026-12-08T12:27:41.2642807Z   OTEL_SERVICE_NAME: gh-aw.update-github-info
+2026-12-08T12:27:41.2643473Z   OTEL_RESOURCE_ATTRIBUTES: gh-aw.workflow.name=update-github-info,gh-aw.repository=FM-996/agentic-workflows-lab,gh-aw.run.id=48058894815,github.run_id=48058894815,gh-aw.engine.id=copilot
+2026-12-08T12:27:41.2644212Z   OTEL_EXPORTER_OTLP_HEADERS: 
+2026-12-08T12:27:41.2644424Z   GH_AW_OTLP_LOGS_ENABLED: 
+2026-12-08T12:27:41.2644623Z   GH_AW_OTLP_LOGS_MAX_BYTES: 
+2026-12-08T12:27:41.2644850Z   GH_AW_OTLP_ENDPOINTS: [{"url":"","headers":""}]
+2026-12-08T12:27:41.2645084Z   GH_AW_OTLP_IF_MISSING: ignore
+2026-12-08T12:27:41.2645291Z   GH_AW_RUNTIME_FEATURES: 
+2026-12-08T12:27:41.2645529Z   GITHUB_AW_OTEL_TRACE_ID: a1c5996c34d1d0fa7294e9f91ba585fe
+2026-12-08T12:27:41.2645864Z   GITHUB_AW_OTEL_PARENT_SPAN_ID: 4e8d4b8a1c97aded
+2026-12-08T12:27:41.2646119Z   GITHUB_AW_OTEL_JOB_START_MS: 1796732770054
+2026-12-08T12:27:41.2646377Z   GH_AW_PROMPT: /tmp/gh-aw/aw-prompts/prompt.txt
+2026-12-08T12:27:41.2646653Z   GH_AW_RUNTIME_TMP_DIR: /tmp/gh-aw-runtime-veQrBS
+2026-12-08T12:27:41.2646909Z   GH_AW_RUNTIME_TMP_ID: 64512:8305603:1001
+2026-12-08T12:27:41.2647134Z   TMPDIR: /tmp/gh-aw-runtime-veQrBS
+2026-12-08T12:27:41.2647469Z   AWF_TOKEN_USAGE_LOG: /tmp/gh-aw/sandbox/firewall/logs/api-proxy-logs/token-usage.jsonl
+2026-12-08T12:27:41.2647797Z ##[endgroup]
+2026-12-08T12:27:41.3461776Z ##[group]Detection Log
+2026-12-08T12:27:41.3466129Z ::stop-commands::***
+2026-12-08T12:27:41.3466717Z [INFO] Auto-detected DNS servers from /run/systemd/resolve/resolv.conf: 10.0.0.2
+2026-12-08T12:27:41.3467993Z [WARN] --mount provides filesystem visibility, not engine file scope. Grant the sandbox-visible input directory to the engine subprocess (e.g. Copilot --add-dir). Use --input-dir for a sandbox readability preflight. Detectors must fail closed on empty or unreadable inputs; AWF does not verify engine input access or verdicts.
+2026-12-08T12:27:41.3469003Z [INFO] Agent timeout set to 10 minutes
+2026-12-08T12:27:41.3469670Z [WARN] ⚠️  Using --env-all: All host environment variables will be passed to container
+2026-12-08T12:27:41.3470201Z [WARN]    This may expose sensitive credentials if logs or configs are shared
+2026-12-08T12:27:41.3470947Z [INFO] API proxy enabled: OpenAI=false, Anthropic=false, Copilot=true (github-token), Gemini=false, Vertex=false
+2026-12-08T12:27:41.3471383Z [INFO] Allowed domains: 
+2026-12-08T12:27:41.3471852Z [INFO] Network-isolation mode: enforcing egress via Docker network topology (no host iptables, no sudo).
+2026-12-08T12:27:41.3472300Z [INFO] Generating configuration files...
+2026-12-08T12:27:41.3472817Z [INFO] API proxy sidecar enabled - API keys will be held securely in sidecar container
+2026-12-08T12:27:41.3473303Z [INFO] API proxy will route through Squid to respect domain whitelisting
+2026-12-08T12:27:41.3473621Z [INFO] Starting containers...
+2026-12-08T12:27:41.3473879Z  Network awf-net Creating 
+2026-12-08T12:27:41.3474086Z  Network awf-net Created 
+2026-12-08T12:27:41.3474314Z  Network awf-jbcr2r_awf-ext Creating 
+2026-12-08T12:27:41.3474590Z  Network awf-jbcr2r_awf-ext Created 
+2026-12-08T12:27:41.3475061Z  Container awf-squid Creating 
+2026-12-08T12:27:41.3475316Z  Container awf-squid Created 
+2026-12-08T12:27:41.3475551Z  Container awf-api-proxy Creating 
+2026-12-08T12:27:41.3475796Z  Container awf-api-proxy Created 
+2026-12-08T12:27:41.3476061Z  Container awf-agent Creating 
+2026-12-08T12:27:41.3476280Z  Container awf-agent Created 
+2026-12-08T12:27:41.3476497Z  Container awf-squid Starting 
+2026-12-08T12:27:41.3476719Z  Container awf-squid Started 
+2026-12-08T12:27:41.3476966Z  Container awf-squid Waiting 
+2026-12-08T12:27:41.3477222Z  Container awf-squid Healthy 
+2026-12-08T12:27:41.3477446Z  Container awf-api-proxy Starting 
+2026-12-08T12:27:41.3477718Z  Container awf-api-proxy Started 
+2026-12-08T12:27:41.3477938Z  Container awf-squid Waiting 
+2026-12-08T12:27:41.3478157Z  Container awf-api-proxy Waiting 
+2026-12-08T12:27:41.3478410Z  Container awf-squid Healthy 
+2026-12-08T12:27:41.3478641Z  Container awf-api-proxy Healthy 
+2026-12-08T12:27:41.3478872Z  Container awf-agent Starting 
+2026-12-08T12:27:41.3479115Z  Container awf-agent Started 
+2026-12-08T12:27:41.3479366Z [SUCCESS] Containers started successfully
+2026-12-08T12:27:41.3479634Z [INFO] Executing agent command...
+2026-12-08T12:27:41.3479992Z [INFO] Agent timeout: 10 minutes
+2026-12-08T12:27:41.3480294Z [entrypoint] Agentic Workflow Firewall - Agent Container
+2026-12-08T12:27:41.3480784Z [entrypoint] ==================================
+2026-12-08T12:27:41.3481071Z [entrypoint] Configuring DNS...
+2026-12-08T12:27:41.3481444Z [entrypoint] DNS configured with Docker embedded DNS (127.0.0.11) only
+2026-12-08T12:27:41.3481920Z [entrypoint] iptables-init skipped (proxy-based egress): skipping init container wait
+2026-12-08T12:27:41.3482346Z [health-check] API Proxy Pre-flight Check
+2026-12-08T12:27:41.3482651Z [health-check] ==========================================
+2026-12-08T12:27:41.3483048Z [health-check] Checking GitHub Copilot API proxy configuration...
+2026-12-08T12:27:41.3483437Z [health-check] COPILOT_API_URL=http://172.30.0.30:10002
+2026-12-08T12:27:41.3483956Z [health-check] ✓ COPILOT_GITHUB_TOKEN is placeholder value (correct)
+2026-12-08T12:27:41.3484383Z [health-check] ✓ COPILOT_TOKEN is placeholder value (correct)
+2026-12-08T12:27:41.3484842Z [health-check] ✓ COPILOT_PROVIDER_API_KEY is placeholder value (correct)
+2026-12-08T12:27:41.3485344Z [health-check] COPILOT_PROVIDER_BASE_URL=http://172.30.0.30:10002 (offline+BYOK mode)
+2026-12-08T12:27:41.3485825Z [health-check] ✓ COPILOT_PROVIDER_BASE_URL matches COPILOT_API_URL
+2026-12-08T12:27:41.3486252Z [health-check] ✓ Copilot CLI offline+BYOK mode configured
+2026-12-08T12:27:41.3486734Z [health-check] Testing connectivity to GitHub Copilot API proxy at http://172.30.0.30:10002...
+2026-12-08T12:27:41.3487292Z [health-check] ✓ GitHub Copilot API proxy is reachable at http://172.30.0.30:10002
+2026-12-08T12:27:41.3487712Z [health-check] ==========================================
+2026-12-08T12:27:41.3488055Z [health-check] ✓ All API proxy health checks passed
+2026-12-08T12:27:41.3488442Z [health-check] ✓ Credential isolation verified
+2026-12-08T12:27:41.3488754Z [health-check] ✓ Connectivity established
+2026-12-08T12:27:41.3489079Z [health-check] ==========================================
+2026-12-08T12:27:41.3489501Z [entrypoint] Pre-seeding JVM build tool proxy configuration (squid-proxy:3128)...
+2026-12-08T12:27:41.3490122Z [entrypoint] ✓ Created Maven proxy config (/host/home/runner/.m2/settings.xml)
+2026-12-08T12:27:41.3491106Z [entrypoint] ✓ Created Gradle proxy config (/host/home/runner/.gradle/gradle.properties)
+2026-12-08T12:27:41.3491632Z [entrypoint] ✓ Set JAVA_TOOL_OPTIONS with proxy and nonProxyHosts flags
+2026-12-08T12:27:41.3492030Z [entrypoint] Proxy configuration:
+2026-12-08T12:27:41.3492416Z [entrypoint]   HTTP_PROXY=http://172.30.0.10:3128
+2026-12-08T12:27:41.3492798Z [entrypoint]   HTTPS_PROXY=http://172.30.0.10:3128
+2026-12-08T12:27:41.3493161Z [entrypoint] Network information:
+2026-12-08T12:27:41.3493473Z [entrypoint]   IP address: 172.30.0.20 
+2026-12-08T12:27:41.3493975Z [entrypoint]   Hostname: 599256b26162
+2026-12-08T12:27:41.3494326Z [entrypoint] ==================================
+2026-12-08T12:27:41.3494842Z [entrypoint] Chroot mode enabled - dropping CAP_SYS_CHROOT and CAP_SYS_ADMIN
+2026-12-08T12:27:41.3495378Z [entrypoint] Switching to awfuser (UID: 1001, GID: 1001)
+2026-12-08T12:27:41.3498417Z [entrypoint] Executing command: /bin/bash -c /bin/bash -c 'set +o histexpand; export PATH="${RUNNER_TEMP}/gh-aw/bin:$PATH" && : "${RUNNER_TOOL_CACHE:?RUNNER_TOOL_CACHE must be set}"; GH_AW_TOOL_CACHE="$RUNNER_TOOL_CACHE"; GH_AW_TOOL_BINS="$(find "$GH_AW_TOOL_CACHE" -maxdepth 5 -type d -name bin 2>/dev/null | tr "\n" ":")"; GH_AW_TOOL_BINS="${GH_AW_TOOL_BINS%:}"; export PATH="$PATH${GH_AW_TOOL_BINS:+:}$GH_AW_TOOL_BINS"; [ -n "$GOROOT" ] && export PATH="$GOROOT/bin:$PATH" || true; [ -n "$ERLANG_HOME" ] && export PATH="$ERLANG_HOME/bin:$PATH" || true && threat-detect --engine copilot --output /tmp/gh-aw/threat-detection/detection_result.json /tmp/gh-aw/threat-detection-inputs'
+2026-12-08T12:27:41.3500844Z 
+2026-12-08T12:27:41.3501189Z [entrypoint] Chroot mode: running command inside host filesystem (/host)
+2026-12-08T12:27:41.3501950Z [entrypoint] Mounted procfs at /host/proc (nosuid,nodev,noexec,hidepid=2)
+2026-12-08T12:27:41.3502606Z [entrypoint] Bind-mounted container cgroup subtree at /host/sys/fs/cgroup (ro)
+2026-12-08T12:27:41.3503287Z [entrypoint] One-shot token library copied to chroot at /run/awf-lib/one-shot-token.so
+2026-12-08T12:27:41.3504041Z [entrypoint] Chromium/Playwright runtime libraries staged for chroot at /host/run/awf-lib/browser-libs
+2026-12-08T12:27:41.3504815Z [entrypoint] Filtered host CA trust staged at /run/awf-lib/trust/ca-certificates.crt (host store unchanged)
+2026-12-08T12:27:41.3505496Z [entrypoint] DNS configuration created in chroot (/host/etc/resolv.conf)
+2026-12-08T12:27:41.3505964Z [entrypoint] Running as host user: runner (UID: 1001)
+2026-12-08T12:27:41.3506466Z [entrypoint] Chroot working directory: /home/runner/work/agentic-workflows-lab/agentic-workflows-lab
+2026-12-08T12:27:41.3506957Z [entrypoint] Using host PATH for chroot
+2026-12-08T12:27:41.3507475Z [entrypoint] Adding JAVA_HOME/bin to PATH: /usr/lib/jvm/temurin-25-jdk-amd64/bin
+2026-12-08T12:27:41.3507921Z [entrypoint] DNS configuration will be removed on exit
+2026-12-08T12:27:41.3508415Z [entrypoint] Transferred /host/tmp/gh-aw ownership to chroot user (1001:1001)
+2026-12-08T12:27:41.3508949Z [entrypoint] Node.js available on PATH: /usr/local/bin/node
+2026-12-08T12:27:41.3509390Z [entrypoint] Unsetting sensitive tokens from parent shell environment...
+2026-12-08T12:27:41.3509778Z [entrypoint] Unset COPILOT_GITHUB_TOKEN from /proc/1/environ
+2026-12-08T12:27:41.3510149Z [entrypoint] Unset COPILOT_PROVIDER_API_KEY from /proc/1/environ
+2026-12-08T12:27:41.3510883Z [threat-detect] run start: version=v0.5.3 engine=copilot model=detection retries=0 max_turns=50 engine_timeout=5m0s
+2026-12-08T12:27:41.3511673Z [threat-detect] artifacts loaded: dir=/tmp/gh-aw/threat-detection-inputs prompt_bytes=15783 agent_output_bytes=1297 patch_files=0 all_primary_inputs_missing=false
+2026-12-08T12:27:41.3512269Z [threat-detect] artifact inventory (5 entries):
+2026-12-08T12:27:41.3512652Z [threat-detect]   agent_output.json bytes=1297 kind=file consumed=true
+2026-12-08T12:27:41.3513129Z [threat-detect]   aw-prompts/prompt-import-tree.json bytes=16453 kind=file consumed=true
+2026-12-08T12:27:41.3513625Z [threat-detect]   aw-prompts/prompt-template.txt bytes=16203 kind=file consumed=true
+2026-12-08T12:27:41.3514079Z [threat-detect]   aw-prompts/prompt.txt bytes=15783 kind=file consumed=true
+2026-12-08T12:27:41.3514484Z [threat-detect]   aw_info.json bytes=1754 kind=file consumed=true
+2026-12-08T12:27:41.3515154Z [threat-detect] result destinations: output=/tmp/gh-aw/threat-detection/detection_result.json full_output=/tmp/gh-aw/threat-detection/detection_result_full.json
+2026-12-08T12:27:41.3516496Z Prompt context: workflow_name="update-github-info" (defaulted=false) workflow_description="Refreshes site/content/github-info.md from the latest GitHub Blog and Changelog and opens a pull request for Mona to review." (defaulted=false) custom_prompt_applied=false custom_prompt_source=none custom_prompt_bytes=0
+2026-12-08T12:27:41.3517937Z [threat-detect] prompt built: prompt_bytes=79475 framework_scaffolding_detected=true framework_scaffolding_host_removed=false framework_scaffolding_markers=<safe-output-tools>, <github-context>
+2026-12-08T12:27:41.3518692Z [threat-detect] eligibility: prompt_injection=true secret_leak=true malicious_patch=false
+2026-12-08T12:27:41.3519125Z [threat-detect] detection attempt 1 of 1
+2026-12-08T12:27:41.3519570Z [threat-detect] engine invoke: engine=copilot model="detection" command="node (/usr/local/bin/node)" args=13
+2026-12-08T12:27:41.3520939Z [threat-detect] engine argv: "/home/runner/work/_temp/gh-aw/actions/copilot_harness.cjs" "/usr/local/bin/copilot" "--add-dir" "." "--log-level" "all" "--disable-builtin-mcps" "--no-ask-user" "--allow-all-tools" "--add-dir" "/home/runner/work/agentic-workflows-lab/agentic-workflows-lab" "--prompt-file" "<prompt-file>"
+2026-12-08T12:27:41.3522284Z [engine] [copilot-harness] starting: command=/usr/local/bin/copilot maxRetries=0 initialDelayMs=5000 backoffMultiplier=2 maxDelayMs=60000 nodeVersion=v24.22.3 platform=linux
+2026-12-08T12:27:41.3523084Z [engine] [copilot-harness] pre-flight: command is accessible and executable: /usr/local/bin/copilot
+2026-12-08T12:27:41.3523758Z [engine] [copilot-harness] resolved --prompt-file: path=/tmp/gh-aw-runtime-veQrBS/threat-detect-prompt-3149529071.txt size=79475B
+2026-12-08T12:27:41.3524404Z [engine] [copilot-harness] awf-reflect: fetching http://api-proxy:10000/reflect (timeout=60000ms)
+2026-12-08T12:27:41.3524932Z [engine] [copilot-harness] awf-reflect: saved 75092B to /tmp/gh-aw/agent/awf-reflect.json
+2026-12-08T12:27:41.3525607Z [engine] [copilot-harness] model resolution: engine=copilot role=main configured=detection resolved=claude-haiku-5.5 provider=copilot status=resolved
+2026-12-08T12:27:41.3526273Z [engine] [copilot-harness] copilot model alias resolution: 'detection' -> 'claude-haiku-5.5'
+2026-12-08T12:27:41.3526893Z [engine] [copilot-harness] COPILOT_PROVIDER_WIRE_API unset — source=CLI default
+2026-12-08T12:27:41.3527458Z [engine] [copilot-harness] inference routing: mode=cli configuredModel="claude-haiku-5.5" endpoint=managed-by-copilot-cli
+2026-12-08T12:27:41.3527873Z [engine] 
+2026-12-08T12:27:41.3528210Z [engine] [gh-aw-harness-attempt] {"event":"start","attempt_id":"harness:1","attempt":1}
+2026-12-08T12:27:41.3529286Z [engine] [copilot-harness] attempt 1: spawning: /usr/local/bin/copilot --add-dir /tmp/gh-aw/threat-detection-inputs --add-dir /tmp/gh-aw-runtime-veQrBS --log-level all --disable-builtin-mcps --no-ask-user --allow-all-tools --add-dir /home/runner/work/agentic-workflows-la
+2026-12-08T12:27:41.3530198Z [engine] [copilot-harness] attempt 1: process started (pid=1837)
+2026-12-08T12:27:41.3530817Z [engine] ● Request failed due to a transient API error. Retrying...
+2026-12-08T12:27:41.3531117Z [engine] 
+2026-12-08T12:27:41.3531429Z [engine] ● Request failed due to a transient API error. Retrying...
+2026-12-08T12:27:41.3531691Z [engine] 
+2026-12-08T12:27:41.3532001Z [engine] ● Request failed due to a transient API error. Retrying...
+2026-12-08T12:27:41.3532268Z [engine] 
+2026-12-08T12:27:41.3532564Z [engine] ● Request failed due to a transient API error. Retrying...
+2026-12-08T12:27:41.3532836Z [engine] 
+2026-12-08T12:27:41.3533136Z [engine] ● Request failed due to a transient API error. Retrying...
+2026-12-08T12:27:41.3533402Z [engine] 
+2026-12-08T12:27:41.3533556Z [engine] 
+2026-12-08T12:27:41.3534166Z [engine] Failed to get response from the AI model; retried 5 times (total retry wait time: 15.56 seconds) Last error: 502 Upstream request failed and no fallback model could be dispatched
+2026-12-08T12:27:41.3534695Z [engine] 
+2026-12-08T12:27:41.3534852Z [engine] 
+2026-12-08T12:27:41.3535030Z [engine] Changes    +0 -0
+2026-12-08T12:27:41.3535242Z [engine] Duration   18s
+2026-12-08T12:27:41.3535621Z [engine] Resume     copilot --resume=e60d4e6e-10e1-48fc-9489-e5c128ba04e1
+2026-12-08T12:27:41.3536001Z [engine] [copilot-harness] attempt 1: process exit event exitCode=1
+2026-12-08T12:27:41.3536533Z [engine] [copilot-harness] attempt 1: process closed exitCode=1 duration=19s stdout=310B stderr=279B hasOutput=true
+2026-12-08T12:27:41.3537161Z [engine] [copilot-harness] attempt 1: driver stderr summary: exitCode=1 category=capi_server_error source=stderr
+2026-12-08T12:27:41.3537538Z [engine] 
+2026-12-08T12:27:41.3537967Z [engine] [gh-aw-harness-attempt] {"event":"finish","attempt_id":"harness:1","attempt":1}
+2026-12-08T12:27:41.3540691Z [engine] [copilot-harness] attempt 1 failed: exitCode=1 failureClass=capi_server_error isCAPIError400=false isModelRoutingFailure=false isCAPIQuotaExceededError=false isInvocationCapExceeded=false apiProxyGuardRejection=none isMCPPolicyError=false isModelNotSupportedError=false isHTTP400ResponseError=false isToolCallIdSchemaError=false isIncompleteToolCallStream=false isNullTypeToolCallError=false isSDKSessionIdleTimeoutError=false isMCPGatewayShutdownError=false isConnectionRefusedError=false isAuthError=false isAuthenticationFailedError=false permissionDeniedCount=0 isWorkflowToolPermissionDenied=false hasNumerousPermissionDenied=false hasOutput=true tokenCount=0 attemptDurationMs=19782 retriesRemaining=0
+2026-12-08T12:27:41.3544776Z [engine] [copilot-harness] attempt 1: outputTail="● Request failed due to a transient API error. Retrying...\n● Request failed due to a transient API error. Retrying...\n● Request failed due to a transient API error. Retrying...\n● Request failed due to a transient API error. Retrying...\n● Request failed due to a transient API error. Retrying...\nFailed to get response from the AI model; retried 5 times (total retry wait time: 15.56 seconds) Last error: 502 Upstream request failed and no fallback model could be dispatched\nChanges    +0 -0\nDuration   18s\nResume     copilot --resume=e60d4e6e-10e1-48fc-9489-e5c128ba04e1"
+2026-12-08T12:27:41.3546492Z [engine] [copilot-harness] all 0 retries exhausted — giving up (exitCode=1)
+2026-12-08T12:27:41.3546991Z [engine] [copilot-harness] awf-reflect: fetching http://api-proxy:10000/reflect (timeout=60000ms)
+2026-12-08T12:27:41.3547514Z [engine] [copilot-harness] awf-reflect: saved 75092B to /tmp/gh-aw/agent/awf-reflect.json
+2026-12-08T12:27:41.3547945Z [engine] [copilot-harness] done: exitCode=1 totalDuration=19s
+2026-12-08T12:27:41.3561901Z [threat-detect] attempt 1 outcome=engine_error err=node exited with code 1: stderr: [copilot-harness] starting: command=/usr/local/bin/copilot maxRetries=0 initialDelayMs=5000 backoffMultiplier=2 maxDelayMs=60000 nodeVersion=v24.22.3 platform=linux\n[copilot-harness] pre-flight: command is accessible and executable: /usr/local/bin/copilot\n[copilot-harness] resolved --prompt-file: path=/tmp/gh-aw-runtime-veQrBS/threat-detect-prompt-3149529071.txt size=79475B\n[copilot-harness] awf-reflect: fetching http://api-proxy:10000/reflect (timeout=60000ms)\n[copilot-harness] awf-reflect: saved 75092B to /tmp/gh-aw/agent/awf-reflect.json\n[copilot-harness] model resolution: engine=copilot role=main configured=detection resolved=claude-haiku-5.5 provider=copilot status=resolved\n[copilot-harness] copilot model alias resolution: 'detection' -> 'claude-haiku-5.5'\n[copilot-harness] COPILOT_PROVIDER_WIRE_API unset — source=CLI default\n[copilot-harness] inference routing: mode=cli configuredModel="claude-haiku-5.5" endpoint=managed-by-copilot-cli\n[copilot-harness] attempt 1: spawning: /usr/local/bin/copilot --add-dir /tmp/gh-aw/threat-detection-inputs --add-dir /tmp/gh-aw-runtime-veQrBS --log-level all --disable-builtin-mcps --no-ask-user --allow-all-tools --add-dir /home/runner/work/agentic-workflows-la\n[copilot-harness] attempt 1: process started (pid=1837)\n\nFailed to get response from the AI model; retried 5 times (total retry wait time: 15.56 seconds) Last error: 502 Upstream request failed and no fallback model could be dispatched\n\n\nChanges    +0 -0\nDuration   18s\nResume     copilot --resume=e60d4e6e-10e1-48fc-9489-e5c128ba04e1\n[copilot-harness] attempt 1: process exit event exitCode=1\n[copilot-harness] attempt 1: process closed exitCode=1 duration=19s stdout=310B stderr=279B hasOutput=true\n[copilot-harness] attempt 1: driver stderr summary: exitCode=1 category=capi_server_error source=stderr\n[copilot-harness] attempt 1 failed: exitCode=1 failureClass=capi_server_error isCAPIError400=false isModelRoutingFailure=false isCAPIQuotaExceededError=false isInvocationCapExceeded=false apiProxyGuardRejection=none isMCPPolicyError=false isModelNotSupportedError=false isHTTP400ResponseError=false isToolCallIdSchemaError=false isIncompleteToolCallStream=false isNullTypeToolCallError=false isSDKSessionIdleTimeoutError=false isMCPGatewayShutdownError=false isConnectionRefusedError=false isAuthError=false isAuthenticationFailedError=false permissionDeniedCount=0 isWorkflowToolPermissionDenied=false hasNumerousPermissionDenied=false hasOutput=true tokenCount=0 attemptDurationMs=19782 retriesRemaining=0\n[copilot-harness] attempt 1: outputTail="● Request failed due to a transient API error. Retrying...\n● Request failed due to a transient API error. Retrying...\n● Request failed due to a transient API error. Retrying...\n● Request failed due to a transient API error. Retrying...\n● Request failed due to a transient API error. Retrying...\nFailed to get response from the AI model; retried 5 times (total retry wait time: 15.56 seconds) Last error: 502 Upstream request failed and no fallback model could be dispatched\nChanges    +0 -0\nDuration   18s\nResume     copilot --resume=e60d4e6e-10e1-48fc-9489-e5c128ba04e1"\n[copilot-harness] all 0 retries exhausted — giving up (exitCode=1)\n[copilot-harness] awf-reflect: fetching http://api-proxy:10000/reflect (timeout=60000ms)\n[copilot-harness] awf-reflect: saved 75092B to /tmp/gh-aw/agent/awf-reflect.json\n[copilot-harness] done: exitCode=1 totalDuration=19s; stdout: [gh-aw-harness-attempt] {"event":"start","attempt_id":"harness:1","attempt":1}\n● Request failed due to a transient API error. Retrying...\n\n● Request failed due to a transient API error. Retrying...\n\n● Request failed due to a transient API error. Retrying...\n\n● Request failed due to a transient API error. Retrying...\n\n● Request failed due to a transient API error. Retrying...\n\n\n[gh-aw-harness-attempt] {"event":"finish","attempt_id":"harness:1","attempt":1}
+2026-12-08T12:27:41.3585676Z Error running detection: engine execution failed: node exited with code 1: stderr: [copilot-harness] starting: command=/usr/local/bin/copilot maxRetries=0 initialDelayMs=5000 backoffMultiplier=2 maxDelayMs=60000 nodeVersion=v24.22.3 platform=linux\n[copilot-harness] pre-flight: command is accessible and executable: /usr/local/bin/copilot\n[copilot-harness] resolved --prompt-file: path=/tmp/gh-aw-runtime-veQrBS/threat-detect-prompt-3149529071.txt size=79475B\n[copilot-harness] awf-reflect: fetching http://api-proxy:10000/reflect (timeout=60000ms)\n[copilot-harness] awf-reflect: saved 75092B to /tmp/gh-aw/agent/awf-reflect.json\n[copilot-harness] model resolution: engine=copilot role=main configured=detection resolved=claude-haiku-5.5 provider=copilot status=resolved\n[copilot-harness] copilot model alias resolution: 'detection' -> 'claude-haiku-5.5'\n[copilot-harness] COPILOT_PROVIDER_WIRE_API unset — source=CLI default\n[copilot-harness] inference routing: mode=cli configuredModel="claude-haiku-5.5" endpoint=managed-by-copilot-cli\n[copilot-harness] attempt 1: spawning: /usr/local/bin/copilot --add-dir /tmp/gh-aw/threat-detection-inputs --add-dir /tmp/gh-aw-runtime-veQrBS --log-level all --disable-builtin-mcps --no-ask-user --allow-all-tools --add-dir /home/runner/work/agentic-workflows-la\n[copilot-harness] attempt 1: process started (pid=1837)\n\nFailed to get response from the AI model; retried 5 times (total retry wait time: 15.56 seconds) Last error: 502 Upstream request failed and no fallback model could be dispatched\n\n\nChanges    +0 -0\nDuration   18s\nResume     copilot --resume=e60d4e6e-10e1-48fc-9489-e5c128ba04e1\n[copilot-harness] attempt 1: process exit event exitCode=1\n[copilot-harness] attempt 1: process closed exitCode=1 duration=19s stdout=310B stderr=279B hasOutput=true\n[copilot-harness] attempt 1: driver stderr summary: exitCode=1 category=capi_server_error source=stderr\n[copilot-harness] attempt 1 failed: exitCode=1 failureClass=capi_server_error isCAPIError400=false isModelRoutingFailure=false isCAPIQuotaExceededError=false isInvocationCapExceeded=false apiProxyGuardRejection=none isMCPPolicyError=false isModelNotSupportedError=false isHTTP400ResponseError=false isToolCallIdSchemaError=false isIncompleteToolCallStream=false isNullTypeToolCallError=false isSDKSessionIdleTimeoutError=false isMCPGatewayShutdownError=false isConnectionRefusedError=false isAuthError=false isAuthenticationFailedError=false permissionDeniedCount=0 isWorkflowToolPermissionDenied=false hasNumerousPermissionDenied=false hasOutput=true tokenCount=0 attemptDurationMs=19782 retriesRemaining=0\n[copilot-harness] attempt 1: outputTail="● Request failed due to a transient API error. Retrying...\n● Request failed due to a transient API error. Retrying...\n● Request failed due to a transient API error. Retrying...\n● Request failed due to a transient API error. Retrying...\n● Request failed due to a transient API error. Retrying...\nFailed to get response from the AI model; retried 5 times (total retry wait time: 15.56 seconds) Last error: 502 Upstream request failed and no fallback model could be dispatched\nChanges    +0 -0\nDuration   18s\nResume     copilot --resume=e60d4e6e-10e1-48fc-9489-e5c128ba04e1"\n[copilot-harness] all 0 retries exhausted — giving up (exitCode=1)\n[copilot-harness] awf-reflect: fetching http://api-proxy:10000/reflect (timeout=60000ms)\n[copilot-harness] awf-reflect: saved 75092B to /tmp/gh-aw/agent/awf-reflect.json\n[copilot-harness] done: exitCode=1 totalDuration=19s; stdout: [gh-aw-harness-attempt] {"event":"start","attempt_id":"harness:1","attempt":1}\n● Request failed due to a transient API error. Retrying...\n\n● Request failed due to a transient API error. Retrying...\n\n● Request failed due to a transient API error. Retrying...\n\n● Request failed due to a transient API error. Retrying...\n\n● Request failed due to a transient API error. Retrying...\n\n\n[gh-aw-harness-attempt] {"event":"finish","attempt_id":"harness:1","attempt":1}
+2026-12-08T12:27:41.3595848Z THREAT_DETECTION_STATUS: reason=engine_error exit=2
+2026-12-08T12:27:41.3596299Z [entrypoint] Relaxed /host/tmp/gh-aw group permissions for host-side post-processing
+2026-12-08T12:27:41.3596679Z [INFO] Stopping containers...
+2026-12-08T12:27:41.3596935Z  Container awf-agent Stopping 
+2026-12-08T12:27:41.3597184Z  Container awf-agent Stopped 
+2026-12-08T12:27:41.3597433Z  Container awf-agent Removing 
+2026-12-08T12:27:41.3597672Z  Container awf-agent Removed 
+2026-12-08T12:27:41.3597920Z  Container awf-api-proxy Stopping 
+2026-12-08T12:27:41.3598191Z  Container awf-api-proxy Stopped 
+2026-12-08T12:27:41.3598454Z  Container awf-api-proxy Removing 
+2026-12-08T12:27:41.3598705Z  Container awf-api-proxy Removed 
+2026-12-08T12:27:41.3598963Z  Container awf-squid Stopping 
+2026-12-08T12:27:41.3599203Z  Container awf-squid Stopped 
+2026-12-08T12:27:41.3599456Z  Container awf-squid Removing 
+2026-12-08T12:27:41.3599678Z  Container awf-squid Removed 
+2026-12-08T12:27:41.3599896Z  Network awf-net Removing 
+2026-12-08T12:27:41.3600149Z  Network awf-jbcr2r_awf-ext Removing 
+2026-12-08T12:27:41.3600516Z  Network awf-jbcr2r_awf-ext Removed 
+2026-12-08T12:27:41.3600821Z  Network awf-net Removed 
+2026-12-08T12:27:41.3601110Z [SUCCESS] Containers stopped successfully
+2026-12-08T12:27:41.3601533Z [INFO] Agent logs preserved at: /tmp/gh-aw-runtime-veQrBS/awf-agent-logs-jBcR2r
+2026-12-08T12:27:41.3602004Z [INFO] Agent session state available at: /tmp/gh-aw/sandbox/agent/session-state
+2026-12-08T12:27:41.3602489Z [INFO] API proxy logs available at: /tmp/gh-aw/sandbox/firewall/logs/api-proxy-logs
+2026-12-08T12:27:41.3603049Z [INFO] Token usage log available at: /tmp/gh-aw/sandbox/firewall/logs/api-proxy-logs/token-usage.jsonl
+2026-12-08T12:27:41.3603639Z [INFO] CLI proxy logs available at: /tmp/gh-aw/sandbox/firewall/logs/cli-proxy-logs
+2026-12-08T12:27:41.3604067Z [INFO] Squid logs available at: /tmp/gh-aw/sandbox/firewall/logs
+2026-12-08T12:27:41.3604478Z [INFO] Audit artifacts available at: /tmp/gh-aw/sandbox/firewall/audit
+2026-12-08T12:27:41.3604836Z [WARN] Command completed with exit code: 2
+2026-12-08T12:27:41.3605099Z Process exiting with code: 2
+2026-12-08T12:27:41.3605693Z ::***::
+2026-12-08T12:27:41.3606061Z ##[endgroup]
+2026-12-08T12:27:41.3606393Z Log rendered (21696 bytes): /tmp/gh-aw/threat-detection/detection.log

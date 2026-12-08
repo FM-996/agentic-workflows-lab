@@ -1,0 +1,42 @@
+﻿2026-12-08T12:28:34.5945743Z ##[group]Run actions/github-script@3a2844b7e9c422d3c10d287c895573f7108da1b3
+2026-12-08T12:28:34.5946565Z with:
+2026-12-08T12:28:34.5949093Z   github-token: ***
+2026-12-08T12:28:34.5950429Z   script: const path = require('path');
+const actionsDir = path.join(process.env.RUNNER_TEMP, 'gh-aw', 'actions');
+const { setupGlobals } = require(path.join(actionsDir, 'setup_globals.cjs'));
+setupGlobals(core, github, context, exec, io, getOctokit);
+const { main } = require(path.join(actionsDir, 'report_failed_jobs.cjs'));
+await main();
+
+2026-12-08T12:28:34.5951671Z   debug: false
+2026-12-08T12:28:34.5951946Z   user-agent: actions/github-script
+2026-12-08T12:28:34.5952265Z   result-encoding: json
+2026-12-08T12:28:34.5955952Z   retries: 0
+2026-12-08T12:28:34.5956603Z   retry-exempt-status-codes: 400,401,403,404,422
+2026-12-08T12:28:34.5956960Z env:
+2026-12-08T12:28:34.5957220Z   OTEL_EXPORTER_OTLP_ENDPOINT: 
+2026-12-08T12:28:34.5957534Z   OTEL_EXPORTER_OTLP_PROTOCOL: 
+2026-12-08T12:28:34.5957864Z   OTEL_SERVICE_NAME: gh-aw.update-github-info
+2026-12-08T12:28:34.5958934Z   OTEL_RESOURCE_ATTRIBUTES: gh-aw.workflow.name=update-github-info,gh-aw.repository=FM-996/agentic-workflows-lab,gh-aw.run.id=48058894815,github.run_id=48058894815,gh-aw.engine.id=copilot
+2026-12-08T12:28:34.5959781Z   OTEL_EXPORTER_OTLP_HEADERS: 
+2026-12-08T12:28:34.5960093Z   GH_AW_OTLP_LOGS_ENABLED: 
+2026-12-08T12:28:34.5960381Z   GH_AW_OTLP_LOGS_MAX_BYTES: 
+2026-12-08T12:28:34.5960701Z   GH_AW_OTLP_ENDPOINTS: [{"url":"","headers":""}]
+2026-12-08T12:28:34.5961053Z   GH_AW_OTLP_IF_MISSING: ignore
+2026-12-08T12:28:34.5961686Z   GH_AW_JOB_DISPLAY_NAMES: {"activation":"activation","agent":"agent","conclusion":"conclusion","detection":"detection","safe_outputs":"safe_outputs"}
+2026-12-08T12:28:34.5962643Z   GH_AW_JOB_RESULTS: {"activation":{"result":"success"},"agent":{"result":"failure"},"detection":{"result":"success"},"safe_outputs":{"result":"success"}}
+2026-12-08T12:28:34.5963522Z   GH_AW_JOB_TIMING_ELIGIBLE: {"activation":true,"agent":true,"conclusion":true,"detection":true,"safe_outputs":true}
+2026-12-08T12:28:34.5964311Z   GH_AW_RUNTIME_FEATURES: 
+2026-12-08T12:28:34.5964666Z   GITHUB_AW_OTEL_TRACE_ID: a1c5996c34d1d0fa7294e9f91ba585fe
+2026-12-08T12:28:34.5965071Z   GITHUB_AW_OTEL_PARENT_SPAN_ID: f97ad565fe6c306d
+2026-12-08T12:28:34.5965436Z   GITHUB_AW_OTEL_JOB_START_MS: 1796732900197
+2026-12-08T12:28:34.5965809Z   GH_AW_AGENT_OUTPUT: /tmp/gh-aw/agent_output.json
+2026-12-08T12:28:34.5966335Z   GH_AW_WORKFLOW_NAME: update-github-info
+2026-12-08T12:28:34.5966976Z   GH_AW_WORKFLOW_SOURCE_URL: https://github.com/FM-996/agentic-workflows-lab/blob/main/.github/workflows/update-github-info.md
+2026-12-08T12:28:34.5967718Z   GH_AW_RUN_URL: https://github.com/FM-996/agentic-workflows-lab/actions/runs/48058894815
+2026-12-08T12:28:34.5968190Z   GH_AW_REPORT_FAILED_JOBS: true
+2026-12-08T12:28:34.5968483Z ##[endgroup]
+2026-12-08T12:28:34.8242702Z Checking GitHub API rate limit before querying jobs
+2026-12-08T12:28:35.1958881Z Skipping builtin job ID: agent (handled by dedicated failure reporting)
+2026-12-08T12:28:35.1962202Z Checking GitHub API rate limit after querying jobs
+2026-12-08T12:28:35.4522091Z No failed non-builtin jobs found, skipping issue creation

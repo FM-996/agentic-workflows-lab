@@ -1,0 +1,193 @@
+﻿2026-12-08T12:23:20.4743980Z ##[group]Run actions/github-script@3a2844b7e9c422d3c10d287c895573f7108da1b3
+2026-12-08T12:23:20.4744337Z with:
+2026-12-08T12:23:20.4745426Z   script: const path = require('path');
+const actionsDir = path.join(process.env.RUNNER_TEMP, 'gh-aw', 'actions');
+const { setupGlobals } = require(path.join(actionsDir, 'setup_globals.cjs'));
+setupGlobals(core, github, context, exec, io, getOctokit);
+const { main } = require(path.join(actionsDir, 'generate_safe_outputs_tools.cjs'));
+await main();
+
+2026-12-08T12:23:20.4748717Z   github-token: ***
+2026-12-08T12:23:20.4748919Z   debug: false
+2026-12-08T12:23:20.4749117Z   user-agent: actions/github-script
+2026-12-08T12:23:20.4749424Z   result-encoding: json
+2026-12-08T12:23:20.4749616Z   retries: 0
+2026-12-08T12:23:20.4749828Z   retry-exempt-status-codes: 400,401,403,404,422
+2026-12-08T12:23:20.4750108Z env:
+2026-12-08T12:23:20.4750318Z   OTEL_EXPORTER_OTLP_ENDPOINT: 
+2026-12-08T12:23:20.4750540Z   OTEL_EXPORTER_OTLP_PROTOCOL: 
+2026-12-08T12:23:20.4750768Z   OTEL_SERVICE_NAME: gh-aw.update-github-info
+2026-12-08T12:23:20.4751563Z   OTEL_RESOURCE_ATTRIBUTES: gh-aw.workflow.name=update-github-info,gh-aw.repository=FM-996/agentic-workflows-lab,gh-aw.run.id=48058894815,github.run_id=48058894815,gh-aw.engine.id=copilot
+2026-12-08T12:23:20.4752264Z   OTEL_EXPORTER_OTLP_HEADERS: 
+2026-12-08T12:23:20.4752548Z   GH_AW_OTLP_LOGS_ENABLED: 
+2026-12-08T12:23:20.4752759Z   GH_AW_OTLP_LOGS_MAX_BYTES: 
+2026-12-08T12:23:20.4752979Z   GH_AW_OTLP_ENDPOINTS: [{"url":"","headers":""}]
+2026-12-08T12:23:20.4753276Z   GH_AW_OTLP_IF_MISSING: ignore
+2026-12-08T12:23:20.4753514Z   DEFAULT_BRANCH: main
+2026-12-08T12:23:20.4753704Z   GH_AW_ASSETS_ALLOWED_EXTS: 
+2026-12-08T12:23:20.4753904Z   GH_AW_ASSETS_BRANCH: 
+2026-12-08T12:23:20.4754168Z   GH_AW_ASSETS_MAX_SIZE_KB: 0
+2026-12-08T12:23:20.4754405Z   GH_AW_MCP_LOG_DIR: /tmp/gh-aw/mcp-logs/safeoutputs
+2026-12-08T12:23:20.4754662Z   GH_AW_OBJECT_PACK_FETCH_DEPTHS: 
+2026-12-08T12:23:20.4754971Z   GH_AW_OBJECT_PACK_MAX_BYTES: 
+2026-12-08T12:23:20.4755181Z   GH_AW_OBJECT_PACK_MAX_OBJECTS: 
+2026-12-08T12:23:20.4755401Z   GH_AW_OBJECT_PACK_TIMEOUT_MS: 
+2026-12-08T12:23:20.4755887Z   GH_AW_PR_HEAD_BASE_BRANCH: 
+2026-12-08T12:23:20.4756091Z   GH_AW_PR_HEAD_BASE_PR_NUMBER: 
+2026-12-08T12:23:20.4756290Z   GH_AW_PR_HEAD_BASE_REF: 
+2026-12-08T12:23:20.4756565Z   GH_AW_PR_HEAD_BASE_REPO: 
+2026-12-08T12:23:20.4756763Z   GH_AW_PR_HEAD_BASE_SHA: 
+2026-12-08T12:23:20.4756948Z   GH_AW_PR_HEAD_REPO: 
+2026-12-08T12:23:20.4757247Z   GH_AW_RUNTIME_FEATURES: 
+2026-12-08T12:23:20.4757500Z   GH_AW_TARGET_REPO_SLUG: 
+2026-12-08T12:23:20.4757718Z   GH_AW_WORKFLOW_ID_SANITIZED: updategithubinfo
+2026-12-08T12:23:20.4757993Z   GITHUB_AW_OTEL_TRACE_ID: a1c5996c34d1d0fa7294e9f91ba585fe
+2026-12-08T12:23:20.4758403Z   GITHUB_AW_OTEL_PARENT_SPAN_ID: e4b27568d3f860e8
+2026-12-08T12:23:20.4758664Z   GITHUB_AW_OTEL_JOB_START_MS: 1796732565824
+2026-12-08T12:23:20.4759001Z   GH_AW_RUNTIME_TMP_DIR: /tmp/gh-aw-runtime-Ua2IEr
+2026-12-08T12:23:20.4759266Z   GH_AW_RUNTIME_TMP_ID: 66305:8283072:1001
+2026-12-08T12:23:20.4759510Z   TMPDIR: /tmp/gh-aw-runtime-Ua2IEr
+2026-12-08T12:23:20.4760580Z   GH_AW_TOOLS_META_JSON: {
+  "description_suffixes": {
+    "create_pull_request": " CONSTRAINTS: Maximum 1 pull request(s) can be created. Title will be prefixed with \"[update-github-info] \". Labels [\"automation\"] will be automatically added. Reviewers [\"mona\"] will be assigned."
+  },
+  "repo_params": {},
+  "dynamic_tools": []
+}
+
+2026-12-08T12:23:20.4766565Z   GH_AW_VALIDATION_JSON: {
+  "create_pull_request": {
+    "defaultMax": 1,
+    "fields": {
+      "base": {
+        "type": "string",
+        "sanitize": true,
+        "maxLength": 128
+      },
+      "body": {
+        "required": true,
+        "type": "string",
+        "sanitize": true,
+        "maxLength": 65000
+      },
+      "branch": {
+        "required": true,
+        "type": "string",
+        "sanitize": true,
+        "maxLength": 256
+      },
+      "dependencies": {
+        "type": "array",
+        "itemType": "string",
+        "itemSanitize": true,
+        "itemMaxLength": 256
+      },
+      "draft": {
+        "type": "boolean"
+      },
+      "labels": {
+        "type": "array",
+        "itemType": "string",
+        "itemSanitize": true,
+        "itemMaxLength": 128
+      },
+      "repo": {
+        "type": "string",
+        "maxLength": 256
+      },
+      "stack_position": {
+        "optionalPositiveInteger": true
+      },
+      "stack_root": {
+        "type": "string",
+        "sanitize": true,
+        "maxLength": 256
+      },
+      "temporary_id": {
+        "type": "string",
+        "pattern": "^#?aw_[A-Za-z0-9_]{3,12}$"
+      },
+      "title": {
+        "required": true,
+        "type": "string",
+        "sanitize": true,
+        "maxLength": 128
+      }
+    }
+  },
+  "noop": {
+    "defaultMax": 2,
+    "fields": {
+      "message": {
+        "required": true,
+        "type": "string",
+        "sanitize": true,
+        "maxLength": 65000
+      }
+    }
+  },
+  "report_incomplete": {
+    "defaultMax": 5,
+    "fields": {
+      "details": {
+        "type": "string",
+        "sanitize": true,
+        "maxLength": 65000
+      },
+      "reason": {
+        "required": true,
+        "type": "string",
+        "sanitize": true,
+        "maxLength": 1024
+      }
+    }
+  },
+  "report_missing_data": {
+    "defaultMax": 20,
+    "fields": {
+      "alternatives": {
+        "type": "string",
+        "sanitize": true,
+        "maxLength": 256
+      },
+      "context": {
+        "type": "string",
+        "sanitize": true,
+        "maxLength": 256
+      },
+      "data_type": {
+        "type": "string",
+        "sanitize": true,
+        "maxLength": 128
+      },
+      "reason": {
+        "type": "string",
+        "sanitize": true,
+        "maxLength": 256
+      }
+    }
+  },
+  "report_missing_tool": {
+    "defaultMax": 20,
+    "fields": {
+      "alternatives": {
+        "type": "string",
+        "sanitize": true,
+        "maxLength": 512
+      },
+      "reason": {
+        "required": true,
+        "type": "string",
+        "sanitize": true,
+        "maxLength": 256
+      },
+      "tool": {
+        "type": "string",
+        "sanitize": true,
+        "maxLength": 128
+      }
+    }
+  }
+}
+
+2026-12-08T12:23:20.4772477Z ##[endgroup]

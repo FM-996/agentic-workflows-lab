@@ -1,0 +1,28 @@
+﻿2026-12-08T12:26:48.9601760Z ##[group]Run bash "${RUNNER_TEMP}/gh-aw/actions/install_threat_detect_binary.sh" v0.5.3 --artifact-base-url https://github.com/github/gh-aw-threat-detection/releases/download --sha256-amd64 7cfab3bd02717968a0584ddd3790cff22550059e36d6f656c4f35e9d27851009 --sha256-arm64 6f355949af98e7b5527a958ac11431bd7867db45c0191b94c3a205c662181cc6
+2026-12-08T12:26:48.9603420Z [36;1mbash "${RUNNER_TEMP}/gh-aw/actions/install_threat_detect_binary.sh" v0.5.3 --artifact-base-url https://github.com/github/gh-aw-threat-detection/releases/download --sha256-amd64 7cfab3bd02717968a0584ddd3790cff22550059e36d6f656c4f35e9d27851009 --sha256-arm64 6f355949af98e7b5527a958ac11431bd7867db45c0191b94c3a205c662181cc6[0m
+2026-12-08T12:26:48.9622403Z shell: /usr/bin/bash -e {0}
+2026-12-08T12:26:48.9622793Z env:
+2026-12-08T12:26:48.9622975Z   OTEL_EXPORTER_OTLP_ENDPOINT: 
+2026-12-08T12:26:48.9623201Z   OTEL_EXPORTER_OTLP_PROTOCOL: 
+2026-12-08T12:26:48.9623439Z   OTEL_SERVICE_NAME: gh-aw.update-github-info
+2026-12-08T12:26:48.9624073Z   OTEL_RESOURCE_ATTRIBUTES: gh-aw.workflow.name=update-github-info,gh-aw.repository=FM-996/agentic-workflows-lab,gh-aw.run.id=48058894815,github.run_id=48058894815,gh-aw.engine.id=copilot
+2026-12-08T12:26:48.9624685Z   OTEL_EXPORTER_OTLP_HEADERS: 
+2026-12-08T12:26:48.9624899Z   GH_AW_OTLP_LOGS_ENABLED: 
+2026-12-08T12:26:48.9625130Z   GH_AW_OTLP_LOGS_MAX_BYTES: 
+2026-12-08T12:26:48.9625357Z   GH_AW_OTLP_ENDPOINTS: [{"url":"","headers":""}]
+2026-12-08T12:26:48.9625609Z   GH_AW_OTLP_IF_MISSING: ignore
+2026-12-08T12:26:48.9625816Z   GH_AW_RUNTIME_FEATURES: 
+2026-12-08T12:26:48.9626069Z   GITHUB_AW_OTEL_TRACE_ID: a1c5996c34d1d0fa7294e9f91ba585fe
+2026-12-08T12:26:48.9626362Z   GITHUB_AW_OTEL_PARENT_SPAN_ID: 4e8d4b8a1c97aded
+2026-12-08T12:26:48.9626616Z   GITHUB_AW_OTEL_JOB_START_MS: 1796732770054
+2026-12-08T12:26:48.9626888Z   GH_AW_PROMPT: /tmp/gh-aw/aw-prompts/prompt.txt
+2026-12-08T12:26:48.9627157Z   GH_AW_RUNTIME_TMP_DIR: /tmp/gh-aw-runtime-veQrBS
+2026-12-08T12:26:48.9627422Z   GH_AW_RUNTIME_TMP_ID: 64512:8305603:1001
+2026-12-08T12:26:48.9627665Z   TMPDIR: /tmp/gh-aw-runtime-veQrBS
+2026-12-08T12:26:48.9627882Z ##[endgroup]
+2026-12-08T12:26:48.9818597Z Installing threat-detect with compiler-pinned checksum verification (version: v0.5.3, os: Linux, arch: x86_64)
+2026-12-08T12:26:48.9921512Z Downloading binary from "https://github.com/github/gh-aw-threat-detection/releases/download/v0.5.3/threat-detect-linux-amd64"...
+2026-12-08T12:26:49.2491311Z Verifying SHA256 checksum for threat-detect-linux-amd64...
+2026-12-08T12:26:49.2545351Z ✓ Checksum verification passed for threat-detect-linux-amd64
+2026-12-08T12:26:49.2942554Z threat-detect v0.5.3
+2026-12-08T12:26:49.2949808Z ✓ threat-detect installation complete

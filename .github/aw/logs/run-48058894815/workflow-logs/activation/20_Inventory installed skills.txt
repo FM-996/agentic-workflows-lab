@@ -1,0 +1,33 @@
+﻿2026-12-08T12:22:31.4590980Z ##[group]Run actions/github-script@3a2844b7e9c422d3c10d287c895573f7108da1b3
+2026-12-08T12:22:31.4591907Z with:
+2026-12-08T12:22:31.4594075Z   script: const path = require('path');
+const actionsDir = path.join(process.env.RUNNER_TEMP, 'gh-aw', 'actions');
+const { setupGlobals } = require(path.join(actionsDir, 'setup_globals.cjs'));
+setupGlobals(core, github, context, exec, io, getOctokit);
+const { main } = require(path.join(actionsDir, 'skill_inventory.cjs'));
+await main();
+
+2026-12-08T12:22:31.4600347Z   github-token: ***
+2026-12-08T12:22:31.4601051Z   debug: false
+2026-12-08T12:22:31.4601563Z   user-agent: actions/github-script
+2026-12-08T12:22:31.4602139Z   result-encoding: json
+2026-12-08T12:22:31.4602648Z   retries: 0
+2026-12-08T12:22:31.4603148Z   retry-exempt-status-codes: 400,401,403,404,422
+2026-12-08T12:22:31.4603762Z env:
+2026-12-08T12:22:31.4604207Z   OTEL_EXPORTER_OTLP_ENDPOINT: 
+2026-12-08T12:22:31.4605006Z   OTEL_EXPORTER_OTLP_PROTOCOL: 
+2026-12-08T12:22:31.4605588Z   OTEL_SERVICE_NAME: gh-aw.update-github-info
+2026-12-08T12:22:31.4607219Z   OTEL_RESOURCE_ATTRIBUTES: gh-aw.workflow.name=update-github-info,gh-aw.repository=FM-996/agentic-workflows-lab,gh-aw.run.id=48058894815,github.run_id=48058894815,gh-aw.engine.id=copilot
+2026-12-08T12:22:31.4608701Z   OTEL_EXPORTER_OTLP_HEADERS: 
+2026-12-08T12:22:31.4609244Z   GH_AW_OTLP_LOGS_ENABLED: 
+2026-12-08T12:22:31.4609775Z   GH_AW_OTLP_LOGS_MAX_BYTES: 
+2026-12-08T12:22:31.4610353Z   GH_AW_OTLP_ENDPOINTS: [{"url":"","headers":""}]
+2026-12-08T12:22:31.4611211Z   GH_AW_OTLP_IF_MISSING: ignore
+2026-12-08T12:22:31.4611768Z   GH_AW_MAX_DAILY_AI_CREDITS: 5000
+2026-12-08T12:22:31.4612352Z   GH_AW_RUNTIME_FEATURES: 
+2026-12-08T12:22:31.4612975Z   GITHUB_AW_OTEL_TRACE_ID: a1c5996c34d1d0fa7294e9f91ba585fe
+2026-12-08T12:22:31.4613734Z   GITHUB_AW_OTEL_PARENT_SPAN_ID: 47beb2ac7747fe68
+2026-12-08T12:22:31.4614421Z   GITHUB_AW_OTEL_JOB_START_MS: 1796732544515
+2026-12-08T12:22:31.4615032Z   GH_AW_SKILL_DIR: .github/skills
+2026-12-08T12:22:31.4615565Z ##[endgroup]
+2026-12-08T12:22:31.6171964Z Inventoried 1 skills; 0 conflict(s)

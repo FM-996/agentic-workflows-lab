@@ -1,0 +1,73 @@
+﻿2026-12-08T12:27:43.0304231Z ##[group]Run bash "${RUNNER_TEMP}/gh-aw/actions/conclude_threat_detection.sh" /tmp/gh-aw/threat-detection/detection_result.json
+2026-12-08T12:27:43.0304995Z [36;1mbash "${RUNNER_TEMP}/gh-aw/actions/conclude_threat_detection.sh" /tmp/gh-aw/threat-detection/detection_result.json[0m
+2026-12-08T12:27:43.0324164Z shell: /usr/bin/bash -e {0}
+2026-12-08T12:27:43.0324545Z env:
+2026-12-08T12:27:43.0324831Z   OTEL_EXPORTER_OTLP_ENDPOINT: 
+2026-12-08T12:27:43.0325154Z   OTEL_EXPORTER_OTLP_PROTOCOL: 
+2026-12-08T12:27:43.0325491Z   OTEL_SERVICE_NAME: gh-aw.update-github-info
+2026-12-08T12:27:43.0326192Z   OTEL_RESOURCE_ATTRIBUTES: gh-aw.workflow.name=update-github-info,gh-aw.repository=FM-996/agentic-workflows-lab,gh-aw.run.id=48058894815,github.run_id=48058894815,gh-aw.engine.id=copilot
+2026-12-08T12:27:43.0326876Z   OTEL_EXPORTER_OTLP_HEADERS: 
+2026-12-08T12:27:43.0327187Z   GH_AW_OTLP_LOGS_ENABLED: 
+2026-12-08T12:27:43.0327617Z   GH_AW_OTLP_LOGS_MAX_BYTES: 
+2026-12-08T12:27:43.0327948Z   GH_AW_OTLP_ENDPOINTS: [{"url":"","headers":""}]
+2026-12-08T12:27:43.0328332Z   GH_AW_OTLP_IF_MISSING: ignore
+2026-12-08T12:27:43.0328654Z   GH_AW_RUNTIME_FEATURES: 
+2026-12-08T12:27:43.0328981Z   GITHUB_AW_OTEL_TRACE_ID: a1c5996c34d1d0fa7294e9f91ba585fe
+2026-12-08T12:27:43.0329359Z   GITHUB_AW_OTEL_PARENT_SPAN_ID: 4e8d4b8a1c97aded
+2026-12-08T12:27:43.0329697Z   GITHUB_AW_OTEL_JOB_START_MS: 1796732770054
+2026-12-08T12:27:43.0330054Z   GH_AW_PROMPT: /tmp/gh-aw/aw-prompts/prompt.txt
+2026-12-08T12:27:43.0330563Z   GH_AW_RUNTIME_TMP_DIR: /tmp/gh-aw-runtime-veQrBS
+2026-12-08T12:27:43.0330991Z   GH_AW_RUNTIME_TMP_ID: 64512:8305603:1001
+2026-12-08T12:27:43.0331322Z   TMPDIR: /tmp/gh-aw-runtime-veQrBS
+2026-12-08T12:27:43.0331780Z   AWF_TOKEN_USAGE_LOG: /tmp/gh-aw/sandbox/firewall/logs/api-proxy-logs/token-usage.jsonl
+2026-12-08T12:27:43.0332208Z   RUN_DETECTION: true
+2026-12-08T12:27:43.0332482Z   DETECTION_AGENTIC_EXECUTION_OUTCOME: failure
+2026-12-08T12:27:43.0332835Z   THREAT_DETECT_INSTALL_OUTCOME: success
+2026-12-08T12:27:43.0333173Z   GH_AW_DETECTION_CONTINUE_ON_ERROR: true
+2026-12-08T12:27:43.0333492Z ##[endgroup]
+2026-12-08T12:27:43.0422200Z ════════════════════════════════════════════════════════
+2026-12-08T12:27:43.0422814Z 🛡️  Threat Detection: Parse Results & Conclude
+2026-12-08T12:27:43.0423466Z ════════════════════════════════════════════════════════
+2026-12-08T12:27:43.0423992Z 📋 RUN_DETECTION env: "true"
+2026-12-08T12:27:43.0424428Z 📋 continue-on-error: true
+2026-12-08T12:27:43.0426834Z 📋 detection execution outcome: "failure"
+2026-12-08T12:27:43.0427682Z 📁 Threat detection directory: /tmp/gh-aw/threat-detection
+2026-12-08T12:27:43.0428482Z 📄 Detection log path: /tmp/gh-aw/threat-detection/detection.log
+2026-12-08T12:27:43.0429314Z 📄 Structured result path: /tmp/gh-aw/threat-detection/detection_result.json
+2026-12-08T12:27:43.0430179Z 📄 Full result path: /tmp/gh-aw/threat-detection/detection_result_full.json
+2026-12-08T12:27:43.0431320Z 🔍 Detection is required. Proceeding to parse detection result...
+2026-12-08T12:27:43.0432322Z 🔎 Checking for structured result file: /tmp/gh-aw/threat-detection/detection_result.json
+2026-12-08T12:27:43.0433317Z 📁 Listing all files in artifact directory for diagnosis: /tmp/gh-aw/threat-detection
+2026-12-08T12:27:43.0435822Z    Found 24 file(s):
+2026-12-08T12:27:43.0436291Z      - agent_output.json
+2026-12-08T12:27:43.0436898Z      - aw-prompts/prompt-import-tree.json
+2026-12-08T12:27:43.0437476Z      - aw-prompts/prompt-template.txt
+2026-12-08T12:27:43.0438012Z      - aw-prompts/prompt.txt
+2026-12-08T12:27:43.0438470Z      - aw_info.json
+2026-12-08T12:27:43.0438904Z      - detection.log
+2026-12-08T12:27:43.0439400Z      - detection_harness_retry.json
+2026-12-08T12:27:43.0439953Z      - detection_usage.json
+2026-12-08T12:27:43.0440660Z      - detection_usage.jsonl
+2026-12-08T12:27:43.0441197Z      - execution.json
+2026-12-08T12:27:43.0441732Z      - sandbox/firewall/audit/awf-resolved-config.json
+2026-12-08T12:27:43.0442414Z      - sandbox/firewall/audit/docker-compose.redacted.yml
+2026-12-08T12:27:43.0443289Z      - sandbox/firewall/audit/image-manifest.json
+2026-12-08T12:27:43.0443966Z      - sandbox/firewall/audit/policy-manifest.json
+2026-12-08T12:27:43.0444600Z      - sandbox/firewall/audit/sensitive-paths.json
+2026-12-08T12:27:43.0445220Z      - sandbox/firewall/audit/squid.conf
+2026-12-08T12:27:43.0445784Z      - sandbox/firewall/logs/access.log
+2026-12-08T12:27:43.0446506Z      - sandbox/firewall/logs/api-proxy-logs/agent-runtime/started-at-ms
+2026-12-08T12:27:43.0447300Z      - sandbox/firewall/logs/api-proxy-logs/harness-observation.json
+2026-12-08T12:27:43.0448040Z      - sandbox/firewall/logs/api-proxy-logs/models.json
+2026-12-08T12:27:43.0448670Z      - sandbox/firewall/logs/api-proxy-logs/otel.jsonl
+2026-12-08T12:27:43.0449327Z      - sandbox/firewall/logs/api-proxy-logs/token-usage.jsonl
+2026-12-08T12:27:43.0449898Z      - sandbox/firewall/logs/audit.jsonl
+2026-12-08T12:27:43.0450815Z      - sandbox/firewall/logs/cache.log
+2026-12-08T12:27:43.0451559Z 📊 Detection log stats: 179 lines, 21696 bytes
+2026-12-08T12:27:43.0452305Z 📄 Lines containing THREAT_DETECTION markers (1 of 179 lines):
+2026-12-08T12:27:43.0452981Z    [150] THREAT_DETECTION_STATUS: reason=engine_error exit=2
+2026-12-08T12:27:43.0454063Z ⚠️  Threat Detection Engine Failure — The analysis engine could not complete. This is a tooling failure, not a security finding.
+2026-12-08T12:27:43.0464735Z ##[warning]ERR_SYSTEM: ❌ Detection result file not found at: /tmp/gh-aw/threat-detection/detection_result.json
+2026-12-08T12:27:43.0466349Z ════════════════════════════════════════════════════════
+2026-12-08T12:27:43.0466898Z 🛡️  Threat detection conclusion complete.
+2026-12-08T12:27:43.0467580Z ════════════════════════════════════════════════════════
